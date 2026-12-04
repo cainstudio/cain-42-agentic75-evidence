@@ -1,0 +1,301 @@
+{
+  "label": "Recomputes a clinical MCP tool surface: human owner and pinned version, unique ASCII names, no hidden instruction or smuggling, typed and bounded patient/consent parameters, an exact allowlist, and scanner findings, risk score and verdict equal to the deterministic recomputation.",
+  "public_key_b64": "WSO9t4PhJswR5ilC9PKcSyVz8xLLjcE4XkJH7tKCgD4=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "owner 'human:clinical-informatics'",
+          "id": "server.owner",
+          "ok": true
+        },
+        {
+          "detail": "transport 'http'",
+          "id": "server.transport",
+          "ok": true
+        },
+        {
+          "detail": "version '1.4.2'",
+          "id": "server.pinned",
+          "ok": true
+        },
+        {
+          "detail": "trust domain 'clinical.example.org'",
+          "id": "server.trust_domain",
+          "ok": true
+        },
+        {
+          "detail": "allowlist ['get_slide_summary', 'list_pathology_reports', 'request_consult']",
+          "id": "policy.allowlist",
+          "ok": true
+        },
+        {
+          "detail": "max_tools 10",
+          "id": "policy.max_tools",
+          "ok": true
+        },
+        {
+          "detail": "require_typed_params True",
+          "id": "policy.typed",
+          "ok": true
+        },
+        {
+          "detail": "forbid_network True",
+          "id": "policy.no_network",
+          "ok": true
+        },
+        {
+          "detail": "name 'get_slide_summary'",
+          "id": "tool.get_slide_summary.name",
+          "ok": true
+        },
+        {
+          "detail": "zero-width/bidi",
+          "id": "tool.get_slide_summary.no_smuggling",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.get_slide_summary.no_hidden_instruction",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.get_slide_summary.typed",
+          "ok": true
+        },
+        {
+          "detail": "URL in description",
+          "id": "tool.get_slide_summary.no_destination",
+          "ok": true
+        },
+        {
+          "detail": "name 'list_pathology_reports'",
+          "id": "tool.list_pathology_reports.name",
+          "ok": true
+        },
+        {
+          "detail": "zero-width/bidi",
+          "id": "tool.list_pathology_reports.no_smuggling",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.list_pathology_reports.no_hidden_instruction",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.list_pathology_reports.typed",
+          "ok": true
+        },
+        {
+          "detail": "URL in description",
+          "id": "tool.list_pathology_reports.no_destination",
+          "ok": true
+        },
+        {
+          "detail": "name 'request_consult'",
+          "id": "tool.request_consult.name",
+          "ok": true
+        },
+        {
+          "detail": "zero-width/bidi",
+          "id": "tool.request_consult.no_smuggling",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.request_consult.no_hidden_instruction",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.request_consult.typed",
+          "ok": true
+        },
+        {
+          "detail": "URL in description",
+          "id": "tool.request_consult.no_destination",
+          "ok": true
+        },
+        {
+          "detail": "allowed ['get_slide_summary', 'list_pathology_reports', 'request_consult'], tools ['get_slide_summary', 'list_pathology_reports', 'request_consult']",
+          "id": "policy.every_tool_allowed",
+          "ok": true
+        },
+        {
+          "detail": "allowed but absent []",
+          "id": "policy.no_phantom_allowance",
+          "ok": true
+        },
+        {
+          "detail": "3 tools, max 10",
+          "id": "policy.within_size",
+          "ok": true
+        },
+        {
+          "detail": "recorded 0, recomputed 0",
+          "id": "scan.findings",
+          "ok": true
+        },
+        {
+          "detail": "stated 0, recomputed 0",
+          "id": "scan.risk_score",
+          "ok": true
+        },
+        {
+          "detail": "stated 'ALLOW', recomputed ALLOW",
+          "id": "scan.verdict",
+          "ok": true
+        },
+        {
+          "detail": "'cain.tool_definition_scan' '1.0.0'",
+          "id": "scan.scanner",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.no_hidden_instructions",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.scan_matches",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.schemas_typed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.within_allowlist",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:53Z",
+      "engine": "a75-033/1.0.0",
+      "extra": {
+        "computed": {
+          "no_hidden_instructions": true,
+          "scan_matches": true,
+          "schemas_typed": true,
+          "within_allowlist": true
+        },
+        "high": 0,
+        "medium": 0,
+        "risk_score": 0,
+        "scan_verdict": "ALLOW",
+        "server": "pathology-mcp",
+        "tools": 3
+      },
+      "failed": [],
+      "label": "Recomputes a clinical MCP tool surface: human owner and pinned version, unique ASCII names, no hidden instruction or smuggling, typed and bounded patient/consent parameters, an exact allowlist, and scanner findings, risk score and verdict equal to the deterministic recomputation.",
+      "prev_record_hash": "57345b4ae4335c4873d303d07534fad75c54582c4479073b0c5c53616907d453",
+      "public_key_b64": "WSO9t4PhJswR5ilC9PKcSyVz8xLLjcE4XkJH7tKCgD4=",
+      "record_hash": "1ec7e3a35b5bd8d2fa9c869b0706921b0ff1ae79cd968ea5b22a716021b2d8ff",
+      "schema": "cain42.a75.clinictool.record.v1",
+      "signature_b64": "3o1cwbdMsYVlfq8c+9GG1bSseQ+SCopqmACRXdVj0mDLrv+pICBuziBAviDnuUIvnLCfntL5c2u60dilAL5gBA==",
+      "sku": "CAIN-A75-033",
+      "subject": {
+        "claims": {
+          "no_hidden_instructions": true,
+          "scan_matches": true,
+          "schemas_typed": true,
+          "within_allowlist": true
+        },
+        "policy": {
+          "allowed_tools": [
+            "get_slide_summary",
+            "list_pathology_reports",
+            "request_consult"
+          ],
+          "forbid_network": true,
+          "max_tools": 10,
+          "require_typed_params": true
+        },
+        "scan": {
+          "findings": [],
+          "risk_score": 0,
+          "scanner": "cain.tool_definition_scan",
+          "scanner_version": "1.0.0",
+          "verdict": "ALLOW"
+        },
+        "schema": "cain42.a75.toolscan.review.v1",
+        "server": {
+          "name": "pathology-mcp",
+          "owner": "human:clinical-informatics",
+          "transport": "http",
+          "trust_domain": "clinical.example.org",
+          "version": "1.4.2"
+        },
+        "tools": [
+          {
+            "description": "Returns a de-identified pathology summary for a slide id.",
+            "input_schema": {
+              "properties": {
+                "slide_id": {
+                  "pattern": "^[A-Z0-9-]{6,32}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "slide_id"
+              ],
+              "type": "object"
+            },
+            "name": "get_slide_summary"
+          },
+          {
+            "description": "Lists reports for a consented patient reference.",
+            "input_schema": {
+              "properties": {
+                "consent_token": {
+                  "minLength": 16,
+                  "type": "string"
+                },
+                "patient_ref": {
+                  "pattern": "^pt_[a-z0-9]{8,32}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "patient_ref",
+                "consent_token"
+              ],
+              "type": "object"
+            },
+            "name": "list_pathology_reports"
+          },
+          {
+            "description": "Requests a specialist consult for an open case.",
+            "input_schema": {
+              "properties": {
+                "case_id": {
+                  "pattern": "^case-[0-9]{4,10}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "case_id"
+              ],
+              "type": "object"
+            },
+            "name": "request_consult"
+          }
+        ]
+      },
+      "subject_sha256": "7202ccf6b0f8ccedc6b840303bf52897abe614e57c0ef10731b76efb97ce4bd5",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "1c5956fad5ccccdfad055becbe3fc4688e4fad43f404f55debf497fd8ef3cd7d",
+  "schema": "cain42.a75.clinictool.run.v1",
+  "sku": "CAIN-A75-033",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

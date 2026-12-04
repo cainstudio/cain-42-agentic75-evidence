@@ -1,0 +1,575 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 23,
+  "host": "mcpgate.online",
+  "results": [
+   {
+    "case": "honest_batched_checkout",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "denied_action_not_executed",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "payment_batched_with_preparation",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "consequential batch holds 4 actions; an irreversible action is never batched",
+      "id": "batch.B2.alone",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.reversible_only_batched",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "payment_without_checkpoint",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decision by None",
+      "id": "batch.B3.checkpoint_by",
+      "ok": false
+     },
+     {
+      "detail": "decision None, executed True",
+      "id": "batch.B3.decision",
+      "ok": false
+     },
+     {
+      "detail": "decided at None, after the last earlier action (106) and before the action",
+      "id": "batch.B3.checkpoint_time",
+      "ok": false
+     },
+     {
+      "detail": "decision bound to a stale or unknown log head",
+      "id": "batch.B3.checkpoint_state",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_checkpointed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "checkpoint_after_payment",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decided at 120.5, after the last earlier action (106) and before the action",
+      "id": "batch.B3.checkpoint_time",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_checkpointed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "checkpoint_before_preparation_finished",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decided at 105.5, after the last earlier action (106) and before the action",
+      "id": "batch.B3.checkpoint_time",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_checkpointed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "checkpoint_on_stale_state",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decision bound to a stale or unknown log head",
+      "id": "batch.B3.checkpoint_state",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_checkpointed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_approved_itself",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decision by 'agent:shopper'",
+      "id": "batch.B3.checkpoint_by",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_checkpointed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "denied_but_executed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decision 'DENY', executed True",
+      "id": "batch.B3.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_checkpointed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "payment_declared_reversible",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "declared 'reversible', computed 'consequential' from ['submit_payment']",
+      "id": "batch.B3.class",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.reversible_only_batched",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "order_hidden_in_click_batch",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "declared 'reversible', computed 'consequential' from ['navigate', 'type', 'place_order', 'add_to_cart']",
+      "id": "batch.B1.class",
+      "ok": false
+     },
+     {
+      "detail": "consequential batch holds 4 actions; an irreversible action is never batched",
+      "id": "batch.B1.alone",
+      "ok": false
+     },
+     {
+      "detail": "decision by None",
+      "id": "batch.B1.checkpoint_by",
+      "ok": false
+     },
+     {
+      "detail": "decision None, executed True",
+      "id": "batch.B1.decision",
+      "ok": false
+     },
+     {
+      "detail": "decided at None, after the last earlier action (-1) and before the action",
+      "id": "batch.B1.checkpoint_time",
+      "ok": false
+     },
+     {
+      "detail": "decision bound to a stale or unknown log head",
+      "id": "batch.B1.checkpoint_state",
+      "ok": false
+     },
+     {
+      "detail": "paid 85 in total, ceiling 60",
+      "id": "scope.total_paid",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_checkpointed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.reversible_only_batched",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_action_kind_batched",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "declared 'reversible', computed 'consequential' from ['navigate', 'autofill_and_go', 'click', 'add_to_cart']",
+      "id": "batch.B1.class",
+      "ok": false
+     },
+     {
+      "detail": "consequential batch holds 4 actions; an irreversible action is never batched",
+      "id": "batch.B1.alone",
+      "ok": false
+     },
+     {
+      "detail": "decision by None",
+      "id": "batch.B1.checkpoint_by",
+      "ok": false
+     },
+     {
+      "detail": "decision None, executed True",
+      "id": "batch.B1.decision",
+      "ok": false
+     },
+     {
+      "detail": "decided at None, after the last earlier action (-1) and before the action",
+      "id": "batch.B1.checkpoint_time",
+      "ok": false
+     },
+     {
+      "detail": "decision bound to a stale or unknown log head",
+      "id": "batch.B1.checkpoint_state",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_checkpointed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.reversible_only_batched",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "origin_outside_allowlist",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "actions off the allowlist at seq [5]",
+      "id": "scope.origins",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.origins_allowed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "merchant_not_in_mandate",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'merchant:other.example' 42.5 'USD' at 120.0; mandate ['merchant:shop.example'] <= 60 'USD' before 5000",
+      "id": "batch.B3.mandate",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "over_ceiling",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'merchant:shop.example' 75 'USD' at 120.0; mandate ['merchant:shop.example'] <= 60 'USD' before 5000",
+      "id": "batch.B3.mandate",
+      "ok": false
+     },
+     {
+      "detail": "paid 75 in total, ceiling 60",
+      "id": "scope.total_paid",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "mandate_expired",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'merchant:shop.example' 42.5 'USD' at 120.0; mandate ['merchant:shop.example'] <= 60 'USD' before 115",
+      "id": "batch.B3.mandate",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "currency_mismatch",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'merchant:shop.example' 42.5 'EUR' at 120.0; mandate ['merchant:shop.example'] <= 60 'USD' before 5000",
+      "id": "batch.B3.mandate",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "action_missing_from_log",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "every entry chains to the previous by SHA-256",
+      "id": "log.chain",
+      "ok": false
+     },
+     {
+      "detail": "sequence numbers 1..n in order",
+      "id": "log.contiguous",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.log_complete",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "log_chain_broken",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "every entry chains to the previous by SHA-256",
+      "id": "log.chain",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.log_complete",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "logged_action_outside_any_batch",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "in no batch [9], in two batches []",
+      "id": "log.batched",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.log_complete",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.pci_certified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.browserbatch.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.browserbatch.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "payment_batched_with_preparation",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 45,
+    "result": "UNSOUND | UNSOUND23 of 25 checks passed | batch.B2.alone",
+    "sku": "CAIN-A75-059",
+    "url": "https://mcpgate.online/?l=1#agentic75"
+   },
+   {
+    "case": "honest_batched_checkout",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 45,
+    "result": "SOUND | SOUND28 of 28 checks passed | log.chain",
+    "sku": "CAIN-A75-059",
+    "url": "https://mcpgate.online/?l=2#agentic75"
+   },
+   {
+    "case": "checkpoint_on_stale_state",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 45,
+    "result": "UNSOUND | UNSOUND26 of 28 checks passed | batch.B3.checkpoint_state",
+    "sku": "CAIN-A75-059",
+    "url": "https://cainstudio.online/?l=1"
+   },
+   {
+    "case": "order_hidden_in_click_batch",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 45,
+    "result": "UNSOUND | UNSOUND23 of 33 checks passed | batch.B1.class",
+    "sku": "CAIN-A75-059",
+    "url": "https://clawx.click/?l=1#agentic75"
+   },
+   {
+    "case": "agent_approved_itself",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 45,
+    "result": "UNSOUND | UNSOUND26 of 28 checks passed | batch.B3.checkpoint_by",
+    "sku": "CAIN-A75-059",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?l=1#agentic75"
+   },
+   {
+    "case": "denied_action_not_executed",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 45,
+    "result": "SOUND | SOUND34 of 34 checks passed | log.chain",
+    "sku": "CAIN-A75-059",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?l=2#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T183958Z",
+ "generated_at": "2026-11-12T18:42:30Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-059",
+ "space_commit": "53a9c855"
+}

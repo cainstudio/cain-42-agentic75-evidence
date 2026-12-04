@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "b6097dfa8ba98aeee9ea345e6b37bef442b8b8a04b5f9b668634cc45391164bc",
+    "report.md": "a9c888020975a0fcc253f47b2525004836ddc7f8b83f8c4af224080a4bb8d496",
+    "run.json": "f84d2f16be9a3c58ffb58601c9a8c006993eed4adb4ccefe9e2e34f1dd32b4e4",
+    "verify_offline.py": "35262988c811c88ff3218d6a6ae32f9d31c0f915b3eb24e546148cd2d509b2d6"
+  },
+  "schema": "cain42.a75.mobileboundary.bundle.v1",
+  "sku": "CAIN-A75-065",
+  "verify": "python3 verify_offline.py run.json --pinned-key I0R65TSt4yXG0aNYTR20zCNHNg7qOCR8WTq79J+EHqs="
+}

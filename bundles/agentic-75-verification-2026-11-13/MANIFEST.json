@@ -1,0 +1,25 @@
+{
+  "bundle": "agentic-75-verification-2026-11-13",
+  "files": {
+    "README.md": {
+      "bytes": 5809,
+      "sha256": "14f75aa5ae184b7fcd05b4ec1f925d3d6fd578d8cb08eaf690bf8199a7c3c7bc"
+    },
+    "RUN.json": {
+      "bytes": 55673,
+      "sha256": "63a6bbe7a0009f80bf1e0a65751340932aa976d679a65ee67921b0357c7c8934"
+    },
+    "index.html": {
+      "bytes": 636,
+      "sha256": "6d1e3d80c2d479dd665f67f880364e29a2b4130040dec4d234bc3c9866e4a319"
+    },
+    "verify_offline.py": {
+      "bytes": 2588,
+      "sha256": "d297cbf7f6d2e9b8d08650c4a2b35fb793f1004326584444da175e1cbe58d379"
+    }
+  },
+  "generated_at": "2026-11-13T05:42:49Z",
+  "note": "SHA-256 listing only. Not a signature and not an attestation.",
+  "schema": "cain42.agentic75.verification-manifest.v1",
+  "signed": false
+}

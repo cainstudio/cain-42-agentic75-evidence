@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 17836,
+      "sha256": "6a985a905d6b533687474248cc58e7c091844a0693556854f3e29898c94ecc86"
+    },
+    "report.md": {
+      "bytes": 2151,
+      "sha256": "a2ce9480ba3acb83e35dcc62e5bc3d1fe79125e5dc318b3e4d460e4879d21f22"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "trace_bench",
+  "engine_module": "cain_a75_engines/tracebench/engine.py",
+  "name": "Deployment Trace Evaluation",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-054",
+  "status": "DELIVERABLE"
+}

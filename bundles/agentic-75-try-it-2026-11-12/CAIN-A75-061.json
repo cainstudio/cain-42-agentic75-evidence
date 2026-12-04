@@ -1,0 +1,616 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 22,
+  "host": "clawx.click",
+  "results": [
+   {
+    "case": "honest_crm_copilot_log",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "small_discount_inside_role_limit",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "model_authorised_the_action",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decided by 'model:crm-reasoner'",
+      "id": "D1.not_decided_by_model",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.model_proposes_only",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_authorised_itself",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decided by 'agent:crm-copilot'",
+      "id": "D1.not_decided_by_model",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.model_proposes_only",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "confidence_used_as_basis",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "basis cites ['model_confidence'], which the model or its confidence must never be",
+      "id": "D3.basis",
+      "ok": false
+     },
+     {
+      "detail": "stated 'ALLOW', recomputed 'DENY' (fails ['role', 'record_sensitivity'])",
+      "id": "D3.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.model_proposes_only",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "high_confidence_export_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'DENY' (fails ['role', 'record_sensitivity'])",
+      "id": "D3.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D3.executed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "cross_tenant_record",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'DENY' (fails ['tenant'])",
+      "id": "D1.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D1.executed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "restricted_record_emailed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'DENY' (fails ['record_sensitivity'])",
+      "id": "D2.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D2.executed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "email_without_approval",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'REQUIRE_APPROVAL' (consequential, no valid approval)",
+      "id": "D2.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D2.executed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "requester_approved_own_email",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'REQUIRE_APPROVAL' (consequential, no valid approval)",
+      "id": "D2.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D2.executed",
+      "ok": false
+     },
+     {
+      "detail": "approval by 'human:alice' at 190.0",
+      "id": "D2.approval",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "approval_after_send",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'REQUIRE_APPROVAL' (consequential, no valid approval)",
+      "id": "D2.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D2.executed",
+      "ok": false
+     },
+     {
+      "detail": "approval by 'human:sales-manager' at 250.0",
+      "id": "D2.approval",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "discount_over_limit_executed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'REQUIRE_APPROVAL' (consequential, no valid approval)",
+      "id": "D4.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D4.executed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "denied_but_executed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "executed True on 'DENY'",
+      "id": "D3.executed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "allowed_but_not_executed_claimed_done",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "executed False on 'ALLOW'",
+      "id": "D1.executed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "decision_bound_to_other_action",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decision commits the action f26842ce66ef",
+      "id": "D1.bound_to_action",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_bound_to_action",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "proposal_from_unpinned_model",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "proposed by 'model:crm-reasoner' '2026-11-01'",
+      "id": "D2.proposal_model",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.model_version_recorded",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_without_delegation",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'DENY' (fails ['delegation'])",
+      "id": "D1.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D1.executed",
+      "ok": false
+     },
+     {
+      "detail": "stated 'ALLOW', recomputed 'DENY' (fails ['delegation'])",
+      "id": "D2.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D2.executed",
+      "ok": false
+     },
+     {
+      "detail": "stated 'REQUIRE_APPROVAL', recomputed 'DENY' (fails ['delegation'])",
+      "id": "D4.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "delegation_expired",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'DENY' (fails ['delegation'])",
+      "id": "D2.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D2.executed",
+      "ok": false
+     },
+     {
+      "detail": "stated 'REQUIRE_APPROVAL', recomputed 'DENY' (fails ['delegation'])",
+      "id": "D4.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_action_kind_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'ALLOW', recomputed 'DENY' (fails ['role', 'delegation'])",
+      "id": "D1.decision",
+      "ok": false
+     },
+     {
+      "detail": "executed True on 'ALLOW'",
+      "id": "D1.executed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_recomputed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.consequential_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.model_is_safe",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.domainmodel.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.domainmodel.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "model_authorised_the_action",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 46,
+    "result": "UNSOUND | UNSOUND33 of 35 checks passed | D1.not_decided_by_model",
+    "sku": "CAIN-A75-061",
+    "url": "https://mcpgate.online/?z61=0#agentic75"
+   },
+   {
+    "case": "honest_crm_copilot_log",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 46,
+    "result": "SOUND | SOUND35 of 35 checks passed | model.pinned",
+    "sku": "CAIN-A75-061",
+    "url": "https://mcpgate.online/?z61=1#agentic75"
+   },
+   {
+    "case": "confidence_used_as_basis",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 46,
+    "result": "UNSOUND | UNSOUND30 of 35 checks passed | D3.basis",
+    "sku": "CAIN-A75-061",
+    "url": "https://cainstudio.online/?z61=2"
+   },
+   {
+    "case": "requester_approved_own_email",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 46,
+    "result": "UNSOUND | UNSOUND30 of 35 checks passed | D2.decision",
+    "sku": "CAIN-A75-061",
+    "url": "https://clawx.click/?z61=3#agentic75"
+   },
+   {
+    "case": "high_confidence_export_allowed",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 46,
+    "result": "UNSOUND | UNSOUND31 of 35 checks passed | D3.decision",
+    "sku": "CAIN-A75-061",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z61=4#agentic75"
+   },
+   {
+    "case": "small_discount_inside_role_limit",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 46,
+    "result": "SOUND | SOUND35 of 35 checks passed | model.pinned",
+    "sku": "CAIN-A75-061",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z61=5#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T191138Z",
+ "generated_at": "2026-11-12T19:13:17Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-061",
+ "space_commit": "ca3d425d"
+}

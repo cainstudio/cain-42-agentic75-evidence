@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 12983,
+      "sha256": "6dbd9bcb3f54700a18b4f842c19a62a7255cf00087b00533dd21059164d150d5"
+    },
+    "report.md": {
+      "bytes": 2064,
+      "sha256": "1b16f7ef05815c8cb4024bba4ddddf03f72204032a21fea3b9addce9e9333467"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "mobile_gate",
+  "engine_module": "cain_a75_engines/mobilegate/engine.py",
+  "name": "Mobile Agent Action Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-028",
+  "status": "DELIVERABLE"
+}

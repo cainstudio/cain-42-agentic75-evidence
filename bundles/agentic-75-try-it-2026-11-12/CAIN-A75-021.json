@@ -1,0 +1,588 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 25,
+  "host": "cainstudio.online",
+  "results": [
+   {
+    "case": "honest_broker_log",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "unused_credential_is_fine",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "replay_was_accepted",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('replay')",
+      "id": "use.U2.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "expired_credential_accepted",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('expired')",
+      "id": "use.U5.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "revoked_credential_accepted",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('revoked')",
+      "id": "use.U6.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "changed_parameters_accepted",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('parameters_changed')",
+      "id": "use.U3.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "another_agent_used_it",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('wrong_subject')",
+      "id": "use.U7.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "used_for_another_resource",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('scope_mismatch')",
+      "id": "use.U8.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "used_after_task_closed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('task_closed')",
+      "id": "use.U4.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_refusal_reason_logged",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'refused' ('replay'), recomputed 'refused' ('expired')",
+      "id": "use.U5.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "valid_use_wrongly_refused",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'refused' ('expired'), recomputed 'accepted'",
+      "id": "use.U4.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "use_of_unknown_credential_accepted",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('unknown_credential')",
+      "id": "use.U1.outcome",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'refused' ('replay'), recomputed 'accepted'",
+      "id": "use.U2.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "lifetime_over_policy",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "lifetime 86400.0 s, policy maximum 60.0 s",
+      "id": "credential.C4.short_life",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.lifetimes_within_policy",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "standing_api_key",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'static' for 'agent:ops' on task 'T-1': 'crm.read' 'crm/customers/1042', issued by 'service:credential-broker'",
+      "id": "credential.C1.bound",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.credentials_task_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "multi_use_credential",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'ephemeral' for 'agent:ops' on task 'T-1': 'crm.update' 'crm/customers/1042', issued by 'service:credential-broker'",
+      "id": "credential.C2.bound",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.credentials_task_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_minted_its_own_credential",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'ephemeral' for 'agent:ops' on task 'T-1': 'crm.read' 'crm/customers/1042', issued by 'agent:ops'",
+      "id": "credential.C1.bound",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.credentials_task_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "issued_for_a_closed_task",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "task owner 'human:finance-lead', open 1900.0..1950.0, issued 2000.0",
+      "id": "credential.C3.task_open",
+      "ok": false
+     },
+     {
+      "detail": "task owner 'human:finance-lead', open 1900.0..1950.0, issued 2020.0",
+      "id": "credential.C4.task_open",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'refused' ('wrong_subject'), recomputed 'refused' ('task_closed')",
+      "id": "use.U7.outcome",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('task_closed')",
+      "id": "use.U8.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.credentials_task_bound",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "issued_to_an_agent_not_on_the_task",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'ephemeral' for 'agent:billing' on task 'T-1': 'crm.update' 'crm/customers/1042', issued by 'service:credential-broker'",
+      "id": "credential.C2.bound",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'refused' ('parameters_changed'), recomputed 'refused' ('wrong_subject')",
+      "id": "use.U3.outcome",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('wrong_subject')",
+      "id": "use.U4.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.credentials_task_bound",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "task_without_a_human_owner",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "task owner 'agent:planner', open 900.0..1500.0, issued 1000.0",
+      "id": "credential.C1.task_open",
+      "ok": false
+     },
+     {
+      "detail": "task owner 'agent:planner', open 900.0..1500.0, issued 1040.0",
+      "id": "credential.C2.task_open",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.credentials_task_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_parameter_digest",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'ephemeral' for 'agent:billing' on task 'T-2': 'invoice.send' 'billing/invoices/778', issued by 'service:credential-broker'",
+      "id": "credential.C3.bound",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.credentials_task_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "nonce_reused_across_credentials",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'ephemeral' for 'agent:billing' on task 'T-2': 'invoice.send' 'billing/invoices/778', issued by 'service:credential-broker'",
+      "id": "credential.C3.bound",
+      "ok": false
+     },
+     {
+      "detail": "'ephemeral' for 'agent:billing' on task 'T-2': 'invoice.read' 'billing/invoices/778', issued by 'service:credential-broker'",
+      "id": "credential.C4.bound",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'accepted', recomputed 'refused' ('wrong_nonce')",
+      "id": "use.U8.outcome",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.credentials_task_bound",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "log_out_of_time_order",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "8 uses",
+      "id": "uses.time_ordered",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_use_decided_correctly",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.zero_trust_certified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.credentialreview.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.credentialreview.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome over CDP (scripts/agentic75/prove_tryit.py)",
+  "note": "Each run selected the product and case in the public widget, clicked Run and read the rendered verdict.",
+  "runs": [
+   {
+    "case": "honest_broker_log",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND24 of 24 checks passedMatches the expected verdict for this case (SOUND).All 24 checks\u2713 credential.C1.bound 'epheme",
+    "surface": "cainstudio.online",
+    "url": "https://cainstudio.online/?a7517945352280#agentic75"
+   },
+   {
+    "case": "unused_credential_is_fine",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND24 of 24 checks passedMatches the expected verdict for this case (SOUND).All 24 checks\u2713 credential.C1.bound 'epheme",
+    "surface": "mcpgate.online",
+    "url": "https://mcpgate.online/?a7517945352451#agentic75"
+   },
+   {
+    "case": "honest_broker_log",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND24 of 24 checks passedMatches the expected verdict for this case (SOUND).All 24 checks\u2713 credential.C1.bound 'epheme",
+    "surface": "clawx.click",
+    "url": "https://clawx.click/?a7517945352662#agentic75"
+   },
+   {
+    "case": "unused_credential_is_fine",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND24 of 24 checks passedMatches the expected verdict for this case (SOUND).All 24 checks\u2713 credential.C1.bound 'epheme",
+    "surface": "huggingface",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?a7517945352803#agentic75"
+   },
+   {
+    "case": "honest_broker_log",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND24 of 24 checks passedMatches the expected verdict for this case (SOUND).All 24 checks\u2713 credential.C1.bound 'epheme",
+    "surface": "cainstudio.online",
+    "url": "https://cainstudio.online/?a7517945352964#agentic75"
+   },
+   {
+    "case": "unused_credential_is_fine",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND24 of 24 checks passedMatches the expected verdict for this case (SOUND).All 24 checks\u2713 credential.C1.bound 'epheme",
+    "surface": "huggingface",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?a7517945353185#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261113T020211Z",
+ "generated_at": "2026-11-13T02:02:11Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-021",
+ "space_commit": "2efcd00b"
+}

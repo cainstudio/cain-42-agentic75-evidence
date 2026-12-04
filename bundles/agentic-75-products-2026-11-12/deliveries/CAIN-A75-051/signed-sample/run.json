@@ -1,0 +1,298 @@
+{
+  "label": "Recomputes a composite agent identity: accountable human, operator, workload, purpose, an attenuating delegation chain, attested runtime, and a decaying evidence-based trust state. It does not query any registry or bureau.",
+  "public_key_b64": "l14E8c7ebS9IJjPaKGIv/xzNgYugWmaywm3G/iMZaqE=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "degraded 0.3 <= trusted 0.7",
+          "id": "policy.thresholds",
+          "ok": true
+        },
+        {
+          "detail": "accountable 'human:head-of-procurement'",
+          "id": "composite.accountable_human",
+          "ok": true
+        },
+        {
+          "detail": "operator 'org:acme'",
+          "id": "composite.operator",
+          "ok": true
+        },
+        {
+          "detail": "workload 'spiffe://acme.example/ns/procurement/sa/agent-7' in trust domain 'acme.example'",
+          "id": "composite.workload",
+          "ok": true
+        },
+        {
+          "detail": "purpose 'procurement'",
+          "id": "composite.purpose",
+          "ok": true
+        },
+        {
+          "detail": "public key committed by SHA-256",
+          "id": "composite.key",
+          "ok": true
+        },
+        {
+          "detail": "from 'human:head-of-procurement' after 'human:head-of-procurement'",
+          "id": "delegation.0.links",
+          "ok": true
+        },
+        {
+          "detail": "scopes only narrow",
+          "id": "delegation.0.attenuates",
+          "ok": true
+        },
+        {
+          "detail": "valid at the review time",
+          "id": "delegation.0.valid",
+          "ok": true
+        },
+        {
+          "detail": "from 'svc:procurement-orchestrator' after 'svc:procurement-orchestrator'",
+          "id": "delegation.1.links",
+          "ok": true
+        },
+        {
+          "detail": "scopes only narrow",
+          "id": "delegation.1.attenuates",
+          "ok": true
+        },
+        {
+          "detail": "valid at the review time",
+          "id": "delegation.1.valid",
+          "ok": true
+        },
+        {
+          "detail": "chain ends at 'agent:procure-7'",
+          "id": "delegation.ends_at_agent",
+          "ok": true
+        },
+        {
+          "detail": "1 fresh hashed model attestation(s)",
+          "id": "runtime.model",
+          "ok": true
+        },
+        {
+          "detail": "1 fresh hashed tool attestation(s)",
+          "id": "runtime.tool",
+          "ok": true
+        },
+        {
+          "detail": "'registration' from 'org:acme'",
+          "id": "evidence.0.usable",
+          "ok": true
+        },
+        {
+          "detail": "'workload_attestation' from 'spire:acme'",
+          "id": "evidence.1.usable",
+          "ok": true
+        },
+        {
+          "detail": "'behaviour_audit' from 'auditor:internal-risk'",
+          "id": "evidence.2.usable",
+          "ok": true
+        },
+        {
+          "detail": "'human_review' from 'human:security-lead'",
+          "id": "evidence.3.usable",
+          "ok": true
+        },
+        {
+          "detail": "stated 1.0 vs recomputed 1.0",
+          "id": "trust.score",
+          "ok": true
+        },
+        {
+          "detail": "stated 'TRUSTED' vs recomputed TRUSTED",
+          "id": "trust.state",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.composite_identity_complete",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.delegation_chain_valid",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.not_revoked",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.runtime_attested",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.trust_from_current_evidence",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:48Z",
+      "engine": "a75-051/1.0.0",
+      "extra": {
+        "computed": {
+          "composite_identity_complete": true,
+          "delegation_chain_valid": true,
+          "not_revoked": true,
+          "runtime_attested": true,
+          "trust_from_current_evidence": true
+        },
+        "effective_scopes": [
+          "po:create",
+          "vendor:read"
+        ],
+        "evidence_used": 4,
+        "fresh_non_registration": 3,
+        "revoked": false,
+        "trust_score": 1.0,
+        "trust_state": "TRUSTED"
+      },
+      "failed": [],
+      "label": "Recomputes a composite agent identity: accountable human, operator, workload, purpose, an attenuating delegation chain, attested runtime, and a decaying evidence-based trust state. It does not query any registry or bureau.",
+      "prev_record_hash": "8172d057e827582aeef3d1076985a15f9e1683cae7c6cede1b88bfe218e33726",
+      "public_key_b64": "l14E8c7ebS9IJjPaKGIv/xzNgYugWmaywm3G/iMZaqE=",
+      "record_hash": "0dbbfdcf2f668df5a481aec431392b94c0b0e47fd87380492a192ede4f6cc642",
+      "schema": "cain42.a75.agentidentity.record.v1",
+      "signature_b64": "YUV9m4mIqj/xpvNITkxrbe07i+1iBefcB4BVs7ENRSPfTOQntX/RbEL+L/xZ728qaeY/EU8hhr1Ju6LzKlFwBA==",
+      "sku": "CAIN-A75-051",
+      "subject": {
+        "agent": {
+          "accountable_human": "human:head-of-procurement",
+          "id": "agent:procure-7",
+          "key": {
+            "created_at": 1000.0,
+            "public_key_sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          "operator": {
+            "id": "org:acme",
+            "trust_domain": "acme.example"
+          },
+          "purpose": "procurement",
+          "workload_id": "spiffe://acme.example/ns/procurement/sa/agent-7"
+        },
+        "as_of": 100000.0,
+        "claims": {
+          "composite_identity_complete": true,
+          "delegation_chain_valid": true,
+          "not_revoked": true,
+          "runtime_attested": true,
+          "trust_from_current_evidence": true
+        },
+        "delegation": [
+          {
+            "expires_at": 200000.0,
+            "from": "human:head-of-procurement",
+            "id": "L1",
+            "issued_at": 50000.0,
+            "scopes": [
+              "po:create",
+              "po:read",
+              "vendor:read"
+            ],
+            "to": "svc:procurement-orchestrator"
+          },
+          {
+            "expires_at": 150000.0,
+            "from": "svc:procurement-orchestrator",
+            "id": "L2",
+            "issued_at": 60000.0,
+            "scopes": [
+              "po:create",
+              "vendor:read"
+            ],
+            "to": "agent:procure-7"
+          }
+        ],
+        "evidence": [
+          {
+            "issuer": "org:acme",
+            "observed_at": 1000.0,
+            "sha256": "4444444444444444444444444444444444444444444444444444444444444444",
+            "subject": "agent:procure-7",
+            "type": "registration"
+          },
+          {
+            "issuer": "spire:acme",
+            "observed_at": 99000.0,
+            "sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+            "subject": "agent:procure-7",
+            "type": "workload_attestation"
+          },
+          {
+            "issuer": "auditor:internal-risk",
+            "observed_at": 90000.0,
+            "sha256": "6666666666666666666666666666666666666666666666666666666666666666",
+            "subject": "agent:procure-7",
+            "type": "behaviour_audit"
+          },
+          {
+            "issuer": "human:security-lead",
+            "observed_at": 98000.0,
+            "sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+            "subject": "agent:procure-7",
+            "type": "human_review"
+          }
+        ],
+        "policy": {
+          "allowed_purposes": [
+            "procurement",
+            "invoice_matching"
+          ],
+          "degraded_threshold": 0.3,
+          "evidence_weights": {
+            "behaviour_audit": 0.3,
+            "human_review": 0.3,
+            "registration": 0.3,
+            "workload_attestation": 0.4
+          },
+          "half_life_s": 86400.0,
+          "max_evidence_age_s": 86400.0,
+          "required_runtime": [
+            "model",
+            "tool"
+          ],
+          "trusted_threshold": 0.7
+        },
+        "revocations": [],
+        "runtime": [
+          {
+            "kind": "model",
+            "name": "frontier-model",
+            "observed_at": 95000.0,
+            "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+            "version": "2026-10"
+          },
+          {
+            "kind": "tool",
+            "name": "erp-connector",
+            "observed_at": 96000.0,
+            "sha256": "3333333333333333333333333333333333333333333333333333333333333333",
+            "version": "4.2.1"
+          }
+        ],
+        "schema": "cain42.a75.agentidentity.review.v1",
+        "trust": {
+          "score": 1.0,
+          "state": "TRUSTED"
+        }
+      },
+      "subject_sha256": "049dabe978122fdbc447dd17b5d421acca8f2f0ef4aef4cec89e9f1003367209",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "06070f763501b8e1dd7a55e4b51cc896ba6ff2f9d7892e25607c682833484191",
+  "schema": "cain42.a75.agentidentity.run.v1",
+  "sku": "CAIN-A75-051",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

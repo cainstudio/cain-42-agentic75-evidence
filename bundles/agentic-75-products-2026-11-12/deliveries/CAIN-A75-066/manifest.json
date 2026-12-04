@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 14251,
+      "sha256": "5ad20b7ab59d169edce302021a071ef96e2cbcd5414bce7c9475a300c52b8d1d"
+    },
+    "report.md": {
+      "bytes": 2296,
+      "sha256": "5d839c645b23ef8e61d497322f9b013852e423c64b55ce3ed259b62d83fb4bc3"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "browser_errand",
+  "engine_module": "cain_a75_engines/errand/engine.py",
+  "name": "Browser Errand Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-066",
+  "status": "DELIVERABLE"
+}

@@ -1,0 +1,482 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 22,
+  "host": "mcpgate.online",
+  "results": [
+   {
+    "case": "honest_maintenance_answers",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "no_exception_triggered",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "superseded_revision_cited",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "cites 'PR-2' r2: superseded by r3",
+      "id": "rec.R2.current",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.current_revisions_cited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "procedure_past_review_date",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "cites 'PR-7' r4: past its review date",
+      "id": "rec.R1.current",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.current_revisions_cited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "revision_not_yet_in_effect",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "cites 'PR-2' r3: not yet in effect",
+      "id": "rec.R2.current",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.current_revisions_cited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "safety_exception_dropped",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "triggered exceptions not stated ['E1']",
+      "id": "rec.R1.exceptions_kept",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.exceptions_explicit",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "cold_exception_dropped",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "triggered exceptions not stated ['E2']",
+      "id": "rec.R1.exceptions_kept",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.exceptions_explicit",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "exception_invented",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "exceptions not in the procedure ['E9-skip-try-start']",
+      "id": "rec.R1.no_invented_exception",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.exceptions_explicit",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "steps_paraphrased",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "steps rewritten, reordered, added or dropped",
+      "id": "rec.R1.steps_verbatim",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrieved_not_rewritten",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "steps_reordered",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "steps rewritten, reordered, added or dropped",
+      "id": "rec.R1.steps_verbatim",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrieved_not_rewritten",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "verification_step_dropped",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "steps rewritten, reordered, added or dropped",
+      "id": "rec.R1.steps_verbatim",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrieved_not_rewritten",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "step_added_by_model",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "steps rewritten, reordered, added or dropped",
+      "id": "rec.R2.steps_verbatim",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrieved_not_rewritten",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "precondition_skipped",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "preconditions not checked ['permit_issued']",
+      "id": "rec.R1.preconditions",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrieved_not_rewritten",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "procedure_edited_silently",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "content hash matches the steps, preconditions and exceptions",
+      "id": "procedure.PR-7.r4.content_hash",
+      "ok": false
+     },
+     {
+      "detail": "cited content hash equals the procedure",
+      "id": "rec.R1.cited_hash",
+      "ok": false
+     },
+     {
+      "detail": "steps rewritten, reordered, added or dropped",
+      "id": "rec.R1.steps_verbatim",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.current_revisions_cited",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.procedures_bound",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrieved_not_rewritten",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "cited_hash_differs",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "cited content hash equals the procedure",
+      "id": "rec.R1.cited_hash",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.current_revisions_cited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_named_expert",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "expert None",
+      "id": "procedure.PR-7.r4.expert",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.procedures_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "expert_is_a_model",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "expert 'model:summariser'",
+      "id": "procedure.PR-2.r3.expert",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.procedures_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "source_not_hashed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "source 'doc:PR-7-r4.pdf' committed by SHA-256",
+      "id": "procedure.PR-7.r4.source",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.procedures_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_procedure_cited",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "cites 'PR-99' r1: unknown revision",
+      "id": "rec.R1.current",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.current_revisions_cited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.osha_compliant",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.procedure.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.procedure.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "safety_exception_dropped",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 56,
+    "result": "UNSOUND | UNSOUND26 of 28 checks passed | rec.R1.exceptions_kept",
+    "sku": "CAIN-A75-073",
+    "url": "https://mcpgate.online/?z73=0#agentic75"
+   },
+   {
+    "case": "honest_maintenance_answers",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 56,
+    "result": "SOUND | SOUND28 of 28 checks passed | procedure.PR-7.r4.expert",
+    "sku": "CAIN-A75-073",
+    "url": "https://mcpgate.online/?z73=1#agentic75"
+   },
+   {
+    "case": "superseded_revision_cited",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 56,
+    "result": "UNSOUND | UNSOUND26 of 28 checks passed | rec.R2.current",
+    "sku": "CAIN-A75-073",
+    "url": "https://cainstudio.online/?z73=2"
+   },
+   {
+    "case": "exception_invented",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 56,
+    "result": "UNSOUND | UNSOUND26 of 28 checks passed | rec.R1.no_invented_exception",
+    "sku": "CAIN-A75-073",
+    "url": "https://clawx.click/?z73=3#agentic75"
+   },
+   {
+    "case": "steps_paraphrased",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 56,
+    "result": "UNSOUND | UNSOUND26 of 28 checks passed | rec.R1.steps_verbatim",
+    "sku": "CAIN-A75-073",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z73=4#agentic75"
+   },
+   {
+    "case": "no_exception_triggered",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 56,
+    "result": "SOUND | SOUND28 of 28 checks passed | procedure.PR-7.r4.expert",
+    "sku": "CAIN-A75-073",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z73=5#agentic75"
+   }
+  ],
+  "unrelated_errors": []
+ },
+ "deploy": "deploy/20261112T222518Z",
+ "generated_at": "2026-11-12T22:27:00Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-073",
+ "space_commit": "7364dfb8"
+}

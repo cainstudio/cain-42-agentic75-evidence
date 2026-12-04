@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 15902,
+      "sha256": "61fdde120647a50d59937c32c6229e39266ae989b5a9bc395e0cd7ba67a236e9"
+    },
+    "report.md": {
+      "bytes": 2249,
+      "sha256": "00d279239e48f95656e64da86f4862e39ceb810677e15f3ba0425e648c62c6e6"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "industrial_knowledge",
+  "engine_module": "cain_a75_engines/procedure/engine.py",
+  "name": "Industrial Knowledge Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-073",
+  "status": "DELIVERABLE"
+}

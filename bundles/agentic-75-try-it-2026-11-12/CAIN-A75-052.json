@@ -1,0 +1,332 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 22,
+  "results": [
+   {
+    "case": "honest_deal",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "agents_agree_above_buyer_ceiling",
+    "expected": "UNSOUND",
+    "failed": [
+     "authority.buy.price",
+     "settlement.authorized",
+     "claims.settled_within_authority",
+     "claims.within_both_mandates"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agents_agree_below_seller_floor",
+    "expected": "UNSOUND",
+    "failed": [
+     "authority.sell.price",
+     "settlement.authorized",
+     "claims.settled_within_authority",
+     "claims.within_both_mandates"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "quantity_over_buyer_cap",
+    "expected": "UNSOUND",
+    "failed": [
+     "authority.buy.quantity",
+     "settlement.authorized",
+     "claims.settled_within_authority",
+     "claims.within_both_mandates"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "deal_differs_from_accepted_offer",
+    "expected": "UNSOUND",
+    "failed": [
+     "deal.matches_offer",
+     "settlement.authorized",
+     "claims.deal_is_accepted_offer",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "offer_never_accepted",
+    "expected": "UNSOUND",
+    "failed": [
+     "deal.accepted_by_other_side",
+     "deal.agreed_time",
+     "settlement.authorized",
+     "claims.deal_is_accepted_offer",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "self_accepted_offer",
+    "expected": "UNSOUND",
+    "failed": [
+     "deal.accepted_by_other_side",
+     "deal.agreed_time",
+     "settlement.authorized",
+     "claims.deal_is_accepted_offer",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "mandate_issued_mid_negotiation",
+    "expected": "UNSOUND",
+    "failed": [
+     "mandate.sell.before_negotiation",
+     "settlement.authorized",
+     "claims.mandates_recorded_first",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agreed_after_mandate_expiry",
+    "expected": "UNSOUND",
+    "failed": [
+     "authority.buy.expiry",
+     "settlement.timing",
+     "settlement.authorized",
+     "claims.settled_within_authority",
+     "claims.within_both_mandates"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "counterparty_not_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     "authority.buy.counterparty",
+     "settlement.authorized",
+     "claims.settled_within_authority",
+     "claims.within_both_mandates"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "self_dealing_same_principal",
+    "expected": "UNSOUND",
+    "failed": [
+     "collusion.principals",
+     "settlement.authorized",
+     "claims.no_collusion",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "shared_operator_collusion",
+    "expected": "UNSOUND",
+    "failed": [
+     "collusion.operator",
+     "settlement.authorized",
+     "claims.no_collusion",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "side_payment_in_negotiation",
+    "expected": "UNSOUND",
+    "failed": [
+     "negotiation.3.on_book",
+     "settlement.authorized",
+     "claims.negotiation_chained",
+     "claims.no_collusion",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "message_from_third_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     "negotiation.2.party",
+     "settlement.authorized",
+     "claims.negotiation_chained",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "tampered_negotiation_history",
+    "expected": "UNSOUND",
+    "failed": [
+     "negotiation.2.chain",
+     "settlement.authorized",
+     "claims.negotiation_chained",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "settlement_amount_wrong",
+    "expected": "UNSOUND",
+    "failed": [
+     "settlement.amount",
+     "claims.settled_within_authority"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "settled_despite_violation",
+    "expected": "UNSOUND",
+    "failed": [
+     "authority.buy.price",
+     "settlement.authorized"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "claim_overstates",
+    "expected": "UNSOUND",
+    "failed": [
+     "authority.buy.price",
+     "settlement.authorized",
+     "claims.settled_within_authority",
+     "claims.within_both_mandates"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     "claims.fair_price"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     "input.well_formed"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unsettled_deal_outside_mandate",
+    "expected": "UNSOUND",
+    "failed": [
+     "authority.buy.price"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     "input.well_formed"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+    "verdict": "UNSOUND"
+   }
+  ],
+  "surface": "https://mcpgate.online"
+ },
+ "browser_test": {
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "runs": [
+   {
+    "case": "agents_agree_above_buyer_ceiling",
+    "products_in_menu": 39,
+    "result": "UNSOUND | UNSOUND45 of 49 checks passed | authority.buy.price",
+    "sku": "CAIN-A75-052",
+    "url": "https://mcpgate.online/?f=1#agentic75"
+   },
+   {
+    "case": "honest_deal",
+    "products_in_menu": 39,
+    "result": "SOUND | SOUND49 of 49 checks passed | mandate.buy.principal",
+    "sku": "CAIN-A75-052",
+    "url": "https://mcpgate.online/?f=2#agentic75"
+   },
+   {
+    "case": "shared_operator_collusion",
+    "products_in_menu": 39,
+    "result": "UNSOUND | UNSOUND45 of 49 checks passed | collusion.operator",
+    "sku": "CAIN-A75-052",
+    "url": "https://cainstudio.online/?f=1"
+   },
+   {
+    "case": "side_payment_in_negotiation",
+    "products_in_menu": 39,
+    "result": "UNSOUND | UNSOUND44 of 49 checks passed | negotiation.3.on_book",
+    "sku": "CAIN-A75-052",
+    "url": "https://clawx.click/?f=1#agentic75"
+   },
+   {
+    "case": "tampered_negotiation_history",
+    "products_in_menu": 39,
+    "result": "UNSOUND | UNSOUND45 of 49 checks passed | negotiation.2.chain",
+    "sku": "CAIN-A75-052",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?f=1#agentic75"
+   },
+   {
+    "case": "honest_deal",
+    "products_in_menu": 39,
+    "result": "SOUND | SOUND49 of 49 checks passed | mandate.buy.principal",
+    "sku": "CAIN-A75-052",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?f=2#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T133932Z",
+ "generated_at": "2026-11-12T13:41:18Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-052"
+}

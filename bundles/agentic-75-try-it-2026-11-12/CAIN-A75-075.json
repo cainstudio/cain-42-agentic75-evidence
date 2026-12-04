@@ -1,0 +1,492 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 22,
+  "host": "mcpgate.online",
+  "results": [
+   {
+    "case": "honest_delegation_study",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "estimate_labelled_as_estimate",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "estimate_reported_as_observed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "observed time saved stated 431.5 over 5 units; recomputed 112.0 over 2 units with a measured baseline",
+      "id": "separation.time_saved",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.estimates_separated",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "time_saved_without_basis",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "time saved without a basis {'minutes': 431.5}",
+      "id": "separation.time_saved",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.estimates_separated",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "duration_understated",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 12.0 min, run record 42.0 min",
+      "id": "unit.U3.observed_duration",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.durations_observed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "run_record_missing",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "run record afafafafafaf for 'agent:coding-agent'",
+      "id": "unit.U1.run_record",
+      "ok": false
+     },
+     {
+      "detail": "stated 18.0 min, run record 0.0 min",
+      "id": "unit.U1.observed_duration",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.durations_observed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "run_record_from_another_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "run record bfbfbfbfbfbf for 'agent:coding-agent'",
+      "id": "unit.U2.run_record",
+      "ok": false
+     },
+     {
+      "detail": "stated 25.0 min, run record 0.0 min",
+      "id": "unit.U2.observed_duration",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.durations_observed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "task_outside_grant",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "task by 'human:dev-ana' under grant 'G-1' for 'deploy_to_prod'",
+      "id": "unit.U3.authorised",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.units_authorised",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "grant_expired_before_start",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "task by 'human:dev-ana' under grant 'G-1' for 'refactor'",
+      "id": "unit.U3.authorised",
+      "ok": false
+     },
+     {
+      "detail": "task by 'human:dev-ana' under grant 'G-1' for 'bugfix'",
+      "id": "unit.U4.authorised",
+      "ok": false
+     },
+     {
+      "detail": "task by 'human:dev-ana' under grant 'G-1' for 'docs'",
+      "id": "unit.U5.authorised",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.units_authorised",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "delegated_by_another_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "task by 'agent:orchestrator' under grant 'G-1' for 'docs'",
+      "id": "unit.U5.authorised",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.units_authorised",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "task_not_hashed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "task by 'human:dev-ana' under grant 'G-1' for 'bugfix'",
+      "id": "unit.U4.authorised",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.units_authorised",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_reviewed_its_own_work",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "result 'accepted', reviewer 'agent:coding-agent'",
+      "id": "unit.U1.reviewed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.outcomes_reviewed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_reviewer",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "result 'accepted', reviewer None",
+      "id": "unit.U3.reviewed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.outcomes_reviewed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "rework_not_recorded",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "no rework recorded",
+      "id": "unit.U2.rework",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.outcomes_reviewed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "rework_hidden_as_accepted",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "unexpected rework of 20.0 min on a 'accepted' unit",
+      "id": "unit.U2.rework",
+      "ok": false
+     },
+     {
+      "detail": "stated 20.0, recomputed 0.0",
+      "id": "published.rework_minutes",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.method_published",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.outcomes_reviewed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "rejected_unit_dropped_from_counts",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated [5, 3, 1, 0], recomputed [5, 3, 1, 1]",
+      "id": "published.counts",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.method_published",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "rework_rate_understated",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 0.0, recomputed 0.2",
+      "id": "published.rework_rate",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.method_published",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "estimated_minutes_inflated",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 900.0, recomputed 555.0",
+      "id": "published.estimated_minutes",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.method_published",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "method_not_published",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "method []",
+      "id": "published.method",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.method_published",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.ten_x_productivity",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.delegation.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.delegation.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "estimate_reported_as_observed",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 59,
+    "result": "UNSOUND | UNSOUND35 of 37 checks passed | separation.time_saved",
+    "sku": "CAIN-A75-075",
+    "url": "https://mcpgate.online/?z75=0#agentic75"
+   },
+   {
+    "case": "honest_delegation_study",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 59,
+    "result": "SOUND | SOUND37 of 37 checks passed | unit.U1.authorised",
+    "sku": "CAIN-A75-075",
+    "url": "https://mcpgate.online/?z75=1#agentic75"
+   },
+   {
+    "case": "rework_hidden_as_accepted",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 59,
+    "result": "UNSOUND | UNSOUND33 of 37 checks passed | unit.U2.rework",
+    "sku": "CAIN-A75-075",
+    "url": "https://cainstudio.online/?z75=2"
+   },
+   {
+    "case": "agent_reviewed_its_own_work",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 59,
+    "result": "UNSOUND | UNSOUND35 of 37 checks passed | unit.U1.reviewed",
+    "sku": "CAIN-A75-075",
+    "url": "https://clawx.click/?z75=3#agentic75"
+   },
+   {
+    "case": "duration_understated",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 59,
+    "result": "UNSOUND | UNSOUND35 of 37 checks passed | unit.U3.observed_duration",
+    "sku": "CAIN-A75-075",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z75=4#agentic75"
+   },
+   {
+    "case": "estimate_labelled_as_estimate",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 59,
+    "result": "SOUND | SOUND37 of 37 checks passed | unit.U1.authorised",
+    "sku": "CAIN-A75-075",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z75=5#agentic75"
+   }
+  ],
+  "unrelated_errors": []
+ },
+ "deploy": "deploy/20261112T230519Z",
+ "generated_at": "2026-11-12T23:08:07Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-075",
+ "space_commit": "2efcd00b"
+}

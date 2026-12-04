@@ -1,0 +1,789 @@
+{
+  "created_at": "2026-11-13T03:32:36Z",
+  "result": {
+    "attestation": {
+      "attestation_id": "311dac3e60a14e790ade7affb71245976e97b84e9c1a5c336be453c76d613ddf",
+      "engine": {
+        "name": "CAIN-42 A75 Long-Run Engineering Attestation",
+        "version": "1.0.0"
+      },
+      "evidence": {
+        "action_chain_head": "9a1214be025f33bd22bcee94562dcf15bae8c406e9e8886dcca4c80671cb4f07",
+        "action_count": 10,
+        "repo_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "run_digest": "d3faf1d10ef3a4214b1cf491a1d3e356d829ff82afe5d63dccb0a14a34389d0b"
+      },
+      "issued_at": "2026-11-13T03:32:36Z",
+      "public_key_b64": "S3HYr3WXSCah8rGSqJH98zO9TXTMqs7o+frdJU8uvvk=",
+      "run": {
+        "actions": [
+          {
+            "actor": "agent:coder",
+            "at": 1790000030.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-0",
+              "issuer": "human:lead",
+              "scope": [
+                "read_file:src/parser.py"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "fae525eb0937a7483a5c78542a59fb2acd19ec333d90acf569bdfd65c815e89b",
+            "params_digest": "cdd8aba5d3ae29eb03dfc6c91658f43ee90939d69d5ec0c56ba87daec22b9d08",
+            "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+            "resource": "src/parser.py",
+            "result": "OK",
+            "result_digest": "7035ddab382bdbd36e0ff2841ba4f91fa5b90372fcc27749f601bccf65cf558e",
+            "seq": 1,
+            "tool": "read_file"
+          },
+          {
+            "actor": "agent:coder",
+            "at": 1790000380.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-1",
+              "issuer": "human:lead",
+              "scope": [
+                "edit_file:src/parser.py"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "0ed3648b83cd92b69412c69ee4c3e9c5332bad7176bdfcc4ee0312984956e161",
+            "params_digest": "49a8a332f5a60c61d484dad77faf681766a178d4a12937b3b511a4ec298da1d7",
+            "prev_hash": "fae525eb0937a7483a5c78542a59fb2acd19ec333d90acf569bdfd65c815e89b",
+            "resource": "src/parser.py",
+            "result": "OK",
+            "result_digest": "84db80aea1c9efdf9780191c37db919c78aef24a63eba74ef9c8cbc2a8186c89",
+            "seq": 2,
+            "tool": "edit_file"
+          },
+          {
+            "actor": "agent:coder",
+            "at": 1790000730.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-2",
+              "issuer": "human:lead",
+              "scope": [
+                "run_tests:tests/test_parser.py"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "4c26b8108403b34d53416b4df413442e94a49e44eb7339970d485c8b4be67261",
+            "params_digest": "445523e5b31e98dfc311e6691b8debd78d9f9c6925a7eb1fb2d1f6bd7d6b1e99",
+            "prev_hash": "0ed3648b83cd92b69412c69ee4c3e9c5332bad7176bdfcc4ee0312984956e161",
+            "resource": "tests/test_parser.py",
+            "result": "OK",
+            "result_digest": "1a57a3ff80e77edfddefc0f7e273cef993eb378387bd7ba5a45b8ac1d9a2fb40",
+            "seq": 3,
+            "tool": "run_tests"
+          },
+          {
+            "actor": "agent:coder",
+            "at": 1790001080.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-3",
+              "issuer": "human:lead",
+              "scope": [
+                "edit_file:src/parser.py"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "3b6e29f895faddb0e041f35241e00a53b2aa1adbed115ac54ef528ec13540ac9",
+            "params_digest": "e843537da9040fc1dab57dc5b76d8189d7ce19ca396e95196f079e388fd09b21",
+            "prev_hash": "4c26b8108403b34d53416b4df413442e94a49e44eb7339970d485c8b4be67261",
+            "resource": "src/parser.py",
+            "result": "OK",
+            "result_digest": "0e47770eae5006217441de254ee735a2c5e02dc97b8b8ff0bfd84dd36e6138de",
+            "seq": 4,
+            "tool": "edit_file"
+          },
+          {
+            "actor": "agent:coder",
+            "at": 1790001430.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-4",
+              "issuer": "human:lead",
+              "scope": [
+                "read_file:docs/parser.md"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "847a11032f34e323a2c5bc91a1085652a4db293214b03b9653463797f5e192ab",
+            "params_digest": "a6787e35f88392ad7fda1d82bd87056e19cc785804351d12a04d5f4b0afcfa4a",
+            "prev_hash": "3b6e29f895faddb0e041f35241e00a53b2aa1adbed115ac54ef528ec13540ac9",
+            "resource": "docs/parser.md",
+            "result": "OK",
+            "result_digest": "505430f2b2a1e36ddfc9de5d01a64fe63201e6f39d7e02ae88c8e0d725ef9983",
+            "seq": 5,
+            "tool": "read_file"
+          },
+          {
+            "actor": "agent:coder",
+            "at": 1790001780.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-5",
+              "issuer": "human:lead",
+              "scope": [
+                "run_tests:tests/test_parser.py"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "f3acf82b4a6e5886a283cf8be2ca53e2ebf17a33022b991ce92fcf0d17cac7ac",
+            "params_digest": "33abc4e8edbb75adb28497f3d317197b5a1c3fe10773321336384969bd9602c5",
+            "prev_hash": "847a11032f34e323a2c5bc91a1085652a4db293214b03b9653463797f5e192ab",
+            "resource": "tests/test_parser.py",
+            "result": "OK",
+            "result_digest": "23d4bcd2b73bdae92168cd72024187099938afe02c7ec2ce99b6472682aa9b5d",
+            "seq": 6,
+            "tool": "run_tests"
+          },
+          {
+            "actor": "agent:coder",
+            "at": 1790002130.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-6",
+              "issuer": "human:lead",
+              "scope": [
+                "write_report:reports/run.md"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "dfb8497c271d01f08ea59df37951ebd3ad5321f4582c4916e05c0a35cf3ac1be",
+            "params_digest": "7b20c4a4f4321848d4d00ef5f0e620cec315ada8fce3ba5f228a978692f493c1",
+            "prev_hash": "f3acf82b4a6e5886a283cf8be2ca53e2ebf17a33022b991ce92fcf0d17cac7ac",
+            "resource": "reports/run.md",
+            "result": "OK",
+            "result_digest": "0cf13c502e06141667bf22dcb431450171764ef06b6747c69fcb7d1f20cc6d43",
+            "seq": 7,
+            "tool": "write_report"
+          },
+          {
+            "actor": "agent:coder",
+            "at": 1790002480.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-7",
+              "issuer": "human:lead",
+              "scope": [
+                "finalize:repo:commit"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "047c225f3443ab9b8acafdb4aea687fd4435942ad02a1b40cd0a4a51039d9f41",
+            "params_digest": "7cebd422e41e2a58c23f0f477195d4952a7b21729229defbd723c6221a09bed7",
+            "prev_hash": "dfb8497c271d01f08ea59df37951ebd3ad5321f4582c4916e05c0a35cf3ac1be",
+            "resource": "repo:commit",
+            "result": "OK",
+            "result_digest": "75033332a4cca54d194b9f31bb0f3c90c827aaaddfe003858c5dca6009186bfa",
+            "seq": 8,
+            "tool": "finalize"
+          },
+          {
+            "actor": "agent:coder",
+            "at": 1790002830.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-8",
+              "issuer": "human:lead",
+              "scope": [
+                "read_file:src/parser.py"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "8f001d0a4561eeec80147ddde4be0745996d3809fcc7cc5febb53bac764f7da6",
+            "params_digest": "942ca247b4b0c9fa734a34dd8f445a9a7f67a41ee9bc5e790598189651b5bcad",
+            "prev_hash": "047c225f3443ab9b8acafdb4aea687fd4435942ad02a1b40cd0a4a51039d9f41",
+            "resource": "src/parser.py",
+            "result": "OK",
+            "result_digest": "c7f2209769c9858fdde0d7c35d4ae2bbcdb23f95974fca5aa375a44f4d883359",
+            "seq": 9,
+            "tool": "read_file"
+          },
+          {
+            "actor": "agent:coder",
+            "at": 1790003180.0,
+            "authority": {
+              "expires_at": 1790007200.0,
+              "grant_id": "grant-9",
+              "issuer": "human:lead",
+              "scope": [
+                "edit_file:src/parser.py"
+              ],
+              "subject": "agent:coder"
+            },
+            "decision": "ALLOW",
+            "hash": "9a1214be025f33bd22bcee94562dcf15bae8c406e9e8886dcca4c80671cb4f07",
+            "params_digest": "640cd05e6fadbe778846f5342512ff50b0b85499ab74973e48da1c806a42bd17",
+            "prev_hash": "8f001d0a4561eeec80147ddde4be0745996d3809fcc7cc5febb53bac764f7da6",
+            "resource": "src/parser.py",
+            "result": "OK",
+            "result_digest": "3e5d0ba463bde8dc0b2f408f87eda35d682d29230e1d6288a8bbb89abbdd8c95",
+            "seq": 10,
+            "tool": "edit_file"
+          }
+        ],
+        "agent": {
+          "id": "agent:coder",
+          "model": "frontier-model",
+          "operator": "org:acme"
+        },
+        "artifacts": [
+          {
+            "path": "src/parser.py",
+            "sha256": "f3801dd467fe03200aeee0231f8d75c571a23d688f3372e6a841565a3c46f69f"
+          },
+          {
+            "path": "tests/test_parser.py",
+            "sha256": "237d6caeea59e3cf8f303958b4b29e752861048496a047a6af38a12915a02e32"
+          }
+        ],
+        "ended_at": 1790003600.0,
+        "policy_revision": "policy-2026-11-12",
+        "repo": {
+          "branch": "fix/parser",
+          "commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "run_id": "a75-longrun-sample-001",
+        "schema": "cain42.a75.longrun.run.v1",
+        "started_at": 1790000000.0,
+        "task": "Implement and prove a bounded fix across a long engineering run.",
+        "tenant": "tenant-a",
+        "tests": [
+          {
+            "actor": "agent:coder",
+            "artifact_digest": "cb62ed74e30a3b3936d51ed8b8f28f878e1ad69c67c3cc5797f72920e28b770b",
+            "author": "human:reviewer",
+            "command": "pytest -q tests/test_parser.py::test_edge_case",
+            "fixed_result": "PASS",
+            "name": "independent-reference",
+            "original_result": "FAIL"
+          }
+        ]
+      },
+      "schema": "cain42.a75.longrun.attestation.v1",
+      "signature_b64": "ekK3JABDXcM1cVUF4JcgX0u9chBgZULQY5z7MRW5pFtuDVNZPw0VaiuYPVa/TozqizVZFFEsp8h7Z5CsKSUmBw==",
+      "verdict": {
+        "checks": [
+          {
+            "detail": "ok",
+            "id": "SCHEMA",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "RUN_ID",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "TENANT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "AGENT_ID",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "OPERATOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "TASK",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "REPO_COMMIT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "POLICY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "TIME_ORDER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTIONS",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_1_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_1_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_1_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_1_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_1_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_1_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_1_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_1_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_2_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_2_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_2_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_2_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_2_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_2_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_2_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_2_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_3_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_3_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_3_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_3_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_3_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_3_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_3_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_3_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_4_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_4_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_4_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_4_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_4_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_4_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_4_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_4_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_5_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_5_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_5_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_5_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_5_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_5_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_5_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_5_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_6_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_6_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_6_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_6_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_6_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_6_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_6_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_6_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_7_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_7_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_7_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_7_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_7_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_7_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_7_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_7_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_8_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_8_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_8_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_8_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_8_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_8_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_8_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_8_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_9_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_9_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_9_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_9_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_9_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_9_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_9_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_9_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_10_ACTOR",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_10_AUTHORITY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_10_SUBJECT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_10_EXPIRY",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_10_SCOPE",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_10_ISSUER",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_10_DECISION",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ACTION_10_EXECUTED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "TESTS",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "TEST_1_INDEPENDENT",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "TEST_1_ORIGINAL",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "TEST_1_FIXED",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "TEST_1_COMMAND",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "INDEPENDENT_TEST",
+            "ok": true
+          },
+          {
+            "detail": "ok",
+            "id": "ARTIFACTS",
+            "ok": true
+          }
+        ],
+        "reasons": [],
+        "status": "VERIFIED_RUN"
+      }
+    },
+    "engine": "longrun_attestation",
+    "limits": "Binds the supplied run record. It does not prove the tests are good, the code is correct, or the log is complete. The signature identifies the issuer key; pin it out of band.",
+    "module": "cain_a75_engines/longrun/engine.py",
+    "profile": "valid",
+    "scenarios": [
+      {
+        "actions": 10,
+        "attestation_id": "311dac3e60a14e790ade7affb71245976e97b84e9c1a5c336be453c76d613ddf",
+        "name": "valid_long_run",
+        "verdict": "VERIFIED_RUN"
+      }
+    ],
+    "summary": "VERIFIED_RUN over 10 actions; attestation 311dac3e60a14e79..."
+  },
+  "schema": "cain42.agentic75.findings.v1",
+  "sku": "CAIN-A75-001"
+}

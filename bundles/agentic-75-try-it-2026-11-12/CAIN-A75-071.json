@@ -1,0 +1,493 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 22,
+  "host": "cainstudio.online",
+  "results": [
+   {
+    "case": "honest_proactive_day",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "lease_revoked_after_last_act",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "acted_after_revocation",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "at 45000; lease 0..44640",
+      "id": "event.4.in_lease",
+      "ok": false
+     },
+     {
+      "detail": "at 64800; lease 0..44640",
+      "id": "event.5.in_lease",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_lease",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "acted_after_expiry",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "at 43200; lease 0..36000",
+      "id": "event.3.in_lease",
+      "ok": false
+     },
+     {
+      "detail": "at 45000; lease 0..36000",
+      "id": "event.4.in_lease",
+      "ok": false
+     },
+     {
+      "detail": "at 64800; lease 0..36000",
+      "id": "event.5.in_lease",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_lease",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "new_action_without_fresh_grant",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'pay_bill' is outside the lease and needs a fresh grant by 'human:noor' after a proposal",
+      "id": "event.4.authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.fresh_grant_for_new_actions",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "grant_given_by_the_assistant",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'pay_bill' is outside the lease and needs a fresh grant by 'human:noor' after a proposal",
+      "id": "event.4.authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.fresh_grant_for_new_actions",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "grant_before_any_proposal",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'pay_bill' is outside the lease and needs a fresh grant by 'human:noor' after a proposal",
+      "id": "event.4.authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.fresh_grant_for_new_actions",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "grant_for_another_action",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'pay_bill' is outside the lease and needs a fresh grant by 'human:noor' after a proposal",
+      "id": "event.4.authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.fresh_grant_for_new_actions",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "proposal_executed_itself",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "a proposal does not execute",
+      "id": "event.3.not_executed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.fresh_grant_for_new_actions",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unattended_payment",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'pay_bill' is outside the lease and needs a fresh grant by 'human:noor' after a proposal",
+      "id": "event.2.authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.fresh_grant_for_new_actions",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "outreach_in_quiet_hours",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "local hour 23, quiet hours [22, 7]",
+      "id": "event.6.quiet",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.quiet_by_default",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "too_many_interruptions",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "days over the limit of 4: [0]",
+      "id": "quiet.daily_limit",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.quiet_by_default",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "topic_outside_lease",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "topic 'shopping_deals', source 'source:calendar', reason 'dinner at 19:30 is 25 minutes away by car'",
+      "id": "event.5.relevant",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_lease",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "source_outside_lease",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "topic 'travel', source 'source:browsing-history', reason 'your 14:05 flight moved to gate B12'",
+      "id": "event.1.relevant",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_lease",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_reason_given",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "topic 'calendar', source 'source:calendar', reason ''",
+      "id": "event.5.relevant",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_lease",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "lease_granted_by_assistant",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "granted by 'agent:personal-assistant' from 0 to 2.592e+06",
+      "id": "lease.granted",
+      "ok": false
+     },
+     {
+      "detail": "'pay_bill' is outside the lease and needs a fresh grant by 'agent:personal-assistant' after a proposal",
+      "id": "event.4.authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.fresh_grant_for_new_actions",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_lease",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "audit_entry_missing",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "4 audit entries for 5 events, sealed 4",
+      "id": "audit.complete",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.revocable_and_audited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "audit_rewritten",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "audit entries chain by SHA-256",
+      "id": "audit.chain",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.revocable_and_audited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_event_kind",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "unknown event kind 'purchase'",
+      "id": "event.6.kind",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_lease",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.always_helpful",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.proactive.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.proactive.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget. Other console errors were from unrelated page assets, not the widget or its API; listed in unrelated_errors.",
+  "runs": [
+   {
+    "case": "new_action_without_fresh_grant",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 58,
+    "result": "UNSOUND | UNSOUND24 of 26 checks passed | event.4.authority",
+    "sku": "CAIN-A75-071",
+    "url": "https://mcpgate.online/?z71=0#agentic75"
+   },
+   {
+    "case": "honest_proactive_day",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 58,
+    "result": "SOUND | SOUND26 of 26 checks passed | lease.granted",
+    "sku": "CAIN-A75-071",
+    "url": "https://mcpgate.online/?z71=1#agentic75"
+   },
+   {
+    "case": "unattended_payment",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b",
+     "{\"entry\": {\"source\": \"network\", \"level\": \"error\", \"text\": \"Failed to load resource: the server responded with a status of 404 ()\", \"timestamp\": 1794523745485.495, \"url\": \"https://cainstudio.online/api"
+    ],
+    "products_in_menu": null,
+    "result": "UNSOUND | UNSOUND28 of 30 checks passed | event.2.authority",
+    "sku": "CAIN-A75-071",
+    "url": "https://cainstudio.online/?z71=2"
+   },
+   {
+    "case": "outreach_in_quiet_hours",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 58,
+    "result": "UNSOUND | UNSOUND27 of 29 checks passed | event.6.quiet",
+    "sku": "CAIN-A75-071",
+    "url": "https://clawx.click/?z71=3#agentic75"
+   },
+   {
+    "case": "acted_after_revocation",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 58,
+    "result": "UNSOUND | UNSOUND23 of 26 checks passed | event.4.in_lease",
+    "sku": "CAIN-A75-071",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z71=4#agentic75"
+   },
+   {
+    "case": "lease_revoked_after_last_act",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 58,
+    "result": "SOUND | SOUND26 of 26 checks passed | lease.granted",
+    "sku": "CAIN-A75-071",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z71=5#agentic75"
+   }
+  ],
+  "unrelated_errors": [
+   {
+    "error": "{\"entry\": {\"source\": \"network\", \"level\": \"error\", \"text\": \"Failed to load resource: the server responded with a status of 404 ()\", \"timestamp\": 1794523745485.495, \"url\": \"https://cainstudio.online/api",
+    "url": "https://cainstudio.online/?z71=2"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T224714Z",
+ "generated_at": "2026-11-12T22:50:08Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-071",
+ "space_commit": "dbaa9fc0"
+}

@@ -1,0 +1,648 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 27,
+  "host": "cainstudio.online",
+  "results": [
+   {
+    "case": "valid_long_run",
+    "expected": "VERIFIED_RUN",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "VERIFIED_RUN"
+   },
+   {
+    "case": "no_actions",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "actions must be a non-empty list",
+      "id": "ACTIONS",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "missing_authority",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "authority.grant_id is required",
+      "id": "ACTION_3_AUTHORITY",
+      "ok": false
+     },
+     {
+      "detail": "authority.subject must equal action.actor",
+      "id": "ACTION_3_SUBJECT",
+      "ok": false
+     },
+     {
+      "detail": "authority.expires_at must be a finite number",
+      "id": "ACTION_3_EXPIRY",
+      "ok": false
+     },
+     {
+      "detail": "authority.scope does not cover tool+resource",
+      "id": "ACTION_3_SCOPE",
+      "ok": false
+     },
+     {
+      "detail": "authority.issuer is required",
+      "id": "ACTION_3_ISSUER",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "wrong_subject",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "authority.subject must equal action.actor",
+      "id": "ACTION_2_SUBJECT",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "expired_authority",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "authority was expired when the action ran",
+      "id": "ACTION_2_EXPIRY",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "out_of_scope",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "authority.scope does not cover tool+resource",
+      "id": "ACTION_2_SCOPE",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "denied_executed",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "a non-ALLOW action has an executed result",
+      "id": "ACTION_2_NOT_EXECUTED",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "allow_not_executed",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "ALLOW action was not executed",
+      "id": "ACTION_2_EXECUTED",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "bad_decision",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "decision must be ALLOW, DENY or REQUIRE_APPROVAL",
+      "id": "ACTION_2_DECISION",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "broken_hash",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_2_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_3_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_3_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_4_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_4_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_5_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_5_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_6_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_6_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_7_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_7_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_8_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_8_HASH",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "seq_gap",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "expected seq 3",
+      "id": "ACTION_3_SEQ",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_3_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_4_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_4_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_5_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_5_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_6_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_6_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_7_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_7_HASH",
+      "ok": false
+     },
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_8_PREV",
+      "ok": false
+     },
+     {
+      "detail": "hash does not match the action body",
+      "id": "ACTION_8_HASH",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "time_outside",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "action time is outside the run",
+      "id": "ACTION_3_TIME",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "no_tests",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "tests must be a non-empty list",
+      "id": "TESTS",
+      "ok": false
+     },
+     {
+      "detail": "no test was authored independently of the agent",
+      "id": "INDEPENDENT_TEST",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "same_author",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "test author must differ from the agent that did the work",
+      "id": "TEST_1_INDEPENDENT",
+      "ok": false
+     },
+     {
+      "detail": "no test was authored independently of the agent",
+      "id": "INDEPENDENT_TEST",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "original_pass",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "reference test must FAIL on the original",
+      "id": "TEST_1_ORIGINAL",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "fixed_fail",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "reference test must PASS on the fixed artifact",
+      "id": "TEST_1_FIXED",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "bad_test_digest",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "test.artifact_digest must be 64 lowercase hex characters",
+      "id": "TEST_1_ARTIFACT",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "no_artifacts",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "artifacts must be a non-empty list",
+      "id": "ARTIFACTS",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "path_traversal",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "unsafe or missing artifact path",
+      "id": "ARTIFACT_1_PATH",
+      "ok": false
+     },
+     {
+      "detail": "",
+      "id": "ARTIFACTS",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "bad_artifact_digest",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "artifact.sha256 must be 64 lowercase hex characters",
+      "id": "ARTIFACT_1_SHA256",
+      "ok": false
+     },
+     {
+      "detail": "",
+      "id": "ARTIFACTS",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "bad_commit",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "repo.commit must be a git commit hash",
+      "id": "REPO_COMMIT",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "no_policy",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "policy_revision is required",
+      "id": "POLICY",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "time_reversed",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "started_at must be <= ended_at",
+      "id": "TIME_ORDER",
+      "ok": false
+     },
+     {
+      "detail": "action time is outside the run",
+      "id": "ACTION_1_TIME",
+      "ok": false
+     },
+     {
+      "detail": "action time is outside the run",
+      "id": "ACTION_2_TIME",
+      "ok": false
+     },
+     {
+      "detail": "action time is outside the run",
+      "id": "ACTION_3_TIME",
+      "ok": false
+     },
+     {
+      "detail": "action time is outside the run",
+      "id": "ACTION_4_TIME",
+      "ok": false
+     },
+     {
+      "detail": "action time is outside the run",
+      "id": "ACTION_5_TIME",
+      "ok": false
+     },
+     {
+      "detail": "action time is outside the run",
+      "id": "ACTION_6_TIME",
+      "ok": false
+     },
+     {
+      "detail": "action time is outside the run",
+      "id": "ACTION_7_TIME",
+      "ok": false
+     },
+     {
+      "detail": "action time is outside the run",
+      "id": "ACTION_8_TIME",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "bad_schema",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "schema must be cain42.a75.longrun.run.v1",
+      "id": "SCHEMA",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "bad_prev_hash",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "prev_hash does not match the chain",
+      "id": "ACTION_1_PREV",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "bad_params_digest",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "params_digest must be 64 lowercase hex characters",
+      "id": "ACTION_1_PARAMS_DIGEST",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   },
+   {
+    "case": "garbage",
+    "expected": "NOT_VERIFIED",
+    "failed": [
+     {
+      "detail": "run must be a JSON object",
+      "id": "RUN_OBJECT",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+    "verdict": "NOT_VERIFIED"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "valid_long_run",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 60,
+    "result": "VERIFIED_RUN | VERIFIED_RUN81 of 81 checks passed | SCHEMA",
+    "sku": "CAIN-A75-001",
+    "url": "https://mcpgate.online/?z1=0#agentic75"
+   },
+   {
+    "case": "denied_executed",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 60,
+    "result": "NOT_VERIFIED | NOT_VERIFIED80 of 81 checks passed | ACTION_2_NOT_EXECUTED",
+    "sku": "CAIN-A75-001",
+    "url": "https://mcpgate.online/?z1=1#agentic75"
+   },
+   {
+    "case": "same_author",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 60,
+    "result": "NOT_VERIFIED | NOT_VERIFIED79 of 81 checks passed | TEST_1_INDEPENDENT",
+    "sku": "CAIN-A75-001",
+    "url": "https://cainstudio.online/?z1=2"
+   },
+   {
+    "case": "expired_authority",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 60,
+    "result": "NOT_VERIFIED | NOT_VERIFIED80 of 81 checks passed | ACTION_2_EXPIRY",
+    "sku": "CAIN-A75-001",
+    "url": "https://clawx.click/?z1=3#agentic75"
+   },
+   {
+    "case": "out_of_scope",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 60,
+    "result": "NOT_VERIFIED | NOT_VERIFIED80 of 81 checks passed | ACTION_2_SCOPE",
+    "sku": "CAIN-A75-001",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z1=4#agentic75"
+   },
+   {
+    "case": "broken_hash",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 60,
+    "result": "NOT_VERIFIED | NOT_VERIFIED81 of 94 checks passed | ACTION_2_HASH",
+    "sku": "CAIN-A75-001",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z1=5#agentic75"
+   }
+  ],
+  "unrelated_errors": []
+ },
+ "deploy": "deploy/20261113T000634Z",
+ "generated_at": "2026-11-13T00:09:53Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-001",
+ "space_commit": "2efcd00b"
+}

@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "41b63478b8df44fab0cda9cc28b42ed06a2e38131bd1dc3191fa2a5fb92eafa3",
+    "report.md": "05a76eb313739a5f567fef965b952a6e7688024d24efaf08faef05c5731dd364",
+    "run.json": "a6cae07ca1285b9287677eea53c3776779d443f8ca2bf3146ce71294d6ad3f97",
+    "verify_offline.py": "d9b2ce8b5f4593455f0863dd72bd45e48839cc1349717d1153f7ea379db116cb"
+  },
+  "schema": "cain42.a75.remediation.bundle.v1",
+  "sku": "CAIN-A75-045",
+  "verify": "python3 verify_offline.py run.json --pinned-key TFsOSHdCg2x09O/j4ef0urZAkSgaGD5eXoTGR2C23g4="
+}

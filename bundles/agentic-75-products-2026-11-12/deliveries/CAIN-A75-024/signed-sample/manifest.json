@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "223f537c64b0904810fd6f702b586805f11d2dd2559a4ff8d396f999e05f51e6",
+    "report.md": "674961666ddad6515a9a8422184ba9f592a6f368e68e298bd41a582ee15ab6d4",
+    "run.json": "5d9c71468418ce7a671ed503d87fcd8bee9bd75b3ae4fc5ded9bfe6766887fbc",
+    "verify_offline.py": "c6861a267d8deb27070b6749a141faf1c83cd276225e3865fd154f83450a9cd4"
+  },
+  "schema": "cain42.a75.codinggate.bundle.v1",
+  "sku": "CAIN-A75-024",
+  "verify": "python3 verify_offline.py run.json --pinned-key j8XmBxDZZiKkUyM0N7JRUR8m/WJcdlwX3nEuw4B4pPQ="
+}

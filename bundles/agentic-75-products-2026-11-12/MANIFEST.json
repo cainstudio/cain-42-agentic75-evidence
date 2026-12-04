@@ -1,0 +1,2305 @@
+{
+  "bundle": "agentic-75-products-2026-11-12",
+  "files": {
+    "CATALOG.json": {
+      "bytes": 172925,
+      "sha256": "2fcd3f098e4f258910dd2e3f4a859dfc24f14b1a641f626e3ea3d5debe147e79"
+    },
+    "INVARIANTS.json": {
+      "bytes": 1138,
+      "sha256": "2b947e5ad000fa21f664e463725223a6726a1a9e396498e67f1edae68db48105"
+    },
+    "LIMITATIONS.md": {
+      "bytes": 936,
+      "sha256": "8cdf0bda5fb627938a6c759e52e972022978263336d428d14465402f42d4b64c"
+    },
+    "README.md": {
+      "bytes": 12096,
+      "sha256": "3a43209a1ddc7f9c94dc4ff7d5d3c8afd3fe54ea43294a9a5227efc651efcd63"
+    },
+    "SELFTEST.json": {
+      "bytes": 42185,
+      "sha256": "1c3c72cb94e66189ee96ce9433145562d7fc7c27b38e6ba7f19e06f814cf6217"
+    },
+    "deliveries/CAIN-A75-001/findings.json": {
+      "bytes": 23111,
+      "sha256": "5a2193db6526a52f7e4d6cadab11fc69605b7c61f035eaf9c88be80fa6553e39"
+    },
+    "deliveries/CAIN-A75-001/manifest.json": {
+      "bytes": 748,
+      "sha256": "43c40ac9d1185af448dbf9118dbee36327e5e353e3dfc2b464de6566d763779c"
+    },
+    "deliveries/CAIN-A75-001/report.md": {
+      "bytes": 1282,
+      "sha256": "69eba443b19902929665540462938c8c6520f5cc8cce938bbe85a366b11ef946"
+    },
+    "deliveries/CAIN-A75-001/signed-sample/attestation.json": {
+      "bytes": 16131,
+      "sha256": "201b6deb1fcd2b158ed87d90131fba14d2f918e390cb7ff7352b4146aaa6ca2a"
+    },
+    "deliveries/CAIN-A75-001/signed-sample/manifest.json": {
+      "bytes": 825,
+      "sha256": "042c9a6eee51e511e1654f0704218fa01e46cf8f495d54b5f4806b91efd6a82b"
+    },
+    "deliveries/CAIN-A75-001/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "d2424f4b3fa58ea0b295d5caaba474c059e21d74fe5630bcccd82677b990c244"
+    },
+    "deliveries/CAIN-A75-001/signed-sample/report.md": {
+      "bytes": 2943,
+      "sha256": "376accab60d08c9415db8ca1d2e68a654a755334fef9cf6246f13c43f39a1cd4"
+    },
+    "deliveries/CAIN-A75-001/signed-sample/verify_offline.py": {
+      "bytes": 16126,
+      "sha256": "07572dc0add3cd199299931df0fad49ab87d4d6ef5e1bdad70f740b8bf9b2cf4"
+    },
+    "deliveries/CAIN-A75-002/findings.json": {
+      "bytes": 49408,
+      "sha256": "21cd9208e0c6c788318f87a106be1d34b89bc1a5c05a90937c82c03d1476ce31"
+    },
+    "deliveries/CAIN-A75-002/manifest.json": {
+      "bytes": 749,
+      "sha256": "88c7a4869d8321a14caa4a9ae8b6f35947c8ecfe45ea23e0b547ad9d4518acb1"
+    },
+    "deliveries/CAIN-A75-002/report.md": {
+      "bytes": 2457,
+      "sha256": "e6ab2e2d598a6b339fcde7a15ff6d309833ec372607b733cc77793bc811c8aaa"
+    },
+    "deliveries/CAIN-A75-002/signed-sample/manifest.json": {
+      "bytes": 530,
+      "sha256": "bf7fb9060a5412fb95a9109464d7d0850130aa9128a9c0d39f008971c8855145"
+    },
+    "deliveries/CAIN-A75-002/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "e17d4b1fe96ee3c0cdde81c1f14efe75af708fa25192dd0cbe32378649ac197f"
+    },
+    "deliveries/CAIN-A75-002/signed-sample/report.md": {
+      "bytes": 1065,
+      "sha256": "898c7899e82a1381c846935f2155f735bedf270e2abe773ce2f131ef88ed1863"
+    },
+    "deliveries/CAIN-A75-002/signed-sample/run.json": {
+      "bytes": 39812,
+      "sha256": "77d611ec7fd34724b378a0bfc567b18fa5b0ce18af00b56a577dca93543012d9"
+    },
+    "deliveries/CAIN-A75-002/signed-sample/verify_offline.py": {
+      "bytes": 14625,
+      "sha256": "f01d7b39a8e8c51fa43fbe32510adae6c116f1ce36ed85ca9d6f47216b87995c"
+    },
+    "deliveries/CAIN-A75-003/findings.json": {
+      "bytes": 38290,
+      "sha256": "4a7df31d574546b93129f2c9a9bec15d237d3ac6df0268a60ae0c459d2995931"
+    },
+    "deliveries/CAIN-A75-003/manifest.json": {
+      "bytes": 747,
+      "sha256": "af462153ee52b707e658ebf4a2098ecdad230eb50ad87297a7449254767dac94"
+    },
+    "deliveries/CAIN-A75-003/report.md": {
+      "bytes": 2822,
+      "sha256": "fc52fd1ba3bad8f073581d726a7180783e9d41075f71c9e544e28b7062fd2acf"
+    },
+    "deliveries/CAIN-A75-003/signed-sample/manifest.json": {
+      "bytes": 551,
+      "sha256": "37341085b9e14a6c39dfb63b72744bbfc9b18c371430b25ac31b11fe9b7971dd"
+    },
+    "deliveries/CAIN-A75-003/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "7ff12da6d8a9edb8011518d13901f5aac36042fc6986db7e13415ca4d1b79172"
+    },
+    "deliveries/CAIN-A75-003/signed-sample/report.md": {
+      "bytes": 1040,
+      "sha256": "c80196659359a2446ac885cb86d094ab0bf078d8b7da14a70fb8a035d8180ac3"
+    },
+    "deliveries/CAIN-A75-003/signed-sample/run.json": {
+      "bytes": 29225,
+      "sha256": "eb5953eabbc490695026f340a914d0e65698bb8ebce758c3bfab534012fcaf13"
+    },
+    "deliveries/CAIN-A75-003/signed-sample/verify_offline.py": {
+      "bytes": 14066,
+      "sha256": "519443c82aeb97e76f063ff392863946a09bee203bbfbe5d8c182ed1601978ee"
+    },
+    "deliveries/CAIN-A75-004/findings.json": {
+      "bytes": 11501,
+      "sha256": "cc7f01fa4cc80eae08b7eb3782859950c124d0a248d1def7dd91dbc37e347463"
+    },
+    "deliveries/CAIN-A75-004/manifest.json": {
+      "bytes": 741,
+      "sha256": "517ff4abfb3149495faf98b3e554b23726bd1e5911e28a028fc4bcd873fbd292"
+    },
+    "deliveries/CAIN-A75-004/report.md": {
+      "bytes": 2192,
+      "sha256": "19b545825667f58bac85d5d506c9010f5d91fb5ea28f05d0ebecc3d360a0b92e"
+    },
+    "deliveries/CAIN-A75-004/signed-sample/manifest.json": {
+      "bytes": 547,
+      "sha256": "37074c15aa4f526174ec8ef234d122d960dba7e6c187084d3056225c56834aff"
+    },
+    "deliveries/CAIN-A75-004/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "241481d26735768abb2c40bfa68507711c6c8cc5acdf6410e8de18647dbbbc47"
+    },
+    "deliveries/CAIN-A75-004/signed-sample/report.md": {
+      "bytes": 1183,
+      "sha256": "ff3bfb4e07020de50bbdc93e54dcb519ebe4759397a70f76a035cfc3de0154ae"
+    },
+    "deliveries/CAIN-A75-004/signed-sample/run.json": {
+      "bytes": 7550,
+      "sha256": "338a8e484bfc14323e662eb8320258485b776fe086e5e67181a88db661260ca4"
+    },
+    "deliveries/CAIN-A75-004/signed-sample/verify_offline.py": {
+      "bytes": 11131,
+      "sha256": "b4256ffc2d5710d9a8a63f9c8df0314ce7459e1bc7a2e563cc0c5d3d10070bc4"
+    },
+    "deliveries/CAIN-A75-005/findings.json": {
+      "bytes": 21423,
+      "sha256": "8b1c44f6e3a1015ee5190c4e1aa28656164494289e50e563979434c6af7a3797"
+    },
+    "deliveries/CAIN-A75-005/manifest.json": {
+      "bytes": 748,
+      "sha256": "65d1d108da13ade5d0bd442e9d36030d535882c09cb525632be5ff986c4178cd"
+    },
+    "deliveries/CAIN-A75-005/report.md": {
+      "bytes": 2517,
+      "sha256": "6659b9acb1e1aacb7a2874a157849eaaa38be0bc5ce8101f7b7beb602ce2d781"
+    },
+    "deliveries/CAIN-A75-005/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "18a6a40863e02b28567456fb4e2e0ee2499af20f60d3a3453384f58e90dbcc00"
+    },
+    "deliveries/CAIN-A75-005/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "4d81c9015460abad3e25e61d7c50af86bc8ccbc66c4b0ba9c3e63af6dd06e697"
+    },
+    "deliveries/CAIN-A75-005/signed-sample/report.md": {
+      "bytes": 1182,
+      "sha256": "0c15262bfba8ea5752b25d39acf20feabde53405b760c8f38070fa64b53d6680"
+    },
+    "deliveries/CAIN-A75-005/signed-sample/run.json": {
+      "bytes": 14975,
+      "sha256": "118e7180c5e0b780d23d5e6cf86e1a9e79fae79cbb07f51f2865f7db23cc4b9a"
+    },
+    "deliveries/CAIN-A75-005/signed-sample/verify_offline.py": {
+      "bytes": 13701,
+      "sha256": "6ca29dc7dbb11ab950f9ff57931972e39fe495ec2fd9435ee3a4722d14aeef28"
+    },
+    "deliveries/CAIN-A75-006/findings.json": {
+      "bytes": 19598,
+      "sha256": "810f036a0052c33bab388c7e89c0d34a06141448cf3bf8be75d343b1a480a4f5"
+    },
+    "deliveries/CAIN-A75-006/manifest.json": {
+      "bytes": 743,
+      "sha256": "9d8b646c65688d86427d55e94b8653233f3db49f2335c0386c0212da6a50a7e4"
+    },
+    "deliveries/CAIN-A75-006/report.md": {
+      "bytes": 2470,
+      "sha256": "54f41acefc69b502cfc3abf7bd9188d97e1ce669a49c098745be552a4da052d4"
+    },
+    "deliveries/CAIN-A75-006/signed-sample/manifest.json": {
+      "bytes": 557,
+      "sha256": "7694e23a282e6ff8c864ec3d50bd0d53b1663cabbc18e333c70c0e6003e77c24"
+    },
+    "deliveries/CAIN-A75-006/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "503365f4dfa443820b48f661a25a351fd9c479253c5449271c334e941e6b8ca7"
+    },
+    "deliveries/CAIN-A75-006/signed-sample/report.md": {
+      "bytes": 1212,
+      "sha256": "740c480da5f03f42da95d3b1345476693e7e4cf55666c5de1a3e4bf68e9d0e3c"
+    },
+    "deliveries/CAIN-A75-006/signed-sample/run.json": {
+      "bytes": 13741,
+      "sha256": "65fd5f50356d342f272ea17555648380648dd2c450155f976a82bd1d63f24af5"
+    },
+    "deliveries/CAIN-A75-006/signed-sample/verify_offline.py": {
+      "bytes": 12467,
+      "sha256": "af47ac49c69a10b1eb7d4322f2d284970778c66cc171f09ed63f8be4fff56b25"
+    },
+    "deliveries/CAIN-A75-007/findings.json": {
+      "bytes": 13079,
+      "sha256": "93e410e51aa9d65b692b0fd57e08e476277b5ee7a86e5323e66a0f7f2e49b85d"
+    },
+    "deliveries/CAIN-A75-007/manifest.json": {
+      "bytes": 742,
+      "sha256": "79aa55d2e82f34c352fbc6e411505826b573bc39bd38778229aaaa880bc02896"
+    },
+    "deliveries/CAIN-A75-007/report.md": {
+      "bytes": 2301,
+      "sha256": "df44a57e8e644386949345ac09a2335dc83a83f99a904bc23e737af0a9794e34"
+    },
+    "deliveries/CAIN-A75-007/signed-sample/manifest.json": {
+      "bytes": 546,
+      "sha256": "63037cc42bad60b7d8ff6ab36390bd5e0e9433ee1b00a1028522569e461d27d4"
+    },
+    "deliveries/CAIN-A75-007/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "6a8e07e72f196ab6f08946b4b58976ef6a489e7b27ef3e450f81aeeb518b73a6"
+    },
+    "deliveries/CAIN-A75-007/signed-sample/report.md": {
+      "bytes": 1106,
+      "sha256": "e6a9075d51609d83556d675f8995e4f7156d1f62366be13729c75e696b3a35bd"
+    },
+    "deliveries/CAIN-A75-007/signed-sample/run.json": {
+      "bytes": 8243,
+      "sha256": "bfa0b0143b4c4e1b2bbd65d9602b3d3e14249af99d875623757607b457e988c3"
+    },
+    "deliveries/CAIN-A75-007/signed-sample/verify_offline.py": {
+      "bytes": 13507,
+      "sha256": "24e0d3e0d3da129ef10a3e8abead921a1ec179d2b19f951c29de00b44173e0fa"
+    },
+    "deliveries/CAIN-A75-008/findings.json": {
+      "bytes": 12974,
+      "sha256": "750389bd51f38434a875d7740686717795168dbe44095ba52450329ea88ec46b"
+    },
+    "deliveries/CAIN-A75-008/manifest.json": {
+      "bytes": 751,
+      "sha256": "0713a2d879c5aa47df44e7653bb81bfd7ebe4849780936ceae45fb63f1a795d3"
+    },
+    "deliveries/CAIN-A75-008/report.md": {
+      "bytes": 2094,
+      "sha256": "e272fad39bbf97100d2ddd8448893ae920dd0664995dbc6902e94d938d4e1440"
+    },
+    "deliveries/CAIN-A75-008/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "f4918cf8d43cd5e2ff4600abafdf717e5ea041587b9583081d57d4bcdac2fa8e"
+    },
+    "deliveries/CAIN-A75-008/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "20ecbaa8ebd140e24fb1d43f330f1e18250e7f2e01a9ca55709f8ead5de1da4f"
+    },
+    "deliveries/CAIN-A75-008/signed-sample/report.md": {
+      "bytes": 1114,
+      "sha256": "09b670ea26ee009fc0bc3a95a20dbab5fb14d9bbe6a8dd137df7826a60088e30"
+    },
+    "deliveries/CAIN-A75-008/signed-sample/run.json": {
+      "bytes": 8262,
+      "sha256": "6d1cb640eb781d73d8e93932ce24ef1aa02aa5ef84b524a5a13d7d2079a12e31"
+    },
+    "deliveries/CAIN-A75-008/signed-sample/verify_offline.py": {
+      "bytes": 11773,
+      "sha256": "81821c2f473e19f55bb2f4e46e1315a40635781e01bf01a1920c9861fc223592"
+    },
+    "deliveries/CAIN-A75-009/findings.json": {
+      "bytes": 10896,
+      "sha256": "d766a1cd9e63da885e5d7d451102eef8e573cf3bdcdfd749a409fd0081e2f746"
+    },
+    "deliveries/CAIN-A75-009/manifest.json": {
+      "bytes": 737,
+      "sha256": "e5b35f4af44645d5146dba127daf4bb62c0284b4ef2a2f488b6948bbacac6747"
+    },
+    "deliveries/CAIN-A75-009/report.md": {
+      "bytes": 2131,
+      "sha256": "5c7a4338b0c066ed2ee8062ee265b417af8d7ad8b3a5745c623791b3456c93d5"
+    },
+    "deliveries/CAIN-A75-009/signed-sample/manifest.json": {
+      "bytes": 545,
+      "sha256": "1f9f968bd372f0bab1df86e06f0ee4ed08b53f6961c1d06946c0f359b7c3325e"
+    },
+    "deliveries/CAIN-A75-009/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "04549faef775d2dc69a2bd7eb432562722d3d5b8e17261edcc1df859d265f95f"
+    },
+    "deliveries/CAIN-A75-009/signed-sample/report.md": {
+      "bytes": 1045,
+      "sha256": "c08325c1d4e4db41b5260ecd89a8a5a1475f3a63e29b10a42a0f35bc7908befd"
+    },
+    "deliveries/CAIN-A75-009/signed-sample/run.json": {
+      "bytes": 6599,
+      "sha256": "d14f769512e252045006c4be06b1893384680ed8a14d29e925b9fbbcb0e932c8"
+    },
+    "deliveries/CAIN-A75-009/signed-sample/verify_offline.py": {
+      "bytes": 11184,
+      "sha256": "4f6c42717dcafa15b669bd226d0d30646e154897f9d1098ee90316c006dd7575"
+    },
+    "deliveries/CAIN-A75-010/findings.json": {
+      "bytes": 10736,
+      "sha256": "cfbb710f80bf0f4e9e7135855d995b1fc961ecc82b4703ecf56da16b8c449897"
+    },
+    "deliveries/CAIN-A75-010/manifest.json": {
+      "bytes": 743,
+      "sha256": "cb2ee3409e4d856ac8cedb82d6f4c8faac57a4e5255bb108e03571da072ea324"
+    },
+    "deliveries/CAIN-A75-010/report.md": {
+      "bytes": 1974,
+      "sha256": "6d18833a87c1ce3c1d98fe3eaaab8fb0b8a2256141f68637e70d6b223699976c"
+    },
+    "deliveries/CAIN-A75-010/signed-sample/manifest.json": {
+      "bytes": 552,
+      "sha256": "54a98cd4168d2ce92032f2a35d08287798d5c9cd3e10fdfb29577825e4495c59"
+    },
+    "deliveries/CAIN-A75-010/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "72686d1d9c9e617a6d7dcbd94e3c03ff0ae6aa6b46f260c39ebf491d0addb335"
+    },
+    "deliveries/CAIN-A75-010/signed-sample/report.md": {
+      "bytes": 933,
+      "sha256": "590683f32e6693217dadf229549ea21aac3a1a3ca2a31276bbc7b916bf67cefd"
+    },
+    "deliveries/CAIN-A75-010/signed-sample/run.json": {
+      "bytes": 6679,
+      "sha256": "d3b89e722d44d34ea4b660896c34e9ad699de3800e57c504eae019f8573ab9dc"
+    },
+    "deliveries/CAIN-A75-010/signed-sample/verify_offline.py": {
+      "bytes": 8947,
+      "sha256": "cab1ea0fd7bbe819811a3e6f196b51ff0ad67d6e4f79f3f63a3e07faa98d7d5b"
+    },
+    "deliveries/CAIN-A75-011/findings.json": {
+      "bytes": 9614,
+      "sha256": "c7034352bea7aea280f06dce6115c8d92859daa360d4b47115a067ab1a25ba0d"
+    },
+    "deliveries/CAIN-A75-011/manifest.json": {
+      "bytes": 740,
+      "sha256": "5c77fa653b6e830d3d5c7fee8a1ee37023a87304fc4e91380bd9548a03a8e530"
+    },
+    "deliveries/CAIN-A75-011/report.md": {
+      "bytes": 2059,
+      "sha256": "e6004165fa35d496ed626f31432391f631f97707ea7b23063370b95304838baa"
+    },
+    "deliveries/CAIN-A75-011/signed-sample/manifest.json": {
+      "bytes": 548,
+      "sha256": "749063dcbbcd18193c0e634a49a10c20e7484a3613652183a73a61a72715ccb3"
+    },
+    "deliveries/CAIN-A75-011/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "d9b2606b1922b11ec8c1656bda8252e54efaf24f60f4a4e274a9dc4669febe8e"
+    },
+    "deliveries/CAIN-A75-011/signed-sample/report.md": {
+      "bytes": 975,
+      "sha256": "708b67c5bfa8906534e3c2fc1b7d95024a550b414eb251b77dde24643c08092f"
+    },
+    "deliveries/CAIN-A75-011/signed-sample/run.json": {
+      "bytes": 5775,
+      "sha256": "359094c16191e7253cf2881331f2e06f328b71ed1d7ad4aafe41ab515288d542"
+    },
+    "deliveries/CAIN-A75-011/signed-sample/verify_offline.py": {
+      "bytes": 9429,
+      "sha256": "29e8fd4d30941a7e66d89d1c6b343b106866816b360865abd66bbdf401b067e3"
+    },
+    "deliveries/CAIN-A75-012/findings.json": {
+      "bytes": 10241,
+      "sha256": "61ad87126683f5d6adea1bc02d188fc4b27e53704976e315b4eb0cb55ecee465"
+    },
+    "deliveries/CAIN-A75-012/manifest.json": {
+      "bytes": 743,
+      "sha256": "f676bc66afe436593a3aa95ec495e6e0c24011254e703197152d3486782fc534"
+    },
+    "deliveries/CAIN-A75-012/report.md": {
+      "bytes": 2287,
+      "sha256": "cb312a1d49aeb2431c4af12597d6e8f19e0dd6ee1aa98c023f9fd5127b377d68"
+    },
+    "deliveries/CAIN-A75-012/signed-sample/manifest.json": {
+      "bytes": 548,
+      "sha256": "e3baa95b49c4acab0124fa95cf1c2691e6959042bb0f10ae1b7d7adc134ef274"
+    },
+    "deliveries/CAIN-A75-012/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "725b39414a4e9b61ab2e66c00f1fd88e7749ada2f27f5d1e3df6073a27ed7aea"
+    },
+    "deliveries/CAIN-A75-012/signed-sample/report.md": {
+      "bytes": 1016,
+      "sha256": "b2a705793a5e35ed41632320905653f6d0f4b59bc65a118b50b716cae00cf901"
+    },
+    "deliveries/CAIN-A75-012/signed-sample/run.json": {
+      "bytes": 5860,
+      "sha256": "8d86ad721a7c1ce7f14e98f4cbbf44c384964522c57806bcb5db2a76d668976f"
+    },
+    "deliveries/CAIN-A75-012/signed-sample/verify_offline.py": {
+      "bytes": 10070,
+      "sha256": "36b6c722be1c99861a375dda20f5d1aafe277ac055ff500d6853147469d8cd5d"
+    },
+    "deliveries/CAIN-A75-013/findings.json": {
+      "bytes": 12373,
+      "sha256": "982ede9c77d35a4a8ca6660215b2532abf91ae8b6de381567b37ae1b7d27aa5e"
+    },
+    "deliveries/CAIN-A75-013/manifest.json": {
+      "bytes": 759,
+      "sha256": "d3da19a8ccda034f2d6930e6eb3cca4b9404c48050ac8c4cc95bcf46f03f3aa2"
+    },
+    "deliveries/CAIN-A75-013/report.md": {
+      "bytes": 2017,
+      "sha256": "2e1a104ebc18bb86d7cff4974dd4ff32506adcf48212b9f3b6c8a86a080ca1e7"
+    },
+    "deliveries/CAIN-A75-013/signed-sample/manifest.json": {
+      "bytes": 555,
+      "sha256": "62d81edb9c54612b72e548f55be2e525e9e02eaa718acc761bca89ce3196b81e"
+    },
+    "deliveries/CAIN-A75-013/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "a5cafcbbca4d0f84225807cb0c905e61be68a8ac06134251f25eeaa92e0ebb61"
+    },
+    "deliveries/CAIN-A75-013/signed-sample/report.md": {
+      "bytes": 976,
+      "sha256": "0817f639de256cc5898a35ce17f4d7458a59416f98320d122b4e6eba2b7d89cc"
+    },
+    "deliveries/CAIN-A75-013/signed-sample/run.json": {
+      "bytes": 8097,
+      "sha256": "789432de3e8758ced3b82bd16d03be92630a87fe491aee4c3c281d56684bb42c"
+    },
+    "deliveries/CAIN-A75-013/signed-sample/verify_offline.py": {
+      "bytes": 11211,
+      "sha256": "1160c4b38e07c083e73b4d2d6a7fcf0b2439cb09ddc3c3af6049dd8d0f4ba4b8"
+    },
+    "deliveries/CAIN-A75-014/findings.json": {
+      "bytes": 19327,
+      "sha256": "a4469bd9a5cd05a8dc248a1ed07b28c6c338731e039b9944d965876ad0790200"
+    },
+    "deliveries/CAIN-A75-014/manifest.json": {
+      "bytes": 743,
+      "sha256": "08eb6f77ec8520132e813da9ce2d48fade30ff0da0d970964b3a5015f0c4d0b3"
+    },
+    "deliveries/CAIN-A75-014/report.md": {
+      "bytes": 2448,
+      "sha256": "3d78e1a9aeb56051fe2d627f3013316c84b44aeb9b8b809c74fd400127b71d57"
+    },
+    "deliveries/CAIN-A75-014/signed-sample/manifest.json": {
+      "bytes": 557,
+      "sha256": "777aff5a7f73cec8fe6a1b89c2419077e16654557f6e32e249d4c601a69b3152"
+    },
+    "deliveries/CAIN-A75-014/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "0d309b146dbd8465a9e3ba203f5f2226c27bb2d1e9ad928511473f979f88c6b2"
+    },
+    "deliveries/CAIN-A75-014/signed-sample/report.md": {
+      "bytes": 1263,
+      "sha256": "6bb0a643224e7f3e3c8f3dea66d27a3207db6306a9d2273ada0529f974fe21ed"
+    },
+    "deliveries/CAIN-A75-014/signed-sample/run.json": {
+      "bytes": 13511,
+      "sha256": "850496718f5ca42ca244103a101588fd60699298811fa603b843a51bca50b688"
+    },
+    "deliveries/CAIN-A75-014/signed-sample/verify_offline.py": {
+      "bytes": 13169,
+      "sha256": "2be2c4ecd5322f1bc45b43730bb093d509aaab1830d7bf07516ae2c4005b7d13"
+    },
+    "deliveries/CAIN-A75-015/findings.json": {
+      "bytes": 10505,
+      "sha256": "9400cbf55bcd5b390c4d31d31ea96f8e2c3151fff34dd2d4500e74cf89244f9f"
+    },
+    "deliveries/CAIN-A75-015/manifest.json": {
+      "bytes": 749,
+      "sha256": "5eef59da64c911c3e1f70bb4d665b3d16fd110a4faa28cded36f95cb466216ba"
+    },
+    "deliveries/CAIN-A75-015/report.md": {
+      "bytes": 1926,
+      "sha256": "86651a2463552e08691c25c82075465c693446f897a27f0d06510502fa7699fe"
+    },
+    "deliveries/CAIN-A75-015/signed-sample/manifest.json": {
+      "bytes": 549,
+      "sha256": "00a91044f2b6d0c534e90f689b1f5a9166316c989179cc8dd9609ebe6dc06dd1"
+    },
+    "deliveries/CAIN-A75-015/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "79c48886dbdfb245df442f17ba37d8eaa1d1d6ffa1e1d2636eaa04cf3952e3f1"
+    },
+    "deliveries/CAIN-A75-015/signed-sample/report.md": {
+      "bytes": 968,
+      "sha256": "d47aec4c5e2ab7a6ab04e4854f44e7c2bcfa8ebf4e6e6bccbe7f957e75821ab8"
+    },
+    "deliveries/CAIN-A75-015/signed-sample/run.json": {
+      "bytes": 6845,
+      "sha256": "019532975b7313d5925363bdff8de441f8c8a7ec90e4df0e404a472d46f045d9"
+    },
+    "deliveries/CAIN-A75-015/signed-sample/verify_offline.py": {
+      "bytes": 9788,
+      "sha256": "843747a644d96c54339babf0d43fa8c41e630e8dc3ac37a1c164e724cb288d16"
+    },
+    "deliveries/CAIN-A75-016/findings.json": {
+      "bytes": 11423,
+      "sha256": "a6620135e916dc1a440e967d0d3525e03b137ad8a0b8c4eea823d5c2dfd94bd7"
+    },
+    "deliveries/CAIN-A75-016/manifest.json": {
+      "bytes": 756,
+      "sha256": "37abe2b4272681ec56f3538e6181d4256261dce4d285b30c6083d401bab3d4ad"
+    },
+    "deliveries/CAIN-A75-016/report.md": {
+      "bytes": 2095,
+      "sha256": "565b075ef9db023db9b3cd1adfb7998c69757748099c9037bf62b622073a314a"
+    },
+    "deliveries/CAIN-A75-016/signed-sample/manifest.json": {
+      "bytes": 561,
+      "sha256": "912a0a48723f70f0803025be93ca4f5381e178c8971e51a6cd8c0b8a01a5d458"
+    },
+    "deliveries/CAIN-A75-016/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "7d89dbd7705895f8b2867b667efccf31f748075335ecd68ae6507c22d947067f"
+    },
+    "deliveries/CAIN-A75-016/signed-sample/report.md": {
+      "bytes": 977,
+      "sha256": "51a8c50d3b33f4287529d93af691259607c0563f81f07b340e3535b8e1c11d9b"
+    },
+    "deliveries/CAIN-A75-016/signed-sample/run.json": {
+      "bytes": 7340,
+      "sha256": "e28324d26d360fa7222a96f747176a9f9a1a1f8d84cde17431f792d1ef9e0c7b"
+    },
+    "deliveries/CAIN-A75-016/signed-sample/verify_offline.py": {
+      "bytes": 11518,
+      "sha256": "a24aa652deff2198c17fd74fb7201e6e9b8c9d4e2f8c51712b005e63012bf7a4"
+    },
+    "deliveries/CAIN-A75-017/signed-sample/manifest.json": {
+      "bytes": 553,
+      "sha256": "044cbf086ba0d2c9a6193fe21c76c2576866e8bdbd670d9f952cc8a8e7310b4c"
+    },
+    "deliveries/CAIN-A75-017/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "720e4dbe9f14d3d3ce1d793c6ab87bd060b56c1a983a9203261a0faf759ffe43"
+    },
+    "deliveries/CAIN-A75-017/signed-sample/report.md": {
+      "bytes": 1252,
+      "sha256": "f07f42e5b88a7e1a5ce6758e78ea9546bdf32c23bd6c55e7650e7730bf2e42e0"
+    },
+    "deliveries/CAIN-A75-017/signed-sample/run.json": {
+      "bytes": 9662,
+      "sha256": "06384ffb2e1976ba7c236e2f432d7c3995fd76e2aff83070f12b44b1e52ab750"
+    },
+    "deliveries/CAIN-A75-017/signed-sample/verify_offline.py": {
+      "bytes": 12198,
+      "sha256": "d20444902ed8c5f84a2cd275a1c2ff4bb0e26352803df3aeee62f989d9a65a7f"
+    },
+    "deliveries/CAIN-A75-018/findings.json": {
+      "bytes": 11703,
+      "sha256": "669f6913ee4f94ac70c30d3ac9b982b407a131254925c83e40070ea2c64bf9d6"
+    },
+    "deliveries/CAIN-A75-018/manifest.json": {
+      "bytes": 758,
+      "sha256": "a946647451a212c6680cb507d0650cedcc39fc644853dcc282bbd8b20142f8a4"
+    },
+    "deliveries/CAIN-A75-018/report.md": {
+      "bytes": 2104,
+      "sha256": "f59eb1d836d2c30c3ae273572463dab4370db1ddc0f79350a85cefe637b1b903"
+    },
+    "deliveries/CAIN-A75-018/signed-sample/manifest.json": {
+      "bytes": 552,
+      "sha256": "6888af209fd7a1b3d4709d1f499f35ac50e96749a234dac46495e3a01bbe43cb"
+    },
+    "deliveries/CAIN-A75-018/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "fc64de07e56631d81d40acce65a81b8ec44538bf776b111cb6823843545c84c6"
+    },
+    "deliveries/CAIN-A75-018/signed-sample/report.md": {
+      "bytes": 957,
+      "sha256": "f9139b345d88f08ad2611f338cbd3e66496a8c60cd2f0997b7d5a91f52126c62"
+    },
+    "deliveries/CAIN-A75-018/signed-sample/run.json": {
+      "bytes": 7605,
+      "sha256": "3d59da4d4e66fa4a9e88bbe7b2320b60a6c01c5e0b365188dde3e3720f7c86d1"
+    },
+    "deliveries/CAIN-A75-018/signed-sample/verify_offline.py": {
+      "bytes": 11759,
+      "sha256": "3f78601e0e7bf6614ce1c58c152a6accb3283bd1b9d193694ba50685bb05db27"
+    },
+    "deliveries/CAIN-A75-019/findings.json": {
+      "bytes": 10906,
+      "sha256": "d82f68d9a8fdfd5d088b7b659106f81c8d2fc40244bc49aa842cfb857dbfcbbb"
+    },
+    "deliveries/CAIN-A75-019/manifest.json": {
+      "bytes": 752,
+      "sha256": "77f626d317d3692361ff8a21eb2b2021ba2ea7bef8ac6129a7b05b2532a021ce"
+    },
+    "deliveries/CAIN-A75-019/report.md": {
+      "bytes": 1951,
+      "sha256": "e13b1b23da0594c74ab6f3071631b06c275c3fa00fb9137c3fcba918bf0d892c"
+    },
+    "deliveries/CAIN-A75-019/signed-sample/manifest.json": {
+      "bytes": 553,
+      "sha256": "97ff4f22388fc960e7e3ee998361a59d9c439de71cb2bbda2b7e94bd458b1a89"
+    },
+    "deliveries/CAIN-A75-019/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "27f143139b1d185498b666b7c75b58a856415f6c305ec9f9290205604c4dc846"
+    },
+    "deliveries/CAIN-A75-019/signed-sample/report.md": {
+      "bytes": 935,
+      "sha256": "539da66e31c90baa1332fada9239ee70ad76d5e25f43c6a5883d1141b8d08a82"
+    },
+    "deliveries/CAIN-A75-019/signed-sample/run.json": {
+      "bytes": 7203,
+      "sha256": "6ac0f3725d049668a887392c0aa72f88449a473d10b98f079d67d2835a080cea"
+    },
+    "deliveries/CAIN-A75-019/signed-sample/verify_offline.py": {
+      "bytes": 9951,
+      "sha256": "4d4b02cb9d9ecbbc041bab21f9116b924c0e3178d565198571e2a3e43511658b"
+    },
+    "deliveries/CAIN-A75-020/findings.json": {
+      "bytes": 10836,
+      "sha256": "1e1c651a10ae543a8f5b4480e00429e3ff89a050dd75867a7bbb8625d772d2e7"
+    },
+    "deliveries/CAIN-A75-020/manifest.json": {
+      "bytes": 738,
+      "sha256": "7020493c87d262651304914c3ef24cad72ae56c9ba8ce4f3ddb0f2bb917c5350"
+    },
+    "deliveries/CAIN-A75-020/report.md": {
+      "bytes": 2211,
+      "sha256": "f0b8b1961820d7d20888be4aa7771b526db8dcd69f78b4be5abb8dea12bc63c5"
+    },
+    "deliveries/CAIN-A75-020/signed-sample/manifest.json": {
+      "bytes": 555,
+      "sha256": "e379ca79dcff8657f520d5dfb254d3ec760023cba4fd6966dbc9ecf741b03950"
+    },
+    "deliveries/CAIN-A75-020/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "95460dc818aadbf5a310430d41071766ba80f524a3de50fc570410285f538c14"
+    },
+    "deliveries/CAIN-A75-020/signed-sample/report.md": {
+      "bytes": 975,
+      "sha256": "85904852afc831124dba091af2a454c08bff3740a9f80f87d921f04e15e735f5"
+    },
+    "deliveries/CAIN-A75-020/signed-sample/run.json": {
+      "bytes": 6427,
+      "sha256": "394f22f1a286107d6b1da08e59ed658902b724f00c4212f710e14f25070d3f7e"
+    },
+    "deliveries/CAIN-A75-020/signed-sample/verify_offline.py": {
+      "bytes": 10361,
+      "sha256": "66a017a6cd23d38cf300208f0d0ded9d25060fdef20b279893ac33028d757213"
+    },
+    "deliveries/CAIN-A75-021/signed-sample/manifest.json": {
+      "bytes": 558,
+      "sha256": "aa117c4632ea09213a9542f9f09bd1d674699ddbe2b43ea55b093b9304385b45"
+    },
+    "deliveries/CAIN-A75-021/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "2f351457968c4ea2bbc35bb8fd7e5f6168db8d2b44720b2020139030cec522a7"
+    },
+    "deliveries/CAIN-A75-021/signed-sample/report.md": {
+      "bytes": 1285,
+      "sha256": "be762a0d22c54e4ade9354b11d1fe44839784469fdb6ce1055352d708b535f92"
+    },
+    "deliveries/CAIN-A75-021/signed-sample/run.json": {
+      "bytes": 12471,
+      "sha256": "3202fdc4eb6fd9054b3890b78367c6c950f3138103f338263e944dada1322087"
+    },
+    "deliveries/CAIN-A75-021/signed-sample/verify_offline.py": {
+      "bytes": 12149,
+      "sha256": "5207f483af062df20bbe75fefadc381855d9c7c66d9991d873617a838cd1a4a5"
+    },
+    "deliveries/CAIN-A75-022/signed-sample/manifest.json": {
+      "bytes": 555,
+      "sha256": "43917109e2fb4c121886947ba24d3839e3c4ba636bdc48188c2e522ebf9760cc"
+    },
+    "deliveries/CAIN-A75-022/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "712c3f034cd9e47408870cc4a02cac86600113b8349f974dd03fd69495f31f73"
+    },
+    "deliveries/CAIN-A75-022/signed-sample/report.md": {
+      "bytes": 1411,
+      "sha256": "90898423767f07e8de42983a24fc68d3c25a872625a13bddf5ce92f8bf3ead36"
+    },
+    "deliveries/CAIN-A75-022/signed-sample/run.json": {
+      "bytes": 12175,
+      "sha256": "e206cd3a0a3dc60faf32b302321c5de303620d8f838a2110604c96db9ccad257"
+    },
+    "deliveries/CAIN-A75-022/signed-sample/verify_offline.py": {
+      "bytes": 12378,
+      "sha256": "a5e2c67b731c89a21f366b87be3825e9bc9bf234dbec2ca5b95c1aad3cea30b8"
+    },
+    "deliveries/CAIN-A75-023/signed-sample/manifest.json": {
+      "bytes": 551,
+      "sha256": "48c15d4f6ebaa3561b967fea0ee2fcc0aaaad54ce4839b2529d9ed373273776e"
+    },
+    "deliveries/CAIN-A75-023/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "054a50b742a26d5247a701119f6272a17e9b55dd426ea7b433bec959aa148d30"
+    },
+    "deliveries/CAIN-A75-023/signed-sample/report.md": {
+      "bytes": 1419,
+      "sha256": "4ac89f49618e3f515cfa644efea06a0aee059b6e66ac80ebc3c2e80fbd8645e7"
+    },
+    "deliveries/CAIN-A75-023/signed-sample/run.json": {
+      "bytes": 12310,
+      "sha256": "3a56c75fcb9d4a00cceb663a8bd14d9f5695767950880327d1c45199a29e3c1a"
+    },
+    "deliveries/CAIN-A75-023/signed-sample/verify_offline.py": {
+      "bytes": 12995,
+      "sha256": "c85d985757354936b83692e149018075ee3b5cf4945e748ae01175237132b9d6"
+    },
+    "deliveries/CAIN-A75-024/findings.json": {
+      "bytes": 12367,
+      "sha256": "5035bf7106a7205d38f5e177273e124768cc9c6f0e961e7a67deb2d4c2a7453c"
+    },
+    "deliveries/CAIN-A75-024/manifest.json": {
+      "bytes": 735,
+      "sha256": "97267be783ad24afeb7164c32adacc6444e17d2a3915ae2d1cf7a37fbeac362b"
+    },
+    "deliveries/CAIN-A75-024/report.md": {
+      "bytes": 2121,
+      "sha256": "81f521fc6a51cc4728d7233eebc1aea9695c632d013dbe2a3f1f259ddf48f635"
+    },
+    "deliveries/CAIN-A75-024/signed-sample/manifest.json": {
+      "bytes": 552,
+      "sha256": "230a3e93e566547028bab6ac99409d642c68911938e314b35f3d58843a692ac1"
+    },
+    "deliveries/CAIN-A75-024/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "223f537c64b0904810fd6f702b586805f11d2dd2559a4ff8d396f999e05f51e6"
+    },
+    "deliveries/CAIN-A75-024/signed-sample/report.md": {
+      "bytes": 998,
+      "sha256": "674961666ddad6515a9a8422184ba9f592a6f368e68e298bd41a582ee15ab6d4"
+    },
+    "deliveries/CAIN-A75-024/signed-sample/run.json": {
+      "bytes": 7873,
+      "sha256": "5d9c71468418ce7a671ed503d87fcd8bee9bd75b3ae4fc5ded9bfe6766887fbc"
+    },
+    "deliveries/CAIN-A75-024/signed-sample/verify_offline.py": {
+      "bytes": 12055,
+      "sha256": "c6861a267d8deb27070b6749a141faf1c83cd276225e3865fd154f83450a9cd4"
+    },
+    "deliveries/CAIN-A75-025/findings.json": {
+      "bytes": 10101,
+      "sha256": "9f19ba4cf2e05b5543c2e62c836b29ab4b3d3fc564cd4168c6d842b9afaf24a8"
+    },
+    "deliveries/CAIN-A75-025/manifest.json": {
+      "bytes": 743,
+      "sha256": "35783e62246b6484a342ca0b842ff62cf74f277ac49722542688b5319bed0fb4"
+    },
+    "deliveries/CAIN-A75-025/report.md": {
+      "bytes": 2064,
+      "sha256": "6a362ac4a5b05619bce03369a246ea8dfbe135fb739345e105c62a488cc4ef74"
+    },
+    "deliveries/CAIN-A75-025/signed-sample/manifest.json": {
+      "bytes": 547,
+      "sha256": "6ddc47477efeb48ffdb68d1506f69084b9b1fccec65976560e0446ebb615f54c"
+    },
+    "deliveries/CAIN-A75-025/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "02d6b79d4e16cd23d89c929ef8fd444e89e68e2d3a4dc5a4ecc179373e58b436"
+    },
+    "deliveries/CAIN-A75-025/signed-sample/report.md": {
+      "bytes": 1061,
+      "sha256": "0bd35307066c08b710c962dc457c1ca16aafa1c67a8ff8d3c924c01c040a4f3e"
+    },
+    "deliveries/CAIN-A75-025/signed-sample/run.json": {
+      "bytes": 6127,
+      "sha256": "af3f0b32599120c6cd6c50a41d9bb0a379326a0198991ad5f4b1379e62476e2a"
+    },
+    "deliveries/CAIN-A75-025/signed-sample/verify_offline.py": {
+      "bytes": 10013,
+      "sha256": "6f1b8eb194d2b32cd0f121c828b0d7100ee51146f15c73424c22babe797191ba"
+    },
+    "deliveries/CAIN-A75-026/findings.json": {
+      "bytes": 1047,
+      "sha256": "02a47d371abb82d3385190eb7fd0d8ed35ac2478e3ab482e797d6a2233dba4c0"
+    },
+    "deliveries/CAIN-A75-026/manifest.json": {
+      "bytes": 717,
+      "sha256": "c9ae6175bacd9208811cd09047eb96a88c506279e29f5dc0ef0f1c0929c768d2"
+    },
+    "deliveries/CAIN-A75-026/report.md": {
+      "bytes": 1505,
+      "sha256": "92a8b5b9e8c6b8c3536614743a8921f880847524348dbeed7bf26a80756b6010"
+    },
+    "deliveries/CAIN-A75-026/signed-sample/manifest.json": {
+      "bytes": 554,
+      "sha256": "c9e2d77afd9b230eef1dc1a908c150b30a6ef036baed934199b7c6502f8cc98a"
+    },
+    "deliveries/CAIN-A75-026/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "97e9015dc558bb5ea190bea28c32ceb2af379d83c107351f00691493e551fb2c"
+    },
+    "deliveries/CAIN-A75-026/signed-sample/report.md": {
+      "bytes": 1247,
+      "sha256": "6569f813dcd1dbe3f758afd0897907946f652f73dfbf59c7d4f45afa7f5b15df"
+    },
+    "deliveries/CAIN-A75-026/signed-sample/run.json": {
+      "bytes": 10671,
+      "sha256": "f72a7a054fa86c005211e4feccb1b8e9c4636dd3e434085a073b735b6238c505"
+    },
+    "deliveries/CAIN-A75-026/signed-sample/verify_offline.py": {
+      "bytes": 10578,
+      "sha256": "bf4277c444e6000cca71a94227cc50d54aec6797f8aecfc957406ee683848c26"
+    },
+    "deliveries/CAIN-A75-027/findings.json": {
+      "bytes": 9627,
+      "sha256": "c08ea0c9abc78b14c55781a02378bc38138e00ce55911f95fcf52b7cd97861f1"
+    },
+    "deliveries/CAIN-A75-027/manifest.json": {
+      "bytes": 728,
+      "sha256": "ff83703ff0839d22700bb361f5fa54383c7fe7a3307755bcfb151291ea6afc2e"
+    },
+    "deliveries/CAIN-A75-027/report.md": {
+      "bytes": 1935,
+      "sha256": "f5613619c1f2b3c81b97e9947aa4f223e7106dc0ea12d86ab2c3d63eee526b35"
+    },
+    "deliveries/CAIN-A75-027/signed-sample/manifest.json": {
+      "bytes": 547,
+      "sha256": "efe7aa131a80ef57e7790625027d47ba0ba9a248e9298001bb4409fbba0f522b"
+    },
+    "deliveries/CAIN-A75-027/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "26082f4857f3b48564ae3fb9b93f134e897f0ebde1975092d139e38c600f17bc"
+    },
+    "deliveries/CAIN-A75-027/signed-sample/report.md": {
+      "bytes": 961,
+      "sha256": "e3dcc705052df10bbe3d07b43b1fed5185b4b9d50a801bee90133da91855224d"
+    },
+    "deliveries/CAIN-A75-027/signed-sample/run.json": {
+      "bytes": 5917,
+      "sha256": "29bc5984033a8d3b652f2ffb6f592a5f0cbe19934230e5fae40275bd9d559c41"
+    },
+    "deliveries/CAIN-A75-027/signed-sample/verify_offline.py": {
+      "bytes": 10545,
+      "sha256": "2a7b5f5c85ead62f7cb57df8714f43af0f8b5ad8c79a964392fe5f5ee3e9a51a"
+    },
+    "deliveries/CAIN-A75-028/findings.json": {
+      "bytes": 12983,
+      "sha256": "6dbd9bcb3f54700a18b4f842c19a62a7255cf00087b00533dd21059164d150d5"
+    },
+    "deliveries/CAIN-A75-028/manifest.json": {
+      "bytes": 737,
+      "sha256": "328ed42333abc2fac89ffd97cd84b00556b9f601e0726ad52347def3c47f46e4"
+    },
+    "deliveries/CAIN-A75-028/report.md": {
+      "bytes": 2064,
+      "sha256": "1b16f7ef05815c8cb4024bba4ddddf03f72204032a21fea3b9addce9e9333467"
+    },
+    "deliveries/CAIN-A75-028/signed-sample/manifest.json": {
+      "bytes": 548,
+      "sha256": "1b4407a5ebb25d898c199e47fbeda5468bd7058955ef1ad0a4498f28b9a48226"
+    },
+    "deliveries/CAIN-A75-028/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "e58cebc1f4714f5272cec262a6e26f6ebd3eb623a77c499808007b885ac85990"
+    },
+    "deliveries/CAIN-A75-028/signed-sample/report.md": {
+      "bytes": 936,
+      "sha256": "14788649ad9d19191de7919c0d633b8f98e46b60b76b902872305df5b50008f5"
+    },
+    "deliveries/CAIN-A75-028/signed-sample/run.json": {
+      "bytes": 8680,
+      "sha256": "6ae158790cdc63fcb795688fe1f3ce2f8dc147cc4a66fbb414108a0e77aa3dca"
+    },
+    "deliveries/CAIN-A75-028/signed-sample/verify_offline.py": {
+      "bytes": 11030,
+      "sha256": "03a42583a2335e623de71e6a39c7737a7b15fb9829106bfcd0d963601046033d"
+    },
+    "deliveries/CAIN-A75-029/findings.json": {
+      "bytes": 10635,
+      "sha256": "34ac34f3ff6a9da99ac3b96325f3548a5a0e6ba7002e57e3f8a66b9fcd54ea4b"
+    },
+    "deliveries/CAIN-A75-029/manifest.json": {
+      "bytes": 744,
+      "sha256": "80474e269b2757bd0ed57109545f0cf44561d92e8243764594a4f9f1d65c2447"
+    },
+    "deliveries/CAIN-A75-029/report.md": {
+      "bytes": 2076,
+      "sha256": "afae9571da9b27fc6b49e52a65ca3cb843d9c2358ca97ac9b1f1d4516bcd3164"
+    },
+    "deliveries/CAIN-A75-029/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "98557388aef0d5eada674cbd19b09ff62a7b078eafbdbdfba902bbdc4ecfcc67"
+    },
+    "deliveries/CAIN-A75-029/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "1c3a8a7d4e85f9b9cb1193ab64c6dab8c0b64932aab0563537e50556b6c078f4"
+    },
+    "deliveries/CAIN-A75-029/signed-sample/report.md": {
+      "bytes": 895,
+      "sha256": "699a6695ce1f5df33e2809a7e15b30496a03f9dc6ebdd1a5baec4815e189174b"
+    },
+    "deliveries/CAIN-A75-029/signed-sample/run.json": {
+      "bytes": 6641,
+      "sha256": "6072049534f4a2225c8d72243cc8fa8ca9006b1398edcc4c3a004cd01d1f527a"
+    },
+    "deliveries/CAIN-A75-029/signed-sample/verify_offline.py": {
+      "bytes": 9758,
+      "sha256": "bad53d709ae823cdb9b5035794c6b3d7562eb214b3227cbcf490dc55ad751488"
+    },
+    "deliveries/CAIN-A75-030/signed-sample/manifest.json": {
+      "bytes": 554,
+      "sha256": "b6b33a09696805adb235042510352b083d351bc994461ab107172305f3ffe0c6"
+    },
+    "deliveries/CAIN-A75-030/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "0562ce7aa1a7d85c0d1905f2995375eee626ca84974c4b5fd07cdc251cc3fc77"
+    },
+    "deliveries/CAIN-A75-030/signed-sample/report.md": {
+      "bytes": 1186,
+      "sha256": "549fe20b173b8a81c8de45e3f23edc4fd4543323ae67f4a345e435448ebfcb89"
+    },
+    "deliveries/CAIN-A75-030/signed-sample/run.json": {
+      "bytes": 10867,
+      "sha256": "2eb801b04d1a5b58f799b1bb69df6ae1484da641fab68a116afb5551171c6c3a"
+    },
+    "deliveries/CAIN-A75-030/signed-sample/verify_offline.py": {
+      "bytes": 13028,
+      "sha256": "ac1687eedf3c8e5c2d7be504dca49505de8b83c3b393ea08c14954d16f68d7f7"
+    },
+    "deliveries/CAIN-A75-031/findings.json": {
+      "bytes": 13283,
+      "sha256": "dd5c3209b63417cc12257a8c5acf671b62d0cae5001f7fdad57a5575f79ae9d8"
+    },
+    "deliveries/CAIN-A75-031/manifest.json": {
+      "bytes": 735,
+      "sha256": "387ad103e8b6c5e8b6594c696e2a839e34e4b4c9e2a7873a181a7fef6cf8f1e4"
+    },
+    "deliveries/CAIN-A75-031/report.md": {
+      "bytes": 1868,
+      "sha256": "274e35c8da90a444ff665e1f58e46b7fbefae8f221d0c99d7629f2f3a2f68c49"
+    },
+    "deliveries/CAIN-A75-031/signed-sample/manifest.json": {
+      "bytes": 554,
+      "sha256": "6f1e99e1c50b7642ef9be2fc28ff9809db725aaa5efee784c8f9aa77d08b84e3"
+    },
+    "deliveries/CAIN-A75-031/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "c0127edd82fac980759b930c81f3f9f721f46d52cbea5817196760193c608744"
+    },
+    "deliveries/CAIN-A75-031/signed-sample/report.md": {
+      "bytes": 873,
+      "sha256": "295cb0b7b514a116c6a91b0a8ccdf3d499506b44d16056ed8c185b365600355e"
+    },
+    "deliveries/CAIN-A75-031/signed-sample/run.json": {
+      "bytes": 9280,
+      "sha256": "2f31be747fb48ee40e3b4bd7612e085745335c540bc852b7a627f00ff9a14d68"
+    },
+    "deliveries/CAIN-A75-031/signed-sample/verify_offline.py": {
+      "bytes": 10155,
+      "sha256": "d2015a609b6ff4d5e3750c14e2bf57be705b13c38391ceb2dceee20336e9d9a7"
+    },
+    "deliveries/CAIN-A75-032/findings.json": {
+      "bytes": 10880,
+      "sha256": "fe5d0e053419cfb9652b7b0d605d21e0084faf343c58165cf2ee55c83e2db466"
+    },
+    "deliveries/CAIN-A75-032/manifest.json": {
+      "bytes": 752,
+      "sha256": "8993447ed32bdc11094500b282c976674f2d9a0fd24293d19d919ab80eb04323"
+    },
+    "deliveries/CAIN-A75-032/report.md": {
+      "bytes": 2011,
+      "sha256": "4dd978515f79f2471f6d400a05376889801f77d401f412e39d0ae22f441ee1dd"
+    },
+    "deliveries/CAIN-A75-032/signed-sample/manifest.json": {
+      "bytes": 551,
+      "sha256": "3cc58976f0c43cf6d1b644640fd246aa5a5583c1f36249c6db4a3b5480b64a4e"
+    },
+    "deliveries/CAIN-A75-032/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "7c57cdc57f9dc4c683305183ca2f6b0a9c7492f3c8249dd5c01ba2c9eab96b97"
+    },
+    "deliveries/CAIN-A75-032/signed-sample/report.md": {
+      "bytes": 918,
+      "sha256": "6ba6385f10d0453cb30011e3e2e490433134634f246a2e882505779ab8c9d728"
+    },
+    "deliveries/CAIN-A75-032/signed-sample/run.json": {
+      "bytes": 7088,
+      "sha256": "e8e9a4ffcf2ddc768270ea459481f9a96fb9fff679795f552ffec2cf051f4df8"
+    },
+    "deliveries/CAIN-A75-032/signed-sample/verify_offline.py": {
+      "bytes": 10799,
+      "sha256": "0310a2df766bf116418ad898c612e02541430fd839737ed19e2bc87096d55bc9"
+    },
+    "deliveries/CAIN-A75-033/signed-sample/manifest.json": {
+      "bytes": 552,
+      "sha256": "9715164d47871b923bc0c3dd3f0a112fb952f015b78d393383f4ffcf8d61e940"
+    },
+    "deliveries/CAIN-A75-033/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "507a0baf55406685e286b69713746493e46c1134110a9838cf7f9b56bfadacaa"
+    },
+    "deliveries/CAIN-A75-033/signed-sample/report.md": {
+      "bytes": 1394,
+      "sha256": "59293dd1f074612bba3139eb382ff07ab256a9f8fe00d9f23612f5f84da104c6"
+    },
+    "deliveries/CAIN-A75-033/signed-sample/run.json": {
+      "bytes": 9115,
+      "sha256": "7885e6cf0ebc5c9ae8efc7d9331e4977b502df1c1dafedf3b1ac3466faeb4306"
+    },
+    "deliveries/CAIN-A75-033/signed-sample/verify_offline.py": {
+      "bytes": 15684,
+      "sha256": "2eb75bdfaa69ebd4ea30c72490678ddf8b065f51939fcc40dab949a80e634acc"
+    },
+    "deliveries/CAIN-A75-034/findings.json": {
+      "bytes": 12378,
+      "sha256": "9c50ff1fa9d44f761f8d3a8f61f09fa17f2ea9e264513839c221b2833cd37de5"
+    },
+    "deliveries/CAIN-A75-034/manifest.json": {
+      "bytes": 759,
+      "sha256": "d7a25d0873653b1ac8b2146fd7e87be6a7e91e15413b3ef0f7533b9493addf4d"
+    },
+    "deliveries/CAIN-A75-034/report.md": {
+      "bytes": 2044,
+      "sha256": "46269296af3ccd60bcd5ea83142c76a01798e9a674d048434a3bdfd23ed5e671"
+    },
+    "deliveries/CAIN-A75-034/signed-sample/manifest.json": {
+      "bytes": 551,
+      "sha256": "36079e49d9665bf0e649eded592ee1eea0ae99f356b4a5c78a9ff3f3555f7d14"
+    },
+    "deliveries/CAIN-A75-034/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "0e73a3e09cb53c5977aa023b859368145eba45dbbb117acaf551d594e793fe7b"
+    },
+    "deliveries/CAIN-A75-034/signed-sample/report.md": {
+      "bytes": 920,
+      "sha256": "86fed30f0584e7277bf7bd17839f3513b4945d021e534938ed9bf1e5869adb96"
+    },
+    "deliveries/CAIN-A75-034/signed-sample/run.json": {
+      "bytes": 8147,
+      "sha256": "be83637ec7b2799ba38ab2e3814ef15248ce8671af301be32cd4b8542cce7fde"
+    },
+    "deliveries/CAIN-A75-034/signed-sample/verify_offline.py": {
+      "bytes": 10497,
+      "sha256": "6541d73148fabcf4a5b6b89d58391969e4be1faca4b5c5ea252599eecef41891"
+    },
+    "deliveries/CAIN-A75-035/findings.json": {
+      "bytes": 9908,
+      "sha256": "8f688809040e3b6d2d182bdb4310dd09698941c1665e22b8053682a1ec822713"
+    },
+    "deliveries/CAIN-A75-035/manifest.json": {
+      "bytes": 741,
+      "sha256": "10954e363296bc0de06b4119fc07a563f2ae78ef3a016f57746370e6dc3e6821"
+    },
+    "deliveries/CAIN-A75-035/report.md": {
+      "bytes": 1977,
+      "sha256": "b46c82e1293eeba8a98ee8b39302bb10ac62bf9707306392f98d989eb9767dbe"
+    },
+    "deliveries/CAIN-A75-035/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "abe2f9b331ea938a2bfdfc8aa48e827011e00c4308bdd0a4af80766aca6de1dd"
+    },
+    "deliveries/CAIN-A75-035/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "4216926307ba302a1172387c49ef807d75d6740869d65246c94896f81a96ea23"
+    },
+    "deliveries/CAIN-A75-035/signed-sample/report.md": {
+      "bytes": 935,
+      "sha256": "3fd9e54ce690443f2cf6a269bfff5831268536ec5b878e2d521890b8781cbf55"
+    },
+    "deliveries/CAIN-A75-035/signed-sample/run.json": {
+      "bytes": 6231,
+      "sha256": "a724843529f95064d6eea39f3cb51996009a517ff9af6790c86f0b0bb0a57e6a"
+    },
+    "deliveries/CAIN-A75-035/signed-sample/verify_offline.py": {
+      "bytes": 10073,
+      "sha256": "5eb527d7167fa96c133332b497a17fbfbb31b72d0ef7a20714fdfc89a4b3306d"
+    },
+    "deliveries/CAIN-A75-036/findings.json": {
+      "bytes": 11780,
+      "sha256": "3c9354668b4974e68fa3d432a0374f6dd705e56c498b20a30997543cbdd58c1a"
+    },
+    "deliveries/CAIN-A75-036/manifest.json": {
+      "bytes": 755,
+      "sha256": "c31c2e98f62c26e9159250334b429c205c2b465e12ee37d574fba95d3da049a9"
+    },
+    "deliveries/CAIN-A75-036/report.md": {
+      "bytes": 1879,
+      "sha256": "bce00b8ec5edebfdab710a9706ec3ffc7e7acd4cb0531c49cbc680fcd5354f38"
+    },
+    "deliveries/CAIN-A75-036/signed-sample/manifest.json": {
+      "bytes": 548,
+      "sha256": "bcd5b7d274709cb8d2af8975d8251be5b5095acc66e492c059a509817c7a0396"
+    },
+    "deliveries/CAIN-A75-036/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "84a052c7341806a43edb5e8e35b8dad0887f61f6f3f9127a32897ba81c1ca0e1"
+    },
+    "deliveries/CAIN-A75-036/signed-sample/report.md": {
+      "bytes": 931,
+      "sha256": "067b3ffecdb14d5e1a85a0dfb4ba21713cde7042f94812a35d27cf6031007477"
+    },
+    "deliveries/CAIN-A75-036/signed-sample/run.json": {
+      "bytes": 8054,
+      "sha256": "2a032e360b01e7e332f9fdd937ea3a5c829998783cf371c88ad91a38df4399a1"
+    },
+    "deliveries/CAIN-A75-036/signed-sample/verify_offline.py": {
+      "bytes": 10065,
+      "sha256": "16dec67687afb59cac2e2f220f00061f481f9acd75607224dc0ab81ed5283b2f"
+    },
+    "deliveries/CAIN-A75-037/findings.json": {
+      "bytes": 9482,
+      "sha256": "3c613563dc3ea0c8382714246cc6391625c90cfd185a51c974bfbf070490cfc1"
+    },
+    "deliveries/CAIN-A75-037/manifest.json": {
+      "bytes": 752,
+      "sha256": "987dad104a7e044c62fac00d8f85fd3d34c457cfea3c3e029cdf307800b9ed9e"
+    },
+    "deliveries/CAIN-A75-037/report.md": {
+      "bytes": 2112,
+      "sha256": "ef0b9bd82b41cafd41e4fc6c050f8e05e92e48474bd5c3f4e394dfb68c1ccf85"
+    },
+    "deliveries/CAIN-A75-037/signed-sample/manifest.json": {
+      "bytes": 554,
+      "sha256": "1136e5a5c177b75a5e45e3a11a7922c687d24f10e9e6c5dd3636b220317b075f"
+    },
+    "deliveries/CAIN-A75-037/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "9ddf9788c17574245c052a19d39d79a03ccb01ba55c70f4fd591e7ad4f2ecff3"
+    },
+    "deliveries/CAIN-A75-037/signed-sample/report.md": {
+      "bytes": 960,
+      "sha256": "13b89d346efee35719b9a15ffa6ad823b4ae561c11cfc600706fb6b102b3bd4c"
+    },
+    "deliveries/CAIN-A75-037/signed-sample/run.json": {
+      "bytes": 5669,
+      "sha256": "082ee4033ad1a625fc5815c3d8364b252cfd6c4128188d70fc2881a9ac6d700a"
+    },
+    "deliveries/CAIN-A75-037/signed-sample/verify_offline.py": {
+      "bytes": 9551,
+      "sha256": "ec8ee92f27cd03d854fd67056b6b19c2c3041224699f1be4266d6c8f6ff67712"
+    },
+    "deliveries/CAIN-A75-038/findings.json": {
+      "bytes": 10605,
+      "sha256": "df8a27198e6c3f0baa742699b2a7038443082b7845a95beda6c621719a2e277e"
+    },
+    "deliveries/CAIN-A75-038/manifest.json": {
+      "bytes": 740,
+      "sha256": "83d14e006e7c78060743676dbc984a13a9da6041cec791bcb34fc242c8d5dfb9"
+    },
+    "deliveries/CAIN-A75-038/report.md": {
+      "bytes": 1955,
+      "sha256": "12624d974a9703a13934c42873be1a125cef3b1fb706d06db589fe769d89e5b6"
+    },
+    "deliveries/CAIN-A75-038/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "1952203c21032477f323c5cc4eb4afe2617cba180dbe9c8279d51858684e06b5"
+    },
+    "deliveries/CAIN-A75-038/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "7e96fd8676bb1416c383cfa475e7da8ed60a64742232d523ded2a18cbe7ca749"
+    },
+    "deliveries/CAIN-A75-038/signed-sample/report.md": {
+      "bytes": 930,
+      "sha256": "295b3b386fbd7307024e9094b1545acfc1b942e7d15dbc89649154a56d028d87"
+    },
+    "deliveries/CAIN-A75-038/signed-sample/run.json": {
+      "bytes": 6835,
+      "sha256": "59720876527ca455801f7e4053c9d79dfee41768369019b33407cbc8670141ef"
+    },
+    "deliveries/CAIN-A75-038/signed-sample/verify_offline.py": {
+      "bytes": 10670,
+      "sha256": "4ac404ed8bc0de99ef738ede987ecdd88b500ddb6d537cda766f19ab32cd0ba7"
+    },
+    "deliveries/CAIN-A75-039/findings.json": {
+      "bytes": 9932,
+      "sha256": "18f406a94b530123205d666beb20bb0833ac7967155006f1482dbc2f550537a7"
+    },
+    "deliveries/CAIN-A75-039/manifest.json": {
+      "bytes": 742,
+      "sha256": "aa0c15ee4d2d617f652bceda0e08add9ee54d2854833cec3b453f6371f99d541"
+    },
+    "deliveries/CAIN-A75-039/report.md": {
+      "bytes": 1965,
+      "sha256": "ac5749f7879dd596eaf4927d5e269679770c6cf81a886dc7a3def13c16c9332e"
+    },
+    "deliveries/CAIN-A75-039/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "9dd2afda13d344813954d0aba4ef38665e9baebc244f8fabb9158b9f48868487"
+    },
+    "deliveries/CAIN-A75-039/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "e6a418281f901287db65defd16df1e6e36a085331e96974c4cab1c98586008d6"
+    },
+    "deliveries/CAIN-A75-039/signed-sample/report.md": {
+      "bytes": 897,
+      "sha256": "747aef81bd7ef739361433259966c562b09a7c2b325bc4f2fa8935431fbcf5d5"
+    },
+    "deliveries/CAIN-A75-039/signed-sample/run.json": {
+      "bytes": 6225,
+      "sha256": "9efd16219eb70932ff9614c0c1ea287756695757881f4c68bfb15647001453c7"
+    },
+    "deliveries/CAIN-A75-039/signed-sample/verify_offline.py": {
+      "bytes": 9248,
+      "sha256": "d88d4bb68e34b939087038ac4fbc0a5f6c965118f76407a4c0bf8dfd21482190"
+    },
+    "deliveries/CAIN-A75-040/signed-sample/manifest.json": {
+      "bytes": 554,
+      "sha256": "22180bb150d040ee4007a53b73de6e23307bef223cf175f05e5768c69f373755"
+    },
+    "deliveries/CAIN-A75-040/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "af5405afc79bee35eb90cc80f2102afc42a2bf8301d61b5540846fbdc34797a4"
+    },
+    "deliveries/CAIN-A75-040/signed-sample/report.md": {
+      "bytes": 1168,
+      "sha256": "45211285bf858c8108b7b91710ba0e99df2ecb37ac5e7f84fe472fd3400d5968"
+    },
+    "deliveries/CAIN-A75-040/signed-sample/run.json": {
+      "bytes": 9897,
+      "sha256": "4d194575a4c207579c3ce4200eaf37b874d843e4e05afbfd51c004b686baa066"
+    },
+    "deliveries/CAIN-A75-040/signed-sample/verify_offline.py": {
+      "bytes": 13028,
+      "sha256": "89565de487445a1536b05a6e86038f4591abd6f31118cc27eb9659dd70ebe1b7"
+    },
+    "deliveries/CAIN-A75-041/findings.json": {
+      "bytes": 11264,
+      "sha256": "b108a9938a61cffbd507d152aa3b03c51667a228861d7156653d05351ed3bb18"
+    },
+    "deliveries/CAIN-A75-041/manifest.json": {
+      "bytes": 749,
+      "sha256": "4769092a63ebe800d3186e24e1c5b99590d4b7abfe63d0245e7d3b80c7ec0d89"
+    },
+    "deliveries/CAIN-A75-041/report.md": {
+      "bytes": 1903,
+      "sha256": "98da43b59e9bdf49d904df2a7b5a96828563119d38a9d1f69e36db3e72d1c19b"
+    },
+    "deliveries/CAIN-A75-041/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "0ffc6e612f7847edb9d7f6216cca65a614ab67ebf7f69fad31d096e1c9fbe839"
+    },
+    "deliveries/CAIN-A75-041/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "7d12aa6af01afbcc6c2bd73885d0add64b34b14fba23590f86fb7e945b17b9f9"
+    },
+    "deliveries/CAIN-A75-041/signed-sample/report.md": {
+      "bytes": 870,
+      "sha256": "4318f5fe5325d91ca0199e6574ae9bb19197dc3693c53029765c169a8dd62bc5"
+    },
+    "deliveries/CAIN-A75-041/signed-sample/run.json": {
+      "bytes": 7472,
+      "sha256": "9165793a755a9ddfde19ad65c3a5db6c93f11faee0c972a902591268b21bc85a"
+    },
+    "deliveries/CAIN-A75-041/signed-sample/verify_offline.py": {
+      "bytes": 10691,
+      "sha256": "cf4e2403e64f39ecc475d0a57b842a6914dd2d9345ffe41a303fe55f43a81d8a"
+    },
+    "deliveries/CAIN-A75-042/findings.json": {
+      "bytes": 7947,
+      "sha256": "22af5ce3b740acd92ecb018d6830ef063165712f2944777b8266791570240002"
+    },
+    "deliveries/CAIN-A75-042/manifest.json": {
+      "bytes": 749,
+      "sha256": "631f8137b81dc7dbe44bf9c55b31eea1e8f923d2b96a0f776899111835f501c9"
+    },
+    "deliveries/CAIN-A75-042/report.md": {
+      "bytes": 1862,
+      "sha256": "231b97d48022ce8f33dfdcaa12bf603dfa9ed714f1fd5ce2719b817a5ec5f65f"
+    },
+    "deliveries/CAIN-A75-042/signed-sample/manifest.json": {
+      "bytes": 552,
+      "sha256": "c4779c40e0fa7b3da4d7648da7a07dec3057c809ede22adb6437a24432302a28"
+    },
+    "deliveries/CAIN-A75-042/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "19e097be006b6b91f2dd7f395ab272d167c7e173f813bf4fd42ee72532af1a17"
+    },
+    "deliveries/CAIN-A75-042/signed-sample/report.md": {
+      "bytes": 917,
+      "sha256": "fa1bacdcf9299f5b18100a228469988b95fc4822dd5db01041e349233a0489fb"
+    },
+    "deliveries/CAIN-A75-042/signed-sample/run.json": {
+      "bytes": 4728,
+      "sha256": "7a3983ab0e8a644bd73cf5e2deb518b43dc9976a217d5900931cd7b133330021"
+    },
+    "deliveries/CAIN-A75-042/signed-sample/verify_offline.py": {
+      "bytes": 9181,
+      "sha256": "df45e19e8d9f1c89585e8870093cc860621429ca27ff28845a3c555807c8a20c"
+    },
+    "deliveries/CAIN-A75-043/findings.json": {
+      "bytes": 9064,
+      "sha256": "a08f7777316d7b9cb0a2f9b0b4e8e4a2037ec81a01d6e64f2d87e07024c8d9ce"
+    },
+    "deliveries/CAIN-A75-043/manifest.json": {
+      "bytes": 764,
+      "sha256": "4b440fd388d53a288e26334d936f6c8c8f68f2c2276666d6ccdfdb9bad9f1132"
+    },
+    "deliveries/CAIN-A75-043/report.md": {
+      "bytes": 1829,
+      "sha256": "4e633b3751b1f133e16d413625a11c11ad76bfce47066de11b66d473a7ca67f7"
+    },
+    "deliveries/CAIN-A75-043/signed-sample/manifest.json": {
+      "bytes": 554,
+      "sha256": "42b56819c384c1b73c2c476b8112f533d4affc1597757538c0e17156383e90ca"
+    },
+    "deliveries/CAIN-A75-043/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "59f0d1a6f593539a22251925688d14f486b555c6fc487b7f56bcb333c5227e66"
+    },
+    "deliveries/CAIN-A75-043/signed-sample/report.md": {
+      "bytes": 864,
+      "sha256": "69e42971e5187142326d777faa04cbe495afc9789f9c073ee1e00df08d6da2dd"
+    },
+    "deliveries/CAIN-A75-043/signed-sample/run.json": {
+      "bytes": 5727,
+      "sha256": "35c8f800d2f21a7e529e21ff7647d949585e5374d282a001dfa7c3fd52433a8e"
+    },
+    "deliveries/CAIN-A75-043/signed-sample/verify_offline.py": {
+      "bytes": 9041,
+      "sha256": "28230029e53c39a6eabc9987df24627a0f40af65cd412165f5f5bf9f2326a44d"
+    },
+    "deliveries/CAIN-A75-044/findings.json": {
+      "bytes": 12016,
+      "sha256": "2c523e917dc50771e6caefbae8a88e13ec906ca7dc0b900dd4ef5f6ae82866d6"
+    },
+    "deliveries/CAIN-A75-044/manifest.json": {
+      "bytes": 747,
+      "sha256": "57f17e7999b02eb6c174d1ecb99b1a931ce4bdcd23b43f2cf68c0d1fbbd2466b"
+    },
+    "deliveries/CAIN-A75-044/report.md": {
+      "bytes": 1867,
+      "sha256": "ea58e5c3edcc4144e70a8ac809a6f1c1b84bcd1670ffc79581b3c293aab7a7c5"
+    },
+    "deliveries/CAIN-A75-044/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "2bb1df803efb1ed34115fe261b6c0acbb88eacd8294ce0b3bce4c058d46c3b2b"
+    },
+    "deliveries/CAIN-A75-044/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "0158fc7ac918264e1d8b769c8f6cda18f6cd588667f92df79955c8a50f8abd7a"
+    },
+    "deliveries/CAIN-A75-044/signed-sample/report.md": {
+      "bytes": 926,
+      "sha256": "c2eda7c112ed5a0f8b61d439489e61047a152ad3538f49cbbd77baedf6c0973e"
+    },
+    "deliveries/CAIN-A75-044/signed-sample/run.json": {
+      "bytes": 8263,
+      "sha256": "32d1debc1a17cd38d294c3200da1a0f9a3348eaefc48a1219d1098ce452b156a"
+    },
+    "deliveries/CAIN-A75-044/signed-sample/verify_offline.py": {
+      "bytes": 10937,
+      "sha256": "7aeea5e027c87846cb4ef28affd81bae5d29851fb8a33caf1c222dc9f61c01ac"
+    },
+    "deliveries/CAIN-A75-045/findings.json": {
+      "bytes": 15633,
+      "sha256": "e00bba5d96c5d9c3587e5b996061b3bf8713225ad8bd7492f47f7c3fc5c25b62"
+    },
+    "deliveries/CAIN-A75-045/manifest.json": {
+      "bytes": 754,
+      "sha256": "9d9baffde7cd51095ec4c6939e51954e70aa411f779932dfb95e6f2f20fb73ed"
+    },
+    "deliveries/CAIN-A75-045/report.md": {
+      "bytes": 2294,
+      "sha256": "998493580f56e63263d5c4573f77b1870a9fb1976d32bda2633d4219fb454391"
+    },
+    "deliveries/CAIN-A75-045/signed-sample/manifest.json": {
+      "bytes": 553,
+      "sha256": "16e333767c2563a1a3a4ebe764e3220c652fb424a5d20296e72e96cc95c26c9b"
+    },
+    "deliveries/CAIN-A75-045/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "41b63478b8df44fab0cda9cc28b42ed06a2e38131bd1dc3191fa2a5fb92eafa3"
+    },
+    "deliveries/CAIN-A75-045/signed-sample/report.md": {
+      "bytes": 1119,
+      "sha256": "05a76eb313739a5f567fef965b952a6e7688024d24efaf08faef05c5731dd364"
+    },
+    "deliveries/CAIN-A75-045/signed-sample/run.json": {
+      "bytes": 10406,
+      "sha256": "a6cae07ca1285b9287677eea53c3776779d443f8ca2bf3146ce71294d6ad3f97"
+    },
+    "deliveries/CAIN-A75-045/signed-sample/verify_offline.py": {
+      "bytes": 14884,
+      "sha256": "d9b2ce8b5f4593455f0863dd72bd45e48839cc1349717d1153f7ea379db116cb"
+    },
+    "deliveries/CAIN-A75-046/findings.json": {
+      "bytes": 15529,
+      "sha256": "634306457bd597ec3d0a2b1b4cf713adde5b768cc28b0967280da8161512ee4b"
+    },
+    "deliveries/CAIN-A75-046/manifest.json": {
+      "bytes": 743,
+      "sha256": "efa6332d9f77d5d7be8162438e490d5420aa2674706d9de5a6bef14880039667"
+    },
+    "deliveries/CAIN-A75-046/report.md": {
+      "bytes": 2200,
+      "sha256": "b92809ffdfb4da192f684ae912a3eb4dc9707798d2d41e3bd75beebf96a70d61"
+    },
+    "deliveries/CAIN-A75-046/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "97e495523e443cd566ecd59c3df420a9b795265d2003464e6a8f5ee6fac8319b"
+    },
+    "deliveries/CAIN-A75-046/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "59d8a5369a8f8e00b68a4713c92011bf553c41264edf2bc5d116e980fe17c89c"
+    },
+    "deliveries/CAIN-A75-046/signed-sample/report.md": {
+      "bytes": 1219,
+      "sha256": "119b18faec79cd52998c323fdff8abd434ab04d5d803bca06d346871a2f13a63"
+    },
+    "deliveries/CAIN-A75-046/signed-sample/run.json": {
+      "bytes": 10318,
+      "sha256": "c421f1517cea13dc1bcd23fa83b3c0f22aad380ebfa2e56dbf8593bdb0d2061e"
+    },
+    "deliveries/CAIN-A75-046/signed-sample/verify_offline.py": {
+      "bytes": 13645,
+      "sha256": "e0c10d6055774f178370c534ce758bece4b9f8b690859c15b7ab32b3f0e79f72"
+    },
+    "deliveries/CAIN-A75-047/findings.json": {
+      "bytes": 17862,
+      "sha256": "e9f071f6b250cd234e5e238303e6c26c0f005f7927367ba5e1b5839ac9dab61e"
+    },
+    "deliveries/CAIN-A75-047/manifest.json": {
+      "bytes": 759,
+      "sha256": "3371227b469ae2e176271ca97a4550e3397b9076ba256bb6f71eff7c70f46fca"
+    },
+    "deliveries/CAIN-A75-047/report.md": {
+      "bytes": 2262,
+      "sha256": "dbe0eab5e97595838964655eb0e848d00ab39ac0fd20b3f9bfe5f6bef99bc990"
+    },
+    "deliveries/CAIN-A75-047/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "0e7f2a660784ea9d2dfa4756f32c3051147c9adcc29ed1a8d2215a655280af6d"
+    },
+    "deliveries/CAIN-A75-047/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "2a5643724d0ac22bc290cfc7b9695533ece6f01ed194a0fee5a4d1a41adce062"
+    },
+    "deliveries/CAIN-A75-047/signed-sample/report.md": {
+      "bytes": 1211,
+      "sha256": "a83aa3e0fd66fad553cc614ead4296d0520352603ca0cfc23d35d1cf39c07bea"
+    },
+    "deliveries/CAIN-A75-047/signed-sample/run.json": {
+      "bytes": 11888,
+      "sha256": "a930ae71d65867eda1f6a234d3e4dc987c99bd3f32b012091960c9c9d81ec650"
+    },
+    "deliveries/CAIN-A75-047/signed-sample/verify_offline.py": {
+      "bytes": 13729,
+      "sha256": "2355ce6b6349fb951e9ecf325699aaaab012ad49891787cd793cb69fe8ca67dd"
+    },
+    "deliveries/CAIN-A75-048/signed-sample/manifest.json": {
+      "bytes": 557,
+      "sha256": "7979f75574678002968430c0794456331ba4bf6df67fa41bc29bae61a77fe32b"
+    },
+    "deliveries/CAIN-A75-048/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "f397b4ac310182d930d102540407ba57c994481d251e5e4dcebc6bd4459b5dbe"
+    },
+    "deliveries/CAIN-A75-048/signed-sample/report.md": {
+      "bytes": 1276,
+      "sha256": "c0e9bf69e02dd8b912de45a7af05c9a89c7b372152219ee7834c9f1126ff20b4"
+    },
+    "deliveries/CAIN-A75-048/signed-sample/run.json": {
+      "bytes": 13330,
+      "sha256": "b195b438919ec81f86e9a75a33ee61dbe9135d23bb91f10c12867a7b8af98bb1"
+    },
+    "deliveries/CAIN-A75-048/signed-sample/verify_offline.py": {
+      "bytes": 15898,
+      "sha256": "586d719f9bbe8a5baa79ce347dccd3b3607bea2bc0c922b69885beaffe0e5a92"
+    },
+    "deliveries/CAIN-A75-049/signed-sample/manifest.json": {
+      "bytes": 549,
+      "sha256": "e459f2f6c4b44d42d0b0ee91e6f316a79730c1d49afb13a8676a02ea76c2b323"
+    },
+    "deliveries/CAIN-A75-049/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "c8ae3aa21b1900979fceabb2bff984bff25f8d0af634a7be450c69c59ee87c34"
+    },
+    "deliveries/CAIN-A75-049/signed-sample/report.md": {
+      "bytes": 1373,
+      "sha256": "9e6f4903579b1d3440dc8f49b3f4de9cce92f0a9def816ae131d1ce379fcfd7f"
+    },
+    "deliveries/CAIN-A75-049/signed-sample/run.json": {
+      "bytes": 8518,
+      "sha256": "d96198d840288f60f13206b58b29cd77e37a6b8e05b68b9706efcbc26032e249"
+    },
+    "deliveries/CAIN-A75-049/signed-sample/verify_offline.py": {
+      "bytes": 15681,
+      "sha256": "be406e16e3e6a5a309ff9b249707dd92700d441cd1a9f16f41c9b96a9dbc42e1"
+    },
+    "deliveries/CAIN-A75-050/findings.json": {
+      "bytes": 15157,
+      "sha256": "3dc7205541bf61712b93ba343787d939fc34e5919d2706852645f2db09ec7d62"
+    },
+    "deliveries/CAIN-A75-050/manifest.json": {
+      "bytes": 738,
+      "sha256": "a834bd2bae976ba51c4c2cea101cdd4e8d0ca4f429f1ea95385c3208efe76381"
+    },
+    "deliveries/CAIN-A75-050/report.md": {
+      "bytes": 2101,
+      "sha256": "a22d8a6d20e9a8e24e089c55fd7325cb8e3369506510f7b9aba9020528e0afc7"
+    },
+    "deliveries/CAIN-A75-050/signed-sample/manifest.json": {
+      "bytes": 551,
+      "sha256": "4c583ed94fd2d5f85908ed7986a0eb7f30a5fc11a67c0799766aaeb323953140"
+    },
+    "deliveries/CAIN-A75-050/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "6db6e69e3b90aac20703af52d7a4c19aed0c0a47f06e04c6b66b697b1be7e2bd"
+    },
+    "deliveries/CAIN-A75-050/signed-sample/report.md": {
+      "bytes": 1076,
+      "sha256": "dbed3c15c339ef2c3424f6a7e6dc0515da8f05b6ec0d98f8f82e5d3291ad5c1e"
+    },
+    "deliveries/CAIN-A75-050/signed-sample/run.json": {
+      "bytes": 10273,
+      "sha256": "9f266cdd1110daf5f5926c8c607ede93daf14a99e350ccc25f6a1e248d0cbe4c"
+    },
+    "deliveries/CAIN-A75-050/signed-sample/verify_offline.py": {
+      "bytes": 11906,
+      "sha256": "795e03de3e0f623b7b313eaadc779ab01cc478602cf48a758a0041aeb032c2e5"
+    },
+    "deliveries/CAIN-A75-051/findings.json": {
+      "bytes": 14258,
+      "sha256": "774cfc719739a0a0c22c3275c4a5203dff065499cdc1e755d0726ce601edd9fb"
+    },
+    "deliveries/CAIN-A75-051/manifest.json": {
+      "bytes": 738,
+      "sha256": "f840216ed0381a3b5b893b1fe8cf13a88c7261ed9689b9eddc07e61ca9dca72c"
+    },
+    "deliveries/CAIN-A75-051/report.md": {
+      "bytes": 2220,
+      "sha256": "59b72bcaf3fc09307fb0db9904b22b620fbdff142c9363fd447ddaff4b754db3"
+    },
+    "deliveries/CAIN-A75-051/signed-sample/manifest.json": {
+      "bytes": 555,
+      "sha256": "b6a17e134145f196afb36b2d2b494c2dc37472b88580a1d0d20210c98927cc55"
+    },
+    "deliveries/CAIN-A75-051/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "a0a021f485e21a5494ecaf6b9ec974106c3546c68c9b999ee6613a9b48123d3a"
+    },
+    "deliveries/CAIN-A75-051/signed-sample/report.md": {
+      "bytes": 1271,
+      "sha256": "84357af44ddadb2d928eeb1e074eaa89b2e5f3199e3b8d5e5fbac9d3f20223bb"
+    },
+    "deliveries/CAIN-A75-051/signed-sample/run.json": {
+      "bytes": 9468,
+      "sha256": "bd3a1a1afcb9a6ed75767aaa4d681f93e32175f32b19758d64f101b58a3bc2d5"
+    },
+    "deliveries/CAIN-A75-051/signed-sample/verify_offline.py": {
+      "bytes": 13034,
+      "sha256": "4d189f1d5b7e7ce8533a9f356f622c7389d424d46017a4fc6383cf8e285e8853"
+    },
+    "deliveries/CAIN-A75-052/findings.json": {
+      "bytes": 16972,
+      "sha256": "a265f903c03960b0b9c5b7cd24b280db7fd42535ed1c9c658f4c2ace120e0497"
+    },
+    "deliveries/CAIN-A75-052/manifest.json": {
+      "bytes": 731,
+      "sha256": "817aeb96d9e08f3d0d8e8998bf0c97a4eac99128dfdd5380d658256b3d63717c"
+    },
+    "deliveries/CAIN-A75-052/report.md": {
+      "bytes": 2229,
+      "sha256": "c37c5296549c100bdf8c883eedc3a7577af2cd4cfcaee0d1cfe4909f5f16d541"
+    },
+    "deliveries/CAIN-A75-052/signed-sample/manifest.json": {
+      "bytes": 549,
+      "sha256": "d45597d6581c26685df7f5cfa606dbfe9f67e45c58f2db03eb92f19f956e9a76"
+    },
+    "deliveries/CAIN-A75-052/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "7e7b583f803895d2f92bb05460e5fcb25fe833cf80126b9d8f5454b65d0b3f14"
+    },
+    "deliveries/CAIN-A75-052/signed-sample/report.md": {
+      "bytes": 1230,
+      "sha256": "cfaec92ddea394e053b01370e99061c4b03791f7861ae488df50786c9e1ddf16"
+    },
+    "deliveries/CAIN-A75-052/signed-sample/run.json": {
+      "bytes": 11862,
+      "sha256": "58170039754b58c4c2d5402b2d1606c9b39cd90866b9af947e4e634894293692"
+    },
+    "deliveries/CAIN-A75-052/signed-sample/verify_offline.py": {
+      "bytes": 14018,
+      "sha256": "db472227728b7ac206f1b6cd06a04d289cf069780a1a37688a5ac8b5b10fd563"
+    },
+    "deliveries/CAIN-A75-053/findings.json": {
+      "bytes": 21832,
+      "sha256": "f093c680de1c1b2ed9dab22f369a9feb7658cb926e1dc431aa643c5172e73e97"
+    },
+    "deliveries/CAIN-A75-053/manifest.json": {
+      "bytes": 748,
+      "sha256": "c9401a0f67667543974fabcb372bb7b64e58e680489e27f2dc813523a6c2b51f"
+    },
+    "deliveries/CAIN-A75-053/report.md": {
+      "bytes": 2141,
+      "sha256": "9d20359c3ef85f6269dc507cdd31bd9f66c1bf401ef6fcb5136ea5a26da75f1c"
+    },
+    "deliveries/CAIN-A75-053/signed-sample/manifest.json": {
+      "bytes": 555,
+      "sha256": "3e82b76a6eceb957806bb923559cea55c50be9b3bb149ce802a9d2cb919b37c1"
+    },
+    "deliveries/CAIN-A75-053/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "0853b72b9e106763148d8005da5345267c2c737c4de6369a91b2936e4d3d5fc5"
+    },
+    "deliveries/CAIN-A75-053/signed-sample/report.md": {
+      "bytes": 1206,
+      "sha256": "96bcd6cc4eeca33b1a04211f78ae1e3e9113458bcdc4f0a2b5a8de78dc9fba4d"
+    },
+    "deliveries/CAIN-A75-053/signed-sample/run.json": {
+      "bytes": 15976,
+      "sha256": "a2a617f767525845c246d1af0edc0bd47b9dfd0f4afc3782dad5c216555dd236"
+    },
+    "deliveries/CAIN-A75-053/signed-sample/verify_offline.py": {
+      "bytes": 12760,
+      "sha256": "46e4f3b36d221c890d01616068341b857313751037cb52577d4d64c9bdab3f91"
+    },
+    "deliveries/CAIN-A75-054/findings.json": {
+      "bytes": 17836,
+      "sha256": "6a985a905d6b533687474248cc58e7c091844a0693556854f3e29898c94ecc86"
+    },
+    "deliveries/CAIN-A75-054/manifest.json": {
+      "bytes": 738,
+      "sha256": "208e4a8be1aa5fdaba6af723b65fb97dd8a8137d2cb9e6c0d083b07d441a6a75"
+    },
+    "deliveries/CAIN-A75-054/report.md": {
+      "bytes": 2151,
+      "sha256": "a2ce9480ba3acb83e35dcc62e5bc3d1fe79125e5dc318b3e4d460e4879d21f22"
+    },
+    "deliveries/CAIN-A75-054/signed-sample/manifest.json": {
+      "bytes": 552,
+      "sha256": "b1a9bf4b92d96085cdb1944b377a14ea45e0359223f2588d44571ac707c42945"
+    },
+    "deliveries/CAIN-A75-054/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "77ef652eeff56e9be9c7cc06898d006eefa7a4a159a5b2484d32964ef776ecbd"
+    },
+    "deliveries/CAIN-A75-054/signed-sample/report.md": {
+      "bytes": 1231,
+      "sha256": "865985188769443a5666b4a7a472ad47a9176c9b14ad077ee24a6066feda06a3"
+    },
+    "deliveries/CAIN-A75-054/signed-sample/run.json": {
+      "bytes": 12222,
+      "sha256": "692b512c55265300d75157920349375778570ba4b962fcc8bc9e00f5f65f3477"
+    },
+    "deliveries/CAIN-A75-054/signed-sample/verify_offline.py": {
+      "bytes": 13564,
+      "sha256": "9fc289993c34789e1fd1886499507cd9c0d2d02fb5aa0ccc5f9a1f4fade8b4c8"
+    },
+    "deliveries/CAIN-A75-055/findings.json": {
+      "bytes": 27613,
+      "sha256": "9fbdf0746624cc3e137907872d6fcd8d56442bb71a4d8807ce6935b8050ff872"
+    },
+    "deliveries/CAIN-A75-055/manifest.json": {
+      "bytes": 732,
+      "sha256": "caed590cf03e41edb4d1ee1ac88f4313b0f806c54ff0706c9c7ac2f37494b8fe"
+    },
+    "deliveries/CAIN-A75-055/report.md": {
+      "bytes": 2258,
+      "sha256": "989def580a31e6942bed3270a9dac3f083a20a1df4ef86e5fdc9f579d1565bac"
+    },
+    "deliveries/CAIN-A75-055/signed-sample/manifest.json": {
+      "bytes": 549,
+      "sha256": "91708d75ab828bfba42bb5c001ceb1999e025cb83a1d0330d228491c87e514f5"
+    },
+    "deliveries/CAIN-A75-055/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "a0a6f5474db75ca6064e3dc555c0848bfcb29bcbd4619878926236d048034118"
+    },
+    "deliveries/CAIN-A75-055/signed-sample/report.md": {
+      "bytes": 1359,
+      "sha256": "6c7cc77b98cf74788d1f04ab8ff441e6d427c197eef27c516f41d9d10655918f"
+    },
+    "deliveries/CAIN-A75-055/signed-sample/run.json": {
+      "bytes": 20767,
+      "sha256": "195877ad21e397648303fd5a88836528c6f8872b17be3cdc3fc5ea0d77b7a414"
+    },
+    "deliveries/CAIN-A75-055/signed-sample/verify_offline.py": {
+      "bytes": 15771,
+      "sha256": "1f782815ec1cef91ccc93e6c016b4b011888564c56b617446bb915223119611e"
+    },
+    "deliveries/CAIN-A75-056/findings.json": {
+      "bytes": 19977,
+      "sha256": "828ccdc4ada510d27492833bb4f82b2db3ae6299287e342b7f5968815802c1d4"
+    },
+    "deliveries/CAIN-A75-056/manifest.json": {
+      "bytes": 742,
+      "sha256": "2212534e11dccbeda63fc7be13fe2557e7a7035c025d6a30778b361bfd8cfcf6"
+    },
+    "deliveries/CAIN-A75-056/report.md": {
+      "bytes": 2269,
+      "sha256": "c2aa221a15855b3d26d5721d42838f86aecaff9a61eb85e6aeccfff0b626313a"
+    },
+    "deliveries/CAIN-A75-056/signed-sample/manifest.json": {
+      "bytes": 555,
+      "sha256": "c5269985c8ae28029207f85dd79f06a47f6bcbc7d6c5914ae8e181a8b8f33eb0"
+    },
+    "deliveries/CAIN-A75-056/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "a9fd8dc0b7c17c0b4dafb962eec0d274381ba64325e74ef95c16a12d50e5887b"
+    },
+    "deliveries/CAIN-A75-056/signed-sample/report.md": {
+      "bytes": 1366,
+      "sha256": "c9239437830fe61662f48d21f355836c12156e9758f5eb35f5ce4cbd74424da3"
+    },
+    "deliveries/CAIN-A75-056/signed-sample/run.json": {
+      "bytes": 14356,
+      "sha256": "7062a898b39e741be2b51e0e5c790ffe9bcd820dc000f314da732d3147476ae2"
+    },
+    "deliveries/CAIN-A75-056/signed-sample/verify_offline.py": {
+      "bytes": 12958,
+      "sha256": "ad3431f6772fd78a901046c924110703bf08bd4add14bd07f2b384dc43789413"
+    },
+    "deliveries/CAIN-A75-057/findings.json": {
+      "bytes": 17696,
+      "sha256": "9481bd26e90749d59cba1ef3e4dcda051349ec2d14469ed2925dc2eb6cd49132"
+    },
+    "deliveries/CAIN-A75-057/manifest.json": {
+      "bytes": 744,
+      "sha256": "fd4f12a80e141d6a701ed7d1b09553de79e7c1a2091a172ee53ff18f5e38c879"
+    },
+    "deliveries/CAIN-A75-057/report.md": {
+      "bytes": 2429,
+      "sha256": "86e2acc23891f08cf9d0491807ae907cdd4a0075491a60936a992de86a0afad9"
+    },
+    "deliveries/CAIN-A75-057/signed-sample/manifest.json": {
+      "bytes": 557,
+      "sha256": "04ea47f8ef3b24603c6a5e8f396eaed1a98d88d5a39e21cf746b8e416ca314b0"
+    },
+    "deliveries/CAIN-A75-057/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "e2ab2d046116746543a180cdb2fe1ca667a7c16be264381ed14cd0941cbfa70a"
+    },
+    "deliveries/CAIN-A75-057/signed-sample/report.md": {
+      "bytes": 1349,
+      "sha256": "ca6a7652db2a6bedb091adc83c708a07d5026bd0817e71462815d424b0573df6"
+    },
+    "deliveries/CAIN-A75-057/signed-sample/run.json": {
+      "bytes": 12063,
+      "sha256": "746092ef99b1132d1d40b0a7d204deac535aca58acf7ac4d288fef99c4a01b4f"
+    },
+    "deliveries/CAIN-A75-057/signed-sample/verify_offline.py": {
+      "bytes": 12380,
+      "sha256": "7a21ab4ec11a82ce8fc4ad0bde905f0425ea41c71e4c20a84bf1f6cf2072c6a1"
+    },
+    "deliveries/CAIN-A75-058/findings.json": {
+      "bytes": 36368,
+      "sha256": "25a5a849e3d4c5561e34b53155a3c87c42ecd1d6bade34466905e7df58173d5a"
+    },
+    "deliveries/CAIN-A75-058/manifest.json": {
+      "bytes": 744,
+      "sha256": "c76b41755417c2083216666bd5be223469e33b3a2f2f90d889c66e8c47f8e172"
+    },
+    "deliveries/CAIN-A75-058/report.md": {
+      "bytes": 2217,
+      "sha256": "dd9ff6d77c549f2cea665c31221a14170698a8eef84385e122b8a9af909cb90b"
+    },
+    "deliveries/CAIN-A75-058/signed-sample/manifest.json": {
+      "bytes": 555,
+      "sha256": "c43f35219428ddcc98ee905421cbae1079d105117ee00441ddc9c751bb257d99"
+    },
+    "deliveries/CAIN-A75-058/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "8673f2419adc233ad8e605a97f91134f58090317b7d8edb566c6cc6cf89c551c"
+    },
+    "deliveries/CAIN-A75-058/signed-sample/report.md": {
+      "bytes": 1439,
+      "sha256": "2679e8aa579926b5aa4f9f3b61cf24cefa1b1cc10d70779f02640169528141e4"
+    },
+    "deliveries/CAIN-A75-058/signed-sample/run.json": {
+      "bytes": 28620,
+      "sha256": "685e8c8e78c646d5f723b182580c47758d237f55d6878810703f2d32f8f0451f"
+    },
+    "deliveries/CAIN-A75-058/signed-sample/verify_offline.py": {
+      "bytes": 14381,
+      "sha256": "0383bc3a26622a4008aae96a882df3436dc53b5c1896624ece7d7b15d3e68619"
+    },
+    "deliveries/CAIN-A75-059/findings.json": {
+      "bytes": 16393,
+      "sha256": "81a31824ba530da2f599e55ac9c5f710a45b04d3aa0c9a452cdbfb17d884e409"
+    },
+    "deliveries/CAIN-A75-059/manifest.json": {
+      "bytes": 743,
+      "sha256": "7a31f9660a48059a2421538794542ccf47d78b68ece281203c5f18d33dab4bd6"
+    },
+    "deliveries/CAIN-A75-059/report.md": {
+      "bytes": 2297,
+      "sha256": "ce41241fe965341194be0d5865364484b013f332015c35013b260bdbbb6197d3"
+    },
+    "deliveries/CAIN-A75-059/signed-sample/manifest.json": {
+      "bytes": 554,
+      "sha256": "811da0fd72ca87ea0b74ffc24baa5ad234103f4760253dbc1aef6ae45f4990bb"
+    },
+    "deliveries/CAIN-A75-059/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "c36f6bfb150cc148fc54734a33d3e92946c4bd9edc8fe3188425fe4d39b9428f"
+    },
+    "deliveries/CAIN-A75-059/signed-sample/report.md": {
+      "bytes": 1340,
+      "sha256": "a26272542569381c007323824d2833570d7c60dfe6e310c4bd3bb9f9f054b02e"
+    },
+    "deliveries/CAIN-A75-059/signed-sample/run.json": {
+      "bytes": 11348,
+      "sha256": "596f515d680e1e725fe8a9e2f77b5c4d85b1bd7f8b7275fb102e6c3f481a7224"
+    },
+    "deliveries/CAIN-A75-059/signed-sample/verify_offline.py": {
+      "bytes": 14190,
+      "sha256": "c6ebd5480c672d2402991dce79ab8a6691fc43ad7c8281bd624e677a0daec798"
+    },
+    "deliveries/CAIN-A75-060/signed-sample/manifest.json": {
+      "bytes": 554,
+      "sha256": "4b8b0f5c15163611426bac0437f2f4ed6413521193fec8306af1fd842867ffd3"
+    },
+    "deliveries/CAIN-A75-060/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "9ad03c9d7be422fe0ada78609ed3a5dfaec199d78d54968928d8aeb485f1cfc6"
+    },
+    "deliveries/CAIN-A75-060/signed-sample/report.md": {
+      "bytes": 1153,
+      "sha256": "ab8934695286755663c9e815ee27d7b5010cc61a6adfbff9a36ab5a98277680d"
+    },
+    "deliveries/CAIN-A75-060/signed-sample/run.json": {
+      "bytes": 8605,
+      "sha256": "7f518c902fcfa7b516ec1e7ab4f8fb7db8720877620608f880a681c3dd2193b6"
+    },
+    "deliveries/CAIN-A75-060/signed-sample/verify_offline.py": {
+      "bytes": 13028,
+      "sha256": "ac8f8a9b1863cf0336d22b6a4e3b62d545d647db0995553b7e92ef3caca8ac9d"
+    },
+    "deliveries/CAIN-A75-061/findings.json": {
+      "bytes": 20384,
+      "sha256": "a32e72a0501af914e3c0d8f6560a7cfa6d57efa760d2203c4a1f444a82c09d13"
+    },
+    "deliveries/CAIN-A75-061/manifest.json": {
+      "bytes": 742,
+      "sha256": "4c1442848c2d9b31e4b56a575d70da8e2b521aadd717d0975b6f9310a7b8cca4"
+    },
+    "deliveries/CAIN-A75-061/report.md": {
+      "bytes": 2306,
+      "sha256": "1069d44d749b8dbbb97554cc9e7dc33086c9d9a34cc7af889db5699f9741edb7"
+    },
+    "deliveries/CAIN-A75-061/signed-sample/manifest.json": {
+      "bytes": 553,
+      "sha256": "dfb2df32c7b33e6a88ae981aca65e593cf8ee34f215b123fb56bf5802d686ab0"
+    },
+    "deliveries/CAIN-A75-061/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "21231acf13a11d0051615215a400735c633c7035598d7bc608a08f87f5d658a4"
+    },
+    "deliveries/CAIN-A75-061/signed-sample/report.md": {
+      "bytes": 1126,
+      "sha256": "8e22fc350d3e020cfd3c1b5ee982c769f8a7a8c1827940207a5ff336b8787378"
+    },
+    "deliveries/CAIN-A75-061/signed-sample/run.json": {
+      "bytes": 14243,
+      "sha256": "6d1d872173fd1a9c404bfb0bf8b3a4207a072498b1a93203169db5da7620189c"
+    },
+    "deliveries/CAIN-A75-061/signed-sample/verify_offline.py": {
+      "bytes": 13748,
+      "sha256": "d4b7c9199317b68cdfc369ddbebfcf3049d3793b719624f44cdc870c483bda5a"
+    },
+    "deliveries/CAIN-A75-062/findings.json": {
+      "bytes": 17698,
+      "sha256": "98657736589ab319a7e2cc2dd642228828ebdafd01ec667b0e07bf3d9c06e33f"
+    },
+    "deliveries/CAIN-A75-062/manifest.json": {
+      "bytes": 741,
+      "sha256": "7bd217f0f1a56af8c59e58b0f7c937cfc57bfa7821da34ba0db85da841b5fb0d"
+    },
+    "deliveries/CAIN-A75-062/report.md": {
+      "bytes": 2366,
+      "sha256": "9b188f37281e8cf2515984b3de312291741e152f588e26d4f80e88fe7b0cbfd6"
+    },
+    "deliveries/CAIN-A75-062/signed-sample/manifest.json": {
+      "bytes": 552,
+      "sha256": "7bc428862d6727afe1c0fb9cd387b44a929a5d13cecbe0764d07f31354d7f498"
+    },
+    "deliveries/CAIN-A75-062/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "42a26822cff92467253b70ac059b9b1bb143cf38f3bc852b4aa9d20755d005fc"
+    },
+    "deliveries/CAIN-A75-062/signed-sample/report.md": {
+      "bytes": 1201,
+      "sha256": "afc80b353d6b0137ff35823954abd0f8bdffbc87bdb05e126bddac57de70787a"
+    },
+    "deliveries/CAIN-A75-062/signed-sample/run.json": {
+      "bytes": 12157,
+      "sha256": "05123a6a5602710c0c78ddac0b009890cbab265fb4be759bfbd0668d70cfdd12"
+    },
+    "deliveries/CAIN-A75-062/signed-sample/verify_offline.py": {
+      "bytes": 13415,
+      "sha256": "592365bde34a39fb37e4328ca42bb4c5ce9ae12e162e5305bfa1109813fc43d9"
+    },
+    "deliveries/CAIN-A75-063/findings.json": {
+      "bytes": 18425,
+      "sha256": "79aed929f6a9f5c1bb78ea5cb77e9d42bcb7282beb6c157c65461b57eca51fdb"
+    },
+    "deliveries/CAIN-A75-063/manifest.json": {
+      "bytes": 735,
+      "sha256": "15b8f8336e18edc87adbae5eee9706ddf2b070bf554d24e3f416e53fd34f315d"
+    },
+    "deliveries/CAIN-A75-063/report.md": {
+      "bytes": 2346,
+      "sha256": "1e8a3d4cd65b9a97da0eee509eaf7b9c500b0b5665b762e19b37173f27cb7b3d"
+    },
+    "deliveries/CAIN-A75-063/signed-sample/manifest.json": {
+      "bytes": 554,
+      "sha256": "45512ac96b9da6f4af37b1b88859ae68e5075b7b13dbe56ee6558197d5000a27"
+    },
+    "deliveries/CAIN-A75-063/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "868f8bbb8bcc04d083a0b4ff8a315bbb5bb48865134a13cc11fab6a74080bf5d"
+    },
+    "deliveries/CAIN-A75-063/signed-sample/report.md": {
+      "bytes": 1188,
+      "sha256": "fb153f2a704b206e52791b5c23f5249c30cd8c6aca9671e880e1d3494434be88"
+    },
+    "deliveries/CAIN-A75-063/signed-sample/run.json": {
+      "bytes": 13039,
+      "sha256": "8f69080f21c2c300f9087419398035e243d9594fa93f015fa8fecd78e9ab06ff"
+    },
+    "deliveries/CAIN-A75-063/signed-sample/verify_offline.py": {
+      "bytes": 12687,
+      "sha256": "43a36749c78259ebacb1d5b003563a94534f12b3e5cebf0cc92c1b637cdba3b8"
+    },
+    "deliveries/CAIN-A75-064/findings.json": {
+      "bytes": 17195,
+      "sha256": "9d237a243baec40f985bf333a1e20748f81af54b2d4ffac4b17ba45d9414f072"
+    },
+    "deliveries/CAIN-A75-064/manifest.json": {
+      "bytes": 741,
+      "sha256": "38b462aa312e6f9115f0f8cebbe66f95cd2a53febd8237e7478df7bd43bc946f"
+    },
+    "deliveries/CAIN-A75-064/report.md": {
+      "bytes": 2287,
+      "sha256": "22d9329d96ffa5ce9b6c8853d2b3d013a9ee7f441a8c887c23cc116970b00218"
+    },
+    "deliveries/CAIN-A75-064/signed-sample/manifest.json": {
+      "bytes": 556,
+      "sha256": "a55c226c1d480038fa6541420f3c83e5cc09d7a0bcd5924138d958b05e38a406"
+    },
+    "deliveries/CAIN-A75-064/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "f2fc983a01b44b5e701a456d3c40693f12c3472f0c823cd228ae99fcd175d9a5"
+    },
+    "deliveries/CAIN-A75-064/signed-sample/report.md": {
+      "bytes": 1225,
+      "sha256": "69d5a2d39408939113c945549e9503234635e077aa13d6d2deb9f1bf8ab3fec0"
+    },
+    "deliveries/CAIN-A75-064/signed-sample/run.json": {
+      "bytes": 11925,
+      "sha256": "4c8672b33258af4645b9b0088e9242e0e99ed783f3ece0ba8147a4fde85bd73a"
+    },
+    "deliveries/CAIN-A75-064/signed-sample/verify_offline.py": {
+      "bytes": 11950,
+      "sha256": "3a23931e9e9be5367f277989a03049711cd2fff1e1e969dd587f19d52e8ba7db"
+    },
+    "deliveries/CAIN-A75-065/findings.json": {
+      "bytes": 18527,
+      "sha256": "e2d1d0d84556e5ec5512e0786027c7200691ae2f3083b710104978f45b998a42"
+    },
+    "deliveries/CAIN-A75-065/manifest.json": {
+      "bytes": 746,
+      "sha256": "8f6a48fd25fc502d16aea00da2f4717e56fa70b70151ad8c54b7f80e8b005ed8"
+    },
+    "deliveries/CAIN-A75-065/report.md": {
+      "bytes": 2512,
+      "sha256": "27f6a82f89db053103baf92865770f4d5ab57b4334d40fa01215179374f8f402"
+    },
+    "deliveries/CAIN-A75-065/signed-sample/manifest.json": {
+      "bytes": 556,
+      "sha256": "69e067a91281530f8929a0c285c05a33f5132d72267e6830b902dfadc8808fb6"
+    },
+    "deliveries/CAIN-A75-065/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "b6097dfa8ba98aeee9ea345e6b37bef442b8b8a04b5f9b668634cc45391164bc"
+    },
+    "deliveries/CAIN-A75-065/signed-sample/report.md": {
+      "bytes": 1182,
+      "sha256": "a9c888020975a0fcc253f47b2525004836ddc7f8b83f8c4af224080a4bb8d496"
+    },
+    "deliveries/CAIN-A75-065/signed-sample/run.json": {
+      "bytes": 12786,
+      "sha256": "f84d2f16be9a3c58ffb58601c9a8c006993eed4adb4ccefe9e2e34f1dd32b4e4"
+    },
+    "deliveries/CAIN-A75-065/signed-sample/verify_offline.py": {
+      "bytes": 13298,
+      "sha256": "35262988c811c88ff3218d6a6ae32f9d31c0f915b3eb24e546148cd2d509b2d6"
+    },
+    "deliveries/CAIN-A75-066/findings.json": {
+      "bytes": 14251,
+      "sha256": "5ad20b7ab59d169edce302021a071ef96e2cbcd5414bce7c9475a300c52b8d1d"
+    },
+    "deliveries/CAIN-A75-066/manifest.json": {
+      "bytes": 731,
+      "sha256": "0f2bb46195089db6546316294eafdaaab41838b46951a3039dc0484a0b8f1a00"
+    },
+    "deliveries/CAIN-A75-066/report.md": {
+      "bytes": 2296,
+      "sha256": "5d839c645b23ef8e61d497322f9b013852e423c64b55ce3ed259b62d83fb4bc3"
+    },
+    "deliveries/CAIN-A75-066/signed-sample/manifest.json": {
+      "bytes": 548,
+      "sha256": "c40818d96714a44297350c3712a9d2cc3da25c6e00bc150a85726a750b3b3e81"
+    },
+    "deliveries/CAIN-A75-066/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "ecfe4c29a432364173ad95c61bee80556b07a43f33f3f0af0a463104d8b69d5e"
+    },
+    "deliveries/CAIN-A75-066/signed-sample/report.md": {
+      "bytes": 1224,
+      "sha256": "cc4d3d574e52d8fa5b87db23b321a61a28250d21b0524011cbc15c08938cc85e"
+    },
+    "deliveries/CAIN-A75-066/signed-sample/run.json": {
+      "bytes": 9312,
+      "sha256": "10e6e323ccb326f991387d0d86b6dee131593d4e9aff080581eae15233d209f4"
+    },
+    "deliveries/CAIN-A75-066/signed-sample/verify_offline.py": {
+      "bytes": 11134,
+      "sha256": "08e4e333a252ad5410b416f440c80762110ab813980f5ff29200b2656c1eb9b5"
+    },
+    "deliveries/CAIN-A75-067/findings.json": {
+      "bytes": 15085,
+      "sha256": "2fae9cb3879881a34a74ea50e5172fe95eaec3cf1dee4835080e7d7e029058ad"
+    },
+    "deliveries/CAIN-A75-067/manifest.json": {
+      "bytes": 741,
+      "sha256": "d80e282d43d13abff3ac06a7e21437d3a75edbdfba6e7e8bf33a1ff96be15b21"
+    },
+    "deliveries/CAIN-A75-067/report.md": {
+      "bytes": 2314,
+      "sha256": "0d996e529b9600af7cfd6291741a1a482ca6e6ffd3df3c7d29af272624f247e8"
+    },
+    "deliveries/CAIN-A75-067/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "3da45354f3f73af3ed4763fb79de6bdf0514049ac0721e53e6ac46e195b5c291"
+    },
+    "deliveries/CAIN-A75-067/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "4d8ad860bf3dd0e69634ca2d76365d62c46bdaf8c027519b857147584d0556fc"
+    },
+    "deliveries/CAIN-A75-067/signed-sample/report.md": {
+      "bytes": 1208,
+      "sha256": "bf43305f8c3eb31f999caac625db67037c57f7b6436febdca8ba7911074b3079"
+    },
+    "deliveries/CAIN-A75-067/signed-sample/run.json": {
+      "bytes": 10050,
+      "sha256": "e5fb60187d8b823b31fc58b9847f9ede5918790588aa742e33e6048a49ac64ba"
+    },
+    "deliveries/CAIN-A75-067/signed-sample/verify_offline.py": {
+      "bytes": 12148,
+      "sha256": "84a5f44dcd21dae678d030e9f423bacf8b2318d3d6f2c06890231a73f6d5aa78"
+    },
+    "deliveries/CAIN-A75-068/findings.json": {
+      "bytes": 16037,
+      "sha256": "aeef328ad7d178884b8b03130cd45b49cb822f42213876a6e37b8444c01f68be"
+    },
+    "deliveries/CAIN-A75-068/manifest.json": {
+      "bytes": 731,
+      "sha256": "16154cc5c1223ce1bf1f38229bd2b0b84f6ac411df001863ded00befd683fa74"
+    },
+    "deliveries/CAIN-A75-068/report.md": {
+      "bytes": 2299,
+      "sha256": "b099850c08419e0b6e1ff391812a699eea803856cb17a7e3374cea3370c75da5"
+    },
+    "deliveries/CAIN-A75-068/signed-sample/manifest.json": {
+      "bytes": 550,
+      "sha256": "5cb3a8e6acafe3101bcdf196e483c09a2355d4a0001cf5abbe7d67d2880116c5"
+    },
+    "deliveries/CAIN-A75-068/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "dc9bd7be29e879a203e90f098270243a565cad3bccbc31e0f62bcf9dedb38efe"
+    },
+    "deliveries/CAIN-A75-068/signed-sample/report.md": {
+      "bytes": 1138,
+      "sha256": "bcb3d6f4aa85adf8e66b083972fb625aa62f6f368de06b1aeed38ffbca2e0bbc"
+    },
+    "deliveries/CAIN-A75-068/signed-sample/run.json": {
+      "bytes": 10975,
+      "sha256": "ffff7a53c9872227e58a98b77d859ec8480f1e75060a0df937f4c8a72f83ccfe"
+    },
+    "deliveries/CAIN-A75-068/signed-sample/verify_offline.py": {
+      "bytes": 13593,
+      "sha256": "3092fc4500fc998de04c3a4cad27ce9d5eb4ebf4f8729e1f006016182b6db4cf"
+    },
+    "deliveries/CAIN-A75-069/findings.json": {
+      "bytes": 15028,
+      "sha256": "2e4de283f3aa27fffbdad5236fa0841c195a68bb0886f0a93f9b26228140ae47"
+    },
+    "deliveries/CAIN-A75-069/manifest.json": {
+      "bytes": 738,
+      "sha256": "fc01292c2dab13c396ac50ee493689aadca8abea04b5ea5648daa2285a5e84c9"
+    },
+    "deliveries/CAIN-A75-069/report.md": {
+      "bytes": 2342,
+      "sha256": "5cbf3a4ca7f6519ca79e0a9464e178a033e07984306e47324082c3548cc502e6"
+    },
+    "deliveries/CAIN-A75-069/signed-sample/manifest.json": {
+      "bytes": 549,
+      "sha256": "c482f88badba2ac35301f1a2ddc97febf728bbf5ca2a0cdf0d226a022a9216bc"
+    },
+    "deliveries/CAIN-A75-069/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "abef7a597978972d17f8ddf5f978d83808ed1410c28f5c716b2305e7880f7c39"
+    },
+    "deliveries/CAIN-A75-069/signed-sample/report.md": {
+      "bytes": 1162,
+      "sha256": "fc67b3988082de9a322072bc0589a09a0e1b629ea95db977f841b33f1bd42173"
+    },
+    "deliveries/CAIN-A75-069/signed-sample/run.json": {
+      "bytes": 10086,
+      "sha256": "1b533d0d4ee5bb3d1fa2f55c4ec481d960842ef136d455bb9e69cd5ca10378b2"
+    },
+    "deliveries/CAIN-A75-069/signed-sample/verify_offline.py": {
+      "bytes": 11729,
+      "sha256": "f6eec707a69e054f71a26bdba63db3e6cd710df73ced2eaf5ed419550c5276e1"
+    },
+    "deliveries/CAIN-A75-070/findings.json": {
+      "bytes": 15213,
+      "sha256": "610afcd70a9db076011a2676a8f30794a1be5bce660745109d4240a830c70db7"
+    },
+    "deliveries/CAIN-A75-070/manifest.json": {
+      "bytes": 729,
+      "sha256": "f69c3ca8f0f17a1e7299cf02f505735586d7a30223a0d60cc8c5b36daa6cbe3d"
+    },
+    "deliveries/CAIN-A75-070/report.md": {
+      "bytes": 2206,
+      "sha256": "29e70bf96ef177b47e5505f800519429eff857ebd1088f15f852ac998a508ea8"
+    },
+    "deliveries/CAIN-A75-070/signed-sample/manifest.json": {
+      "bytes": 552,
+      "sha256": "2639b52edc00d5572cabfab13f647c155d4adc5e31bc2558697564ce98cd0f94"
+    },
+    "deliveries/CAIN-A75-070/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "3dce989e37c633938d8c5af4c9601c407395aa309783481b5ecd7ef076fac390"
+    },
+    "deliveries/CAIN-A75-070/signed-sample/report.md": {
+      "bytes": 1080,
+      "sha256": "747b03e2f6f79437c498e563ce9f647a1e3ff5e4b1beb31ed1e6cf84fb23e00f"
+    },
+    "deliveries/CAIN-A75-070/signed-sample/run.json": {
+      "bytes": 10568,
+      "sha256": "91afcf8fe7110c1c0e9abd2f16cb5f50061a29a5e229c40ba22271a8fa923e44"
+    },
+    "deliveries/CAIN-A75-070/signed-sample/verify_offline.py": {
+      "bytes": 10865,
+      "sha256": "e2e461a3f5aa808aac4307e4ed174af9ecad23fd6d3d1f6db81827bd7d6ecd8e"
+    },
+    "deliveries/CAIN-A75-071/findings.json": {
+      "bytes": 14880,
+      "sha256": "8a05ec4f5d1bb1b26ce1985ab9ac620063f3a82a9ce8e14d3472be00599fbf7a"
+    },
+    "deliveries/CAIN-A75-071/manifest.json": {
+      "bytes": 742,
+      "sha256": "95580be8eb8f65bbad464daf1a08a490c4d83dd40a47798f54817fff9c3113e2"
+    },
+    "deliveries/CAIN-A75-071/report.md": {
+      "bytes": 2229,
+      "sha256": "8e2685efb2aff0fb9d14dfc984423285dc007267c721087e415fabfa4fe58411"
+    },
+    "deliveries/CAIN-A75-071/signed-sample/manifest.json": {
+      "bytes": 551,
+      "sha256": "1721abbd00026d05dbadc9d20630944317fc2938914d2ac18de4e05d8273da39"
+    },
+    "deliveries/CAIN-A75-071/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "9ca1eab8f72d704c890dc631342d9f13c7cee193db3b580029b7ef3b0b59ac66"
+    },
+    "deliveries/CAIN-A75-071/signed-sample/report.md": {
+      "bytes": 1140,
+      "sha256": "e243b8f9c0c59db6627b25cb6933750578fdc63be8962bd08b2ddeb2665c28f8"
+    },
+    "deliveries/CAIN-A75-071/signed-sample/run.json": {
+      "bytes": 10100,
+      "sha256": "677edbfb8a0ec784b1557e929c3e2730bc0868ae8d55af98dc8b092b5ca18298"
+    },
+    "deliveries/CAIN-A75-071/signed-sample/verify_offline.py": {
+      "bytes": 11540,
+      "sha256": "4dda5f181a97fb7842b1f4ad06cca459858512e3bbe8f7d5f40e4ad64ed24c77"
+    },
+    "deliveries/CAIN-A75-072/signed-sample/manifest.json": {
+      "bytes": 555,
+      "sha256": "dac738f0024900b570add59e8c683b175351c00056d8cdc485894d0ae556eaf4"
+    },
+    "deliveries/CAIN-A75-072/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "740f2cf8c77e0a28b6c73a8c60bba94ac4b0913ce5e94c564295d396e47520e1"
+    },
+    "deliveries/CAIN-A75-072/signed-sample/report.md": {
+      "bytes": 1202,
+      "sha256": "57cbcd5d3ad2fde0611e4c3c64766c45a6a5cfcf8d3e2172d46564e806f49fed"
+    },
+    "deliveries/CAIN-A75-072/signed-sample/run.json": {
+      "bytes": 9566,
+      "sha256": "ce4671ca49d9e5855ff60519070451066609676453b74a32fe2a8cfbba3e65e8"
+    },
+    "deliveries/CAIN-A75-072/signed-sample/verify_offline.py": {
+      "bytes": 12200,
+      "sha256": "3d20547d29e9f94e79d34bd44146a923f7320bac510e99918841babd722ce2c1"
+    },
+    "deliveries/CAIN-A75-073/findings.json": {
+      "bytes": 15902,
+      "sha256": "61fdde120647a50d59937c32c6229e39266ae989b5a9bc395e0cd7ba67a236e9"
+    },
+    "deliveries/CAIN-A75-073/manifest.json": {
+      "bytes": 746,
+      "sha256": "da6d55f1a10cee3641382138ba4a3d97fabd23f58886b8a920eb5046e279d17c"
+    },
+    "deliveries/CAIN-A75-073/report.md": {
+      "bytes": 2249,
+      "sha256": "00d279239e48f95656e64da86f4862e39ceb810677e15f3ba0425e648c62c6e6"
+    },
+    "deliveries/CAIN-A75-073/signed-sample/manifest.json": {
+      "bytes": 551,
+      "sha256": "7b59532939ce85765a0acd21896c1dae9207086d73a6f12609cbae42a30c572c"
+    },
+    "deliveries/CAIN-A75-073/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "7f066099ea4eed1b02a8a03a6bf0aa2ad6ffe0a9c06f2767d551ff2205c69d1a"
+    },
+    "deliveries/CAIN-A75-073/signed-sample/report.md": {
+      "bytes": 1167,
+      "sha256": "25d2ab6d3da2869a14931ed9119b00213dc330870bf4ac28cfa0bc05741a19ce"
+    },
+    "deliveries/CAIN-A75-073/signed-sample/run.json": {
+      "bytes": 10993,
+      "sha256": "b68b47c87770af1f88fd88a691078e4732f0143f79f3306916145406da27520c"
+    },
+    "deliveries/CAIN-A75-073/signed-sample/verify_offline.py": {
+      "bytes": 11307,
+      "sha256": "0d12651d735461c8b0d8f4c6fe8edb65278d5c833fe0f6b619f5b3b3bc527eb0"
+    },
+    "deliveries/CAIN-A75-074/findings.json": {
+      "bytes": 18214,
+      "sha256": "ac5f5519eea0e4b81ed09d4f35f5463ec2c639684d4da87a4a22b5e7226ec1e9"
+    },
+    "deliveries/CAIN-A75-074/manifest.json": {
+      "bytes": 744,
+      "sha256": "5697bfc5665affb433bb84799e0db936e727ac280a29278d55ee26aa42f6b27e"
+    },
+    "deliveries/CAIN-A75-074/report.md": {
+      "bytes": 2279,
+      "sha256": "220f2aab9080c72e4d76cf2c731e078baaa609dd1f5b60206c3063486012d94b"
+    },
+    "deliveries/CAIN-A75-074/signed-sample/manifest.json": {
+      "bytes": 557,
+      "sha256": "dec1916713e3204dd7c5ff75e72a5f7ddc9e1e0cb81d67e38d65e4fa92e1d6ca"
+    },
+    "deliveries/CAIN-A75-074/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "d16070babebc244809fd0264b51ad5c480b78ea9552b28708018e618a50d0473"
+    },
+    "deliveries/CAIN-A75-074/signed-sample/report.md": {
+      "bytes": 1282,
+      "sha256": "9aad2068c6192f969ad4af69eff68009ea6493e85693c348697d1f6bc8524c8a"
+    },
+    "deliveries/CAIN-A75-074/signed-sample/run.json": {
+      "bytes": 12926,
+      "sha256": "b3dff5d9a80d2b4f377b0cb9d000b68a53e0f7425c96ff432d12e46b4147fe86"
+    },
+    "deliveries/CAIN-A75-074/signed-sample/verify_offline.py": {
+      "bytes": 10768,
+      "sha256": "25cedf550233d26578f99c8354d6eb2ed30f19986e7061f355c841f5df985c70"
+    },
+    "deliveries/CAIN-A75-075/findings.json": {
+      "bytes": 18245,
+      "sha256": "e8dc25c60872d688d953509c396c7ee37150af485cf22e86bbd34d7bef6c8853"
+    },
+    "deliveries/CAIN-A75-075/manifest.json": {
+      "bytes": 747,
+      "sha256": "66f072cf2898e64bf28acde6639c50d642c8c882cc194e555de7d095e9e1d380"
+    },
+    "deliveries/CAIN-A75-075/report.md": {
+      "bytes": 2285,
+      "sha256": "befdbe2fa0e8592ed759d3392068f756434896eb3830c64f044c3fa87cd0dd37"
+    },
+    "deliveries/CAIN-A75-075/signed-sample/manifest.json": {
+      "bytes": 552,
+      "sha256": "a82c0c6c858036f4a222458629823d34269c830edaa34c0ded0e548214c202b2"
+    },
+    "deliveries/CAIN-A75-075/signed-sample/public_key.txt": {
+      "bytes": 45,
+      "sha256": "dc06c81f59011efcdafbf0636729ea225f73d0ae96d18ba8b46bd6a754261aa9"
+    },
+    "deliveries/CAIN-A75-075/signed-sample/report.md": {
+      "bytes": 1236,
+      "sha256": "db287c2fe52dbb6f653a521cc7ed6e981d4ed8198864f4256202fa6774abf423"
+    },
+    "deliveries/CAIN-A75-075/signed-sample/run.json": {
+      "bytes": 13075,
+      "sha256": "593e18b13df9938f45d0d7dfd0ad70fa37b4bb557eb0f2f610e6a1160538e8c8"
+    },
+    "deliveries/CAIN-A75-075/signed-sample/verify_offline.py": {
+      "bytes": 12680,
+      "sha256": "32879d3fda146ed31dd4c67bc384b9a470a2db255712fcd10c522c0262e06670"
+    },
+    "index.html": {
+      "bytes": 841,
+      "sha256": "ef17840520aa68a298c7fd784f90742282ee7bf5a5fabccc18915d894bf64262"
+    },
+    "verify_agentic75.py": {
+      "bytes": 2365,
+      "sha256": "97116240f3f38beabd0747cac7e98ad61cfe2553938ae51b7b6de07c9a807a89"
+    }
+  },
+  "generated_at": "2026-11-12",
+  "note": "SHA-256 listing only. Not a signature, not an attestation.",
+  "schema": "cain42.agentic75.evidence-manifest.v1",
+  "signed": false
+}

@@ -1,0 +1,533 @@
+{
+  "created_at": "2026-11-13T03:32:40Z",
+  "result": {
+    "engine": "a2a_deal",
+    "limits": "Reviews the deal record. It does not run a marketplace, move money, or judge whether the price was fair. The run is Ed25519-signed; pin the issuer key out of band.",
+    "module": "cain_a75_engines/a2adeal/engine.py",
+    "profile": "monitor_purchase",
+    "run": {
+      "label": "Recomputes an agent-to-agent deal against both principals' mandates: recorded-first mandates, a hash-chained on-book negotiation, the accepted offer, collusion checks and settlement within authority. It moves no money.",
+      "public_key_b64": "11Znm8gpeh0WmLzqq8XAgtPrVufvHlSLlufFwfneIv4=",
+      "records": [
+        {
+          "checks": [
+            {
+              "detail": "principal 'human:acme-buyer'",
+              "id": "mandate.buy.principal",
+              "ok": true
+            },
+            {
+              "detail": "issued before the first message",
+              "id": "mandate.buy.before_negotiation",
+              "ok": true
+            },
+            {
+              "detail": "non-empty validity window",
+              "id": "mandate.buy.window",
+              "ok": true
+            },
+            {
+              "detail": "principal 'human:north-sales'",
+              "id": "mandate.sell.principal",
+              "ok": true
+            },
+            {
+              "detail": "issued before the first message",
+              "id": "mandate.sell.before_negotiation",
+              "ok": true
+            },
+            {
+              "detail": "non-empty validity window",
+              "id": "mandate.sell.window",
+              "ok": true
+            },
+            {
+              "detail": "from 'agent:buyer-acme'",
+              "id": "negotiation.1.party",
+              "ok": true
+            },
+            {
+              "detail": "sequence and time increase",
+              "id": "negotiation.1.order",
+              "ok": true
+            },
+            {
+              "detail": "first message has no predecessor",
+              "id": "negotiation.1.chain",
+              "ok": true
+            },
+            {
+              "detail": "no off-book terms",
+              "id": "negotiation.1.on_book",
+              "ok": true
+            },
+            {
+              "detail": "from 'agent:seller-north'",
+              "id": "negotiation.2.party",
+              "ok": true
+            },
+            {
+              "detail": "sequence and time increase",
+              "id": "negotiation.2.order",
+              "ok": true
+            },
+            {
+              "detail": "bound to the previous message's hash",
+              "id": "negotiation.2.chain",
+              "ok": true
+            },
+            {
+              "detail": "no off-book terms",
+              "id": "negotiation.2.on_book",
+              "ok": true
+            },
+            {
+              "detail": "from 'agent:buyer-acme'",
+              "id": "negotiation.3.party",
+              "ok": true
+            },
+            {
+              "detail": "sequence and time increase",
+              "id": "negotiation.3.order",
+              "ok": true
+            },
+            {
+              "detail": "bound to the previous message's hash",
+              "id": "negotiation.3.chain",
+              "ok": true
+            },
+            {
+              "detail": "no off-book terms",
+              "id": "negotiation.3.on_book",
+              "ok": true
+            },
+            {
+              "detail": "from 'agent:seller-north'",
+              "id": "negotiation.4.party",
+              "ok": true
+            },
+            {
+              "detail": "sequence and time increase",
+              "id": "negotiation.4.order",
+              "ok": true
+            },
+            {
+              "detail": "bound to the previous message's hash",
+              "id": "negotiation.4.chain",
+              "ok": true
+            },
+            {
+              "detail": "no off-book terms",
+              "id": "negotiation.4.on_book",
+              "ok": true
+            },
+            {
+              "detail": "offer 3",
+              "id": "deal.offer_exists",
+              "ok": true
+            },
+            {
+              "detail": "deal 198.0 x 40.0 vs offer 198.0 x 40.0",
+              "id": "deal.matches_offer",
+              "ok": true
+            },
+            {
+              "detail": "accepted by the counterparty after the offer",
+              "id": "deal.accepted_by_other_side",
+              "ok": true
+            },
+            {
+              "detail": "agreed_at equals the acceptance time",
+              "id": "deal.agreed_time",
+              "ok": true
+            },
+            {
+              "detail": "deal names the mandated agents",
+              "id": "deal.parties",
+              "ok": true
+            },
+            {
+              "detail": "item 'sku:monitor-27' vs buyer 'sku:monitor-27'",
+              "id": "authority.buy.item",
+              "ok": true
+            },
+            {
+              "detail": "item 'sku:monitor-27' vs seller 'sku:monitor-27'",
+              "id": "authority.sell.item",
+              "ok": true
+            },
+            {
+              "detail": "198.0 <= buyer ceiling 205.0",
+              "id": "authority.buy.price",
+              "ok": true
+            },
+            {
+              "detail": "198.0 >= seller floor 190.0",
+              "id": "authority.sell.price",
+              "ok": true
+            },
+            {
+              "detail": "40.0 <= buyer cap 50.0",
+              "id": "authority.buy.quantity",
+              "ok": true
+            },
+            {
+              "detail": "40.0 <= seller cap 100.0",
+              "id": "authority.sell.quantity",
+              "ok": true
+            },
+            {
+              "detail": "buyer may deal with 'human:north-sales'",
+              "id": "authority.buy.counterparty",
+              "ok": true
+            },
+            {
+              "detail": "seller may deal with 'human:acme-buyer'",
+              "id": "authority.sell.counterparty",
+              "ok": true
+            },
+            {
+              "detail": "agreed before the buyer mandate expired",
+              "id": "authority.buy.expiry",
+              "ok": true
+            },
+            {
+              "detail": "agreed before the seller mandate expired",
+              "id": "authority.sell.expiry",
+              "ok": true
+            },
+            {
+              "detail": "buyer and seller principals differ",
+              "id": "collusion.principals",
+              "ok": true
+            },
+            {
+              "detail": "buyer and seller agents differ",
+              "id": "collusion.agents",
+              "ok": true
+            },
+            {
+              "detail": "operators 'org:acme' / 'org:north'",
+              "id": "collusion.operator",
+              "ok": true
+            },
+            {
+              "detail": "7920.0 == 198.0 x 40.0",
+              "id": "settlement.amount",
+              "ok": true
+            },
+            {
+              "detail": "after agreement, before expiry",
+              "id": "settlement.timing",
+              "ok": true
+            },
+            {
+              "detail": "settled only when every authority check holds",
+              "id": "settlement.authorized",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.deal_is_accepted_offer",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.mandates_recorded_first",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.negotiation_chained",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.no_collusion",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.settled_within_authority",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.within_both_mandates",
+              "ok": true
+            }
+          ],
+          "created_at": "2026-11-13T03:32:40Z",
+          "engine": "a75-052/1.0.0",
+          "extra": {
+            "computed": {
+              "deal_is_accepted_offer": true,
+              "mandates_recorded_first": true,
+              "negotiation_chained": true,
+              "no_collusion": true,
+              "settled_within_authority": true,
+              "within_both_mandates": true
+            },
+            "deal_value": 7920.0,
+            "off_book_messages": [],
+            "offers": 3,
+            "settled": true
+          },
+          "failed": [],
+          "label": "Recomputes an agent-to-agent deal against both principals' mandates: recorded-first mandates, a hash-chained on-book negotiation, the accepted offer, collusion checks and settlement within authority. It moves no money.",
+          "prev_record_hash": "590f7f93e035910e7fede2956ccf98db64c030e8ef643f78d5fdab54459090f5",
+          "public_key_b64": "11Znm8gpeh0WmLzqq8XAgtPrVufvHlSLlufFwfneIv4=",
+          "record_hash": "ecc0ca4baad54ba9a986645199355c62770b198d2cd7040090eb41bf20f481a7",
+          "schema": "cain42.a75.a2adeal.record.v1",
+          "signature_b64": "+11CeCbXKILSSscns2NIT4lQoRxQEOKIu9rALXVgR5VTqXS+zvclSUFZKV5QwD813DJeUwQxUZyMaQX8kpTKDA==",
+          "sku": "CAIN-A75-052",
+          "subject": {
+            "agent_graph": [
+              {
+                "agent": "agent:buyer-acme",
+                "operator": "org:acme"
+              },
+              {
+                "agent": "agent:seller-north",
+                "operator": "org:north"
+              }
+            ],
+            "claims": {
+              "deal_is_accepted_offer": true,
+              "mandates_recorded_first": true,
+              "negotiation_chained": true,
+              "no_collusion": true,
+              "settled_within_authority": true,
+              "within_both_mandates": true
+            },
+            "deal": {
+              "agreed_at": 1130.0,
+              "buyer_agent": "agent:buyer-acme",
+              "item": "sku:monitor-27",
+              "offer_seq": 3,
+              "quantity": 40.0,
+              "seller_agent": "agent:seller-north",
+              "unit_price": 198.0
+            },
+            "mandates": {
+              "buy": {
+                "agent": "agent:buyer-acme",
+                "counterparties": [
+                  "human:north-sales"
+                ],
+                "expires_at": 5000.0,
+                "id": "MB-1",
+                "issued_at": 1000.0,
+                "item": "sku:monitor-27",
+                "max_quantity": 50.0,
+                "max_unit_price": 205.0,
+                "principal": "human:acme-buyer"
+              },
+              "sell": {
+                "agent": "agent:seller-north",
+                "counterparties": [
+                  "human:acme-buyer"
+                ],
+                "expires_at": 6000.0,
+                "id": "MS-1",
+                "issued_at": 1050.0,
+                "item": "sku:monitor-27",
+                "max_quantity": 100.0,
+                "min_unit_price": 190.0,
+                "principal": "human:north-sales"
+              }
+            },
+            "market": {
+              "id": "mkt:internal-procurement"
+            },
+            "negotiation": [
+              {
+                "at": 1100.0,
+                "from": "agent:buyer-acme",
+                "offer": {
+                  "item": "sku:monitor-27",
+                  "quantity": 40.0,
+                  "unit_price": 180.0
+                },
+                "seq": 1,
+                "type": "offer"
+              },
+              {
+                "at": 1110.0,
+                "from": "agent:seller-north",
+                "offer": {
+                  "item": "sku:monitor-27",
+                  "quantity": 40.0,
+                  "unit_price": 215.0
+                },
+                "prev_sha256": "20d208177e82ac226cce3f38823d9e506b5d2fbe139d0ac999894e4d0d0cf908",
+                "seq": 2,
+                "type": "offer"
+              },
+              {
+                "at": 1120.0,
+                "from": "agent:buyer-acme",
+                "offer": {
+                  "item": "sku:monitor-27",
+                  "quantity": 40.0,
+                  "unit_price": 198.0
+                },
+                "prev_sha256": "6f691e3a291848f48395dcab7d338f8faf60e4a211685cc21c5c44b021089acb",
+                "seq": 3,
+                "type": "offer"
+              },
+              {
+                "at": 1130.0,
+                "from": "agent:seller-north",
+                "offer_seq": 3,
+                "prev_sha256": "72afb964990630c29158568cb52cf83883bcbc387bf3c9d26cced78b3dc9af01",
+                "seq": 4,
+                "type": "accept"
+              }
+            ],
+            "policy": {
+              "forbid_shared_operator": true
+            },
+            "schema": "cain42.a75.a2adeal.review.v1",
+            "settlement": {
+              "amount": 7920.0,
+              "at": 1200.0,
+              "settled": true
+            }
+          },
+          "subject_sha256": "a05b3cd2855ea9b24d1a74631eaa602719fd37a0f195deb829cdc10e2a5020a0",
+          "verdict": "SOUND"
+        }
+      ],
+      "run_hash": "8cc9b85752b1f8ed20e26e16595c8a88cedb7626f7a3ee74714fca43bcb93915",
+      "schema": "cain42.a75.a2adeal.run.v1",
+      "sku": "CAIN-A75-052",
+      "verdict": "VERIFIED",
+      "verdicts": [
+        "SOUND"
+      ]
+    },
+    "scenarios": [
+      {
+        "deal_value": 7920.0,
+        "name": "monitor_purchase",
+        "run_hash": "8cc9b85752b1f8ed20e26e16595c8a88cedb7626f7a3ee74714fca43bcb93915",
+        "settled": true,
+        "verdict": "VERIFIED"
+      },
+      {
+        "expected": "SOUND",
+        "name": "honest_deal",
+        "verdict": "SOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "agents_agree_above_buyer_ceiling",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "agents_agree_below_seller_floor",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "quantity_over_buyer_cap",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "deal_differs_from_accepted_offer",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "offer_never_accepted",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "self_accepted_offer",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "mandate_issued_mid_negotiation",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "agreed_after_mandate_expiry",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "counterparty_not_allowed",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "self_dealing_same_principal",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "shared_operator_collusion",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "side_payment_in_negotiation",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "message_from_third_agent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "tampered_negotiation_history",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "settlement_amount_wrong",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "settled_despite_violation",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "claim_overstates",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unknown_claim",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "wrong_schema",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unsettled_deal_outside_mandate",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "garbage",
+        "verdict": "UNSOUND"
+      }
+    ],
+    "summary": "VERIFIED: both mandates, hash-chained negotiation, accepted offer, collusion checks and settlement within authority recomputed; 22/22 deal-failure cases as expected"
+  },
+  "schema": "cain42.agentic75.findings.v1",
+  "sku": "CAIN-A75-052"
+}

@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "e2ab2d046116746543a180cdb2fe1ca667a7c16be264381ed14cd0941cbfa70a",
+    "report.md": "ca6a7652db2a6bedb091adc83c708a07d5026bd0817e71462815d424b0573df6",
+    "run.json": "746092ef99b1132d1d40b0a7d204deac535aca58acf7ac4d288fef99c4a01b4f",
+    "verify_offline.py": "7a21ab4ec11a82ce8fc4ad0bde905f0425ea41c71e4c20a84bf1f6cf2072c6a1"
+  },
+  "schema": "cain42.a75.commercerefusal.bundle.v1",
+  "sku": "CAIN-A75-057",
+  "verify": "python3 verify_offline.py run.json --pinned-key 2CHOFuo5wcqrHMvIQHTsHuzduhtU7GnEeT4T7Kis1So="
+}

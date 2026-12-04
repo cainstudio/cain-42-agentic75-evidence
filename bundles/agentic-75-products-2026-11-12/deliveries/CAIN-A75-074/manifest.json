@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 18214,
+      "sha256": "ac5f5519eea0e4b81ed09d4f35f5463ec2c639684d4da87a4a22b5e7226ec1e9"
+    },
+    "report.md": {
+      "bytes": 2279,
+      "sha256": "220f2aab9080c72e4d76cf2c731e078baaa609dd1f5b60206c3063486012d94b"
+    }
+  },
+  "created_at": "2026-11-13T03:32:41Z",
+  "engine": "mobile_expansion",
+  "engine_module": "cain_a75_engines/mobileexpansion/engine.py",
+  "name": "Mobile Expansion Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-074",
+  "status": "DELIVERABLE"
+}

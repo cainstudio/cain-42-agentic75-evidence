@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "a0a021f485e21a5494ecaf6b9ec974106c3546c68c9b999ee6613a9b48123d3a",
+    "report.md": "84357af44ddadb2d928eeb1e074eaa89b2e5f3199e3b8d5e5fbac9d3f20223bb",
+    "run.json": "bd3a1a1afcb9a6ed75767aaa4d681f93e32175f32b19758d64f101b58a3bc2d5",
+    "verify_offline.py": "4d189f1d5b7e7ce8533a9f356f622c7389d424d46017a4fc6383cf8e285e8853"
+  },
+  "schema": "cain42.a75.agentidentity.bundle.v1",
+  "sku": "CAIN-A75-051",
+  "verify": "python3 verify_offline.py run.json --pinned-key l14E8c7ebS9IJjPaKGIv/xzNgYugWmaywm3G/iMZaqE="
+}

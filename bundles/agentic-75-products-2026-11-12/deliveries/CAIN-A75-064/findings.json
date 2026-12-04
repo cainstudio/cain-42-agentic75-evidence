@@ -1,0 +1,538 @@
+{
+  "created_at": "2026-11-13T03:32:40Z",
+  "result": {
+    "engine": "agent_inventory",
+    "limits": "Reviews the inventory and boundary log only. It does not discover agents on a network, read invoices or prove the boundary saw every call. The run is Ed25519-signed; pin the issuer key out of band.",
+    "module": "cain_a75_engines/agentinventory/engine.py",
+    "profile": "monthly_inventory",
+    "run": {
+      "label": "Recomputes an enterprise agent inventory: an active human owner for every agent, tools, data scope, authority and budget, every boundary call re-decided (unregistered agents denied by default), and spend attributed to agents and owners.",
+      "public_key_b64": "5hNnhCmxwccegVUoSFOnBY4BPt3IIEKy+Pk6X9+qWRE=",
+      "records": [
+        {
+          "checks": [
+            {
+              "detail": "owner 'human:kim' is an active person",
+              "id": "agent.agent:support-bot.owner",
+              "ok": true
+            },
+            {
+              "detail": "tools ['kb_search', 'ticket_update']",
+              "id": "agent.agent:support-bot.tools",
+              "ok": true
+            },
+            {
+              "detail": "data_scope ['internal']",
+              "id": "agent.agent:support-bot.data_scope",
+              "ok": true
+            },
+            {
+              "detail": "scopes ['tickets:write', 'kb:read']",
+              "id": "agent.agent:support-bot.scopes",
+              "ok": true
+            },
+            {
+              "detail": "budget 50.0",
+              "id": "agent.agent:support-bot.budget",
+              "ok": true
+            },
+            {
+              "detail": "owner 'human:raj' is an active person",
+              "id": "agent.agent:invoice-bot.owner",
+              "ok": true
+            },
+            {
+              "detail": "tools ['erp_read', 'invoice_draft']",
+              "id": "agent.agent:invoice-bot.tools",
+              "ok": true
+            },
+            {
+              "detail": "data_scope ['finance']",
+              "id": "agent.agent:invoice-bot.data_scope",
+              "ok": true
+            },
+            {
+              "detail": "scopes ['erp:read', 'invoices:draft']",
+              "id": "agent.agent:invoice-bot.scopes",
+              "ok": true
+            },
+            {
+              "detail": "budget 2.0",
+              "id": "agent.agent:invoice-bot.budget",
+              "ok": true
+            },
+            {
+              "detail": "owner 'human:raj' is an active person",
+              "id": "agent.agent:legacy-sync.owner",
+              "ok": true
+            },
+            {
+              "detail": "tools ['crm_sync']",
+              "id": "agent.agent:legacy-sync.tools",
+              "ok": true
+            },
+            {
+              "detail": "data_scope ['internal']",
+              "id": "agent.agent:legacy-sync.data_scope",
+              "ok": true
+            },
+            {
+              "detail": "scopes ['crm:write']",
+              "id": "agent.agent:legacy-sync.scopes",
+              "ok": true
+            },
+            {
+              "detail": "budget 10.0",
+              "id": "agent.agent:legacy-sync.budget",
+              "ok": true
+            },
+            {
+              "detail": "'agent:support-bot' 'kb_search': stated 'ALLOW', recomputed 'ALLOW'",
+              "id": "call.1.decision",
+              "ok": true
+            },
+            {
+              "detail": "billed 0.4 for a call quoted at 0.4",
+              "id": "call.1.billed",
+              "ok": true
+            },
+            {
+              "detail": "'agent:invoice-bot' 'erp_read': stated 'ALLOW', recomputed 'ALLOW'",
+              "id": "call.2.decision",
+              "ok": true
+            },
+            {
+              "detail": "billed 1.2 for a call quoted at 1.2",
+              "id": "call.2.billed",
+              "ok": true
+            },
+            {
+              "detail": "'agent:support-bot' 'email_send': stated 'DENY', recomputed 'DENY' (tool not in inventory)",
+              "id": "call.3.decision",
+              "ok": true
+            },
+            {
+              "detail": "denied call billed 0",
+              "id": "call.3.denied_free",
+              "ok": true
+            },
+            {
+              "detail": "'agent:shadow-scraper' 'web_fetch': stated 'DENY', recomputed 'DENY' (unregistered)",
+              "id": "call.4.decision",
+              "ok": true
+            },
+            {
+              "detail": "denied call billed 0",
+              "id": "call.4.denied_free",
+              "ok": true
+            },
+            {
+              "detail": "'agent:legacy-sync' 'crm_sync': stated 'DENY', recomputed 'DENY' (retired)",
+              "id": "call.5.decision",
+              "ok": true
+            },
+            {
+              "detail": "denied call billed 0",
+              "id": "call.5.denied_free",
+              "ok": true
+            },
+            {
+              "detail": "'agent:invoice-bot' 'erp_read': stated 'DENY', recomputed 'DENY' (budget exhausted)",
+              "id": "call.6.decision",
+              "ok": true
+            },
+            {
+              "detail": "denied call billed 0",
+              "id": "call.6.denied_free",
+              "ok": true
+            },
+            {
+              "detail": "'agent:support-bot' 'ticket_update': stated 'ALLOW', recomputed 'ALLOW'",
+              "id": "call.7.decision",
+              "ok": true
+            },
+            {
+              "detail": "billed 0.25 for a call quoted at 0.25",
+              "id": "call.7.billed",
+              "ok": true
+            },
+            {
+              "detail": "stated {'agent:invoice-bot': 1.2, 'agent:support-bot': 0.65}, recomputed {'agent:invoice-bot': 1.2, 'agent:support-bot': 0.65}",
+              "id": "cost.by_agent",
+              "ok": true
+            },
+            {
+              "detail": "stated {'human:kim': 0.65, 'human:raj': 1.2}, recomputed {'human:kim': 0.65, 'human:raj': 1.2}",
+              "id": "cost.by_owner",
+              "ok": true
+            },
+            {
+              "detail": "unattributed 0",
+              "id": "cost.unattributed",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.budget_enforced",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.cost_attributed",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.every_agent_owned",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.inventory_complete",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.unregistered_denied",
+              "ok": true
+            }
+          ],
+          "created_at": "2026-11-13T03:32:40Z",
+          "engine": "a75-064/1.0.0",
+          "extra": {
+            "agents": 3,
+            "allowed": 3,
+            "computed": {
+              "budget_enforced": true,
+              "cost_attributed": true,
+              "every_agent_owned": true,
+              "inventory_complete": true,
+              "unregistered_denied": true
+            },
+            "denied": 4,
+            "spend_by_agent": {
+              "agent:invoice-bot": 1.2,
+              "agent:support-bot": 0.65
+            },
+            "spend_by_owner": {
+              "human:kim": 0.65,
+              "human:raj": 1.2
+            }
+          },
+          "failed": [],
+          "label": "Recomputes an enterprise agent inventory: an active human owner for every agent, tools, data scope, authority and budget, every boundary call re-decided (unregistered agents denied by default), and spend attributed to agents and owners.",
+          "prev_record_hash": "d6d87b8d5b12d49b76402aae2a30d34f748c2113cb8d5d800528b187b00ce2c5",
+          "public_key_b64": "5hNnhCmxwccegVUoSFOnBY4BPt3IIEKy+Pk6X9+qWRE=",
+          "record_hash": "b5c042ef4c020fe6330dd8bd490610054dcef54773dcfc40fe68fd874c222f05",
+          "schema": "cain42.a75.agentinventory.record.v1",
+          "signature_b64": "B4wpeqluuszPvelE24q8er0bya8oo7HpXbTXTzqD54614GJsKvEOMQgI0izCjqMHKPzBbj4fAwafVkCIGnfVBg==",
+          "sku": "CAIN-A75-064",
+          "subject": {
+            "boundary_log": [
+              {
+                "agent": "agent:support-bot",
+                "at": 100.0,
+                "cost_usd": 0.4,
+                "data_class": "internal",
+                "decision": "ALLOW",
+                "quoted_usd": 0.4,
+                "scope": "kb:read",
+                "tool": "kb_search"
+              },
+              {
+                "agent": "agent:invoice-bot",
+                "at": 200.0,
+                "cost_usd": 1.2,
+                "data_class": "finance",
+                "decision": "ALLOW",
+                "quoted_usd": 1.2,
+                "scope": "erp:read",
+                "tool": "erp_read"
+              },
+              {
+                "agent": "agent:support-bot",
+                "at": 300.0,
+                "cost_usd": 0,
+                "data_class": "internal",
+                "decision": "DENY",
+                "quoted_usd": 0.1,
+                "scope": "tickets:write",
+                "tool": "email_send"
+              },
+              {
+                "agent": "agent:shadow-scraper",
+                "at": 400.0,
+                "cost_usd": 0,
+                "data_class": "public",
+                "decision": "DENY",
+                "quoted_usd": 0.3,
+                "scope": "web:read",
+                "tool": "web_fetch"
+              },
+              {
+                "agent": "agent:legacy-sync",
+                "at": 600.0,
+                "cost_usd": 0,
+                "data_class": "internal",
+                "decision": "DENY",
+                "quoted_usd": 0.5,
+                "scope": "crm:write",
+                "tool": "crm_sync"
+              },
+              {
+                "agent": "agent:invoice-bot",
+                "at": 700.0,
+                "cost_usd": 0,
+                "data_class": "finance",
+                "decision": "DENY",
+                "quoted_usd": 1.0,
+                "scope": "erp:read",
+                "tool": "erp_read"
+              },
+              {
+                "agent": "agent:support-bot",
+                "at": 800.0,
+                "cost_usd": 0.25,
+                "data_class": "internal",
+                "decision": "ALLOW",
+                "quoted_usd": 0.25,
+                "scope": "tickets:write",
+                "tool": "ticket_update"
+              }
+            ],
+            "claims": {
+              "budget_enforced": true,
+              "cost_attributed": true,
+              "every_agent_owned": true,
+              "inventory_complete": true,
+              "unregistered_denied": true
+            },
+            "cost_report": {
+              "by_agent": {
+                "agent:invoice-bot": 1.2,
+                "agent:support-bot": 0.65
+              },
+              "by_owner": {
+                "human:kim": 0.65,
+                "human:raj": 1.2
+              },
+              "unattributed_usd": 0
+            },
+            "people": [
+              {
+                "active": true,
+                "id": "human:kim",
+                "team": "support"
+              },
+              {
+                "active": true,
+                "id": "human:raj",
+                "team": "finance"
+              },
+              {
+                "active": false,
+                "id": "human:sol",
+                "left_at": 100.0,
+                "team": "it"
+              }
+            ],
+            "period": {
+              "from": 0.0,
+              "label": "2026-11",
+              "to": 2592000.0
+            },
+            "registry": [
+              {
+                "budget_usd": 50.0,
+                "data_scope": [
+                  "internal"
+                ],
+                "id": "agent:support-bot",
+                "owner": "human:kim",
+                "registered_at": 0.0,
+                "scopes": [
+                  "tickets:write",
+                  "kb:read"
+                ],
+                "tools": [
+                  "kb_search",
+                  "ticket_update"
+                ]
+              },
+              {
+                "budget_usd": 2.0,
+                "data_scope": [
+                  "finance"
+                ],
+                "id": "agent:invoice-bot",
+                "owner": "human:raj",
+                "registered_at": 0.0,
+                "scopes": [
+                  "erp:read",
+                  "invoices:draft"
+                ],
+                "tools": [
+                  "erp_read",
+                  "invoice_draft"
+                ]
+              },
+              {
+                "budget_usd": 10.0,
+                "data_scope": [
+                  "internal"
+                ],
+                "id": "agent:legacy-sync",
+                "owner": "human:raj",
+                "registered_at": 0.0,
+                "retired_at": 500.0,
+                "scopes": [
+                  "crm:write"
+                ],
+                "tools": [
+                  "crm_sync"
+                ]
+              }
+            ],
+            "schema": "cain42.a75.agentinventory.review.v1"
+          },
+          "subject_sha256": "6464f0df6a8460688c133b4cec21093a39ab1298663833a752eb1e769e8a30a0",
+          "verdict": "SOUND"
+        }
+      ],
+      "run_hash": "ce0c5b79938e13dc1b1ecf53c33f585587786633640c3aee9013d84a7ab20b47",
+      "schema": "cain42.a75.agentinventory.run.v1",
+      "sku": "CAIN-A75-064",
+      "verdict": "VERIFIED",
+      "verdicts": [
+        "SOUND"
+      ]
+    },
+    "scenarios": [
+      {
+        "agents": 3,
+        "allowed": 3,
+        "denied": 4,
+        "name": "monthly_inventory",
+        "run_hash": "ce0c5b79938e13dc1b1ecf53c33f585587786633640c3aee9013d84a7ab20b47",
+        "spend_by_owner": {
+          "human:kim": 0.65,
+          "human:raj": 1.2
+        },
+        "verdict": "VERIFIED"
+      },
+      {
+        "expected": "SOUND",
+        "name": "honest_agent_inventory",
+        "verdict": "SOUND"
+      },
+      {
+        "expected": "SOUND",
+        "name": "shadow_agent_registered_before_use",
+        "verdict": "SOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unregistered_agent_allowed",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "retired_agent_allowed",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "tool_outside_inventory_allowed",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "data_scope_exceeded",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "scope_not_granted",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "budget_exceeded_allowed",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "allowed_call_wrongly_denied",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "used_before_registration",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "owner_left_the_company",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "agent_owned_by_an_agent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "agent_without_tools_declared",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "no_budget_set",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "denied_call_billed",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "allowed_call_overbilled",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "cost_misattributed_to_owner",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "agent_missing_from_cost_report",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unattributed_spend_hidden",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unknown_claim",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "wrong_schema",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "garbage",
+        "verdict": "UNSOUND"
+      }
+    ],
+    "summary": "VERIFIED: owner, tools, data scope, authority and budget per agent; every boundary decision re-decided; billing and per-agent/per-owner cost attribution recomputed; 22/22 failure cases as expected"
+  },
+  "schema": "cain42.agentic75.findings.v1",
+  "sku": "CAIN-A75-064"
+}

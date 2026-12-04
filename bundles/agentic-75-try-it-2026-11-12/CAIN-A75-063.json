@@ -1,0 +1,544 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 24,
+  "host": "cainstudio.online",
+  "results": [
+   {
+    "case": "honest_chat_approvals",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "second_approver_inside_limit",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "amount_changed_after_approval",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "executed exactly the approved action",
+      "id": "execution.1.digest",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approval_bound_to_digest",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.executed_only_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "approval_replayed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "approvals consumed more than once ['A1']",
+      "id": "approvals.single_use",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.single_use",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "approval_used_for_other_request",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "request 'R3' executed on approval 'A1'",
+      "id": "execution.3.approved",
+      "ok": false
+     },
+     {
+      "detail": "executed exactly the approved action",
+      "id": "execution.3.digest",
+      "ok": false
+     },
+     {
+      "detail": "approvals consumed more than once ['A1']",
+      "id": "approvals.single_use",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approval_bound_to_digest",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.executed_only_approved",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.single_use",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "spoofed_chat_user",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "clicked by 'chat:workspace-acme'/'U99LEE-LOOKALIKE', registered 'chat:workspace-acme'/'U01LEE'",
+      "id": "approval.A1.chat_identity",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approver_verified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "approval_from_other_workspace",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "clicked by 'chat:guest-workspace'/'U01LEE', registered 'chat:workspace-acme'/'U01LEE'",
+      "id": "approval.A1.chat_identity",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approver_verified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "free_text_yes_in_thread",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "via 'reply_text' (a chat reply is not an approval record)",
+      "id": "approval.A1.structured",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approval_bound_to_digest",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_approved_its_request",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "approver 'agent:ops-bot', posted by 'agent:ops-bot', asked by 'human:dana'",
+      "id": "approval.A1.independent",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approver_verified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "requester_approved_own_request",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "approver 'human:lee', posted by 'agent:ops-bot', asked by 'human:lee'",
+      "id": "approval.A1.independent",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approver_verified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "approver_over_amount_limit",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "human:ana may approve ['refund'] on ['billing:acme/'] up to 100; asked 'refund' on 'billing:acme/order-881' for 240.0",
+      "id": "approval.A1.authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approver_verified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "approver_lacks_action",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "human:ana may approve ['refund'] on ['billing:acme/'] up to 100; asked 'rotate_key' on 'kms:acme/payments-signing' for 0",
+      "id": "approval.A2.authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approver_verified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unregistered_approver",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "approver 'human:mallory' registered",
+      "id": "approval.A2.registered",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approver_verified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "approved_after_expiry",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "approved at 150 inside 100..140",
+      "id": "approval.A1.window",
+      "ok": false
+     },
+     {
+      "detail": "executed at 160, approved 150.0, expires 140",
+      "id": "execution.1.window",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approval_bound_to_digest",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.executed_only_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "executed_after_expiry",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "executed at 1300, approved 260.0, expires 1200",
+      "id": "execution.2.window",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approval_bound_to_digest",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.executed_only_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "executed_before_approval",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "executed at 120, approved 150.0, expires 1000",
+      "id": "execution.1.window",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.approval_bound_to_digest",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.executed_only_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "shown_action_differs",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "shown digest matches the action b29d15a9b22c",
+      "id": "request.R1.rendered_digest",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.exact_action_rendered",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "shown_target_differs",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "shown target 'kms:acme/test-key', action 'kms:acme/payments-signing'",
+      "id": "request.R2.rendered_target",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.exact_action_rendered",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "consequence_not_shown",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "consequence stated to the approver",
+      "id": "request.R1.consequence",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.exact_action_rendered",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "nonce_reused",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "reused or missing nonces ['n-7f31']",
+      "id": "approvals.nonces_unique",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.single_use",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "executed_without_approval",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "request 'R3' executed on approval 'A9'",
+      "id": "execution.3.approved",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.executed_only_approved",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.slack_verified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.chatapproval.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.chatapproval.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "spoofed_chat_user",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 48,
+    "result": "UNSOUND | UNSOUND39 of 41 checks passed | approval.A1.chat_identity",
+    "sku": "CAIN-A75-063",
+    "url": "https://mcpgate.online/?z63=0#agentic75"
+   },
+   {
+    "case": "honest_chat_approvals",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 48,
+    "result": "SOUND | SOUND41 of 41 checks passed | request.R1.rendered_digest",
+    "sku": "CAIN-A75-063",
+    "url": "https://mcpgate.online/?z63=1#agentic75"
+   },
+   {
+    "case": "amount_changed_after_approval",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 48,
+    "result": "UNSOUND | UNSOUND38 of 41 checks passed | execution.1.digest",
+    "sku": "CAIN-A75-063",
+    "url": "https://cainstudio.online/?z63=2"
+   },
+   {
+    "case": "free_text_yes_in_thread",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 48,
+    "result": "UNSOUND | UNSOUND39 of 41 checks passed | approval.A1.structured",
+    "sku": "CAIN-A75-063",
+    "url": "https://clawx.click/?z63=3#agentic75"
+   },
+   {
+    "case": "approval_replayed",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 48,
+    "result": "UNSOUND | UNSOUND42 of 44 checks passed | approvals.single_use",
+    "sku": "CAIN-A75-063",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z63=4#agentic75"
+   },
+   {
+    "case": "second_approver_inside_limit",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 48,
+    "result": "SOUND | SOUND52 of 52 checks passed | request.R1.rendered_digest",
+    "sku": "CAIN-A75-063",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z63=5#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T193901Z",
+ "generated_at": "2026-11-12T19:40:28Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-063",
+ "space_commit": "f72b93d7"
+}

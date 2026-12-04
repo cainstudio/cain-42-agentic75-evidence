@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 11264,
+      "sha256": "b108a9938a61cffbd507d152aa3b03c51667a228861d7156653d05351ed3bb18"
+    },
+    "report.md": {
+      "bytes": 1903,
+      "sha256": "98da43b59e9bdf49d904df2a7b5a96828563119d38a9d1f69e36db3e72d1c19b"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "creative_provenance",
+  "engine_module": "cain_a75_engines/creativeprov/engine.py",
+  "name": "Creative Workflow Provenance",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-041",
+  "status": "DELIVERABLE"
+}

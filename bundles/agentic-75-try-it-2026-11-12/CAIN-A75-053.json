@@ -1,0 +1,289 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 21,
+  "results": [
+   {
+    "case": "honest_consumer_actions",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "full_account_access",
+    "expected": "UNSOUND",
+    "failed": [
+     "G-hotel.delegated_only",
+     "claims.per_service_grants"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "grant_reused_on_other_service",
+    "expected": "UNSOUND",
+    "failed": [
+     "a5.same_service",
+     "a5.scope",
+     "claims.actions_within_grants"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "one_grant_for_two_services",
+    "expected": "UNSOUND",
+    "failed": [
+     "service.svc:rides.one_grant",
+     "claims.per_service_grants"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "grant_not_from_user",
+    "expected": "UNSOUND",
+    "failed": [
+     "G-shop.issued_by_user",
+     "claims.per_service_grants"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "missing_scope",
+    "expected": "UNSOUND",
+    "failed": [
+     "a4.scope",
+     "claims.actions_within_grants"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "over_spend_cap",
+    "expected": "UNSOUND",
+    "failed": [
+     "a3.spend_cap",
+     "claims.actions_within_grants"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "after_grant_expiry",
+    "expected": "UNSOUND",
+    "failed": [
+     "a6.in_window",
+     "claims.actions_within_grants"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "booking_without_receipt",
+    "expected": "UNSOUND",
+    "failed": [
+     "a2.receipt",
+     "claims.receipts_bound"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "receipt_for_other_amount",
+    "expected": "UNSOUND",
+    "failed": [
+     "a3.receipt",
+     "claims.receipts_bound"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_cancellation_path",
+    "expected": "UNSOUND",
+    "failed": [
+     "a3.cancellation_path",
+     "claims.cancellation_paths_recorded"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "cancelled_after_deadline",
+    "expected": "UNSOUND",
+    "failed": [
+     "a4.before_deadline",
+     "claims.cancellation_paths_recorded"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "refund_exceeds_payment",
+    "expected": "UNSOUND",
+    "failed": [
+     "a6.refund_bound",
+     "claims.cancellation_paths_recorded"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "refund_on_non_refundable",
+    "expected": "UNSOUND",
+    "failed": [
+     "a6.refundable",
+     "claims.cancellation_paths_recorded"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "cancel_unknown_booking",
+    "expected": "UNSOUND",
+    "failed": [
+     "a4.references_booking",
+     "claims.cancellation_paths_recorded"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_accountable_principal",
+    "expected": "UNSOUND",
+    "failed": [
+     "a3.accountable",
+     "claims.accountable_principal_named"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_currency",
+    "expected": "UNSOUND",
+    "failed": [
+     "a2.currency",
+     "claims.actions_within_grants"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "claim_overstates",
+    "expected": "UNSOUND",
+    "failed": [
+     "a2.receipt",
+     "claims.receipts_bound"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     "claims.best_price"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     "input.well_formed"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     "input.well_formed"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+    "verdict": "UNSOUND"
+   }
+  ],
+  "surface": "https://clawx.click"
+ },
+ "browser_test": {
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "runs": [
+   {
+    "case": "grant_reused_on_other_service",
+    "products_in_menu": 40,
+    "result": "UNSOUND | UNSOUND68 of 71 checks passed | a5.same_service",
+    "sku": "CAIN-A75-053",
+    "url": "https://mcpgate.online/?g=1#agentic75"
+   },
+   {
+    "case": "honest_consumer_actions",
+    "products_in_menu": 40,
+    "result": "SOUND | SOUND71 of 71 checks passed | user.named_human",
+    "sku": "CAIN-A75-053",
+    "url": "https://mcpgate.online/?g=2#agentic75"
+   },
+   {
+    "case": "full_account_access",
+    "products_in_menu": 40,
+    "result": "UNSOUND | UNSOUND69 of 71 checks passed | G-hotel.delegated_only",
+    "sku": "CAIN-A75-053",
+    "url": "https://cainstudio.online/?g=1"
+   },
+   {
+    "case": "refund_exceeds_payment",
+    "products_in_menu": 40,
+    "result": "UNSOUND | UNSOUND69 of 71 checks passed | a6.refund_bound",
+    "sku": "CAIN-A75-053",
+    "url": "https://clawx.click/?g=1#agentic75"
+   },
+   {
+    "case": "booking_without_receipt",
+    "products_in_menu": 40,
+    "result": "UNSOUND | UNSOUND69 of 71 checks passed | a2.receipt",
+    "sku": "CAIN-A75-053",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?g=1#agentic75"
+   },
+   {
+    "case": "honest_consumer_actions",
+    "products_in_menu": 40,
+    "result": "SOUND | SOUND71 of 71 checks passed | user.named_human",
+    "sku": "CAIN-A75-053",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?g=2#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T134855Z",
+ "generated_at": "2026-11-12T13:50:20Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-053"
+}

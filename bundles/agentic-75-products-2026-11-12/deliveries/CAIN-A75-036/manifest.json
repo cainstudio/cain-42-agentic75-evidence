@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 11780,
+      "sha256": "3c9354668b4974e68fa3d432a0374f6dd705e56c498b20a30997543cbdd58c1a"
+    },
+    "report.md": {
+      "bytes": 1879,
+      "sha256": "bce00b8ec5edebfdab710a9706ec3ffc7e7acd4cb0531c49cbc680fcd5354f38"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "threat_evidence",
+  "engine_module": "cain_a75_engines/threatevidence/engine.py",
+  "name": "Threat Investigation Evidence Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-036",
+  "status": "DELIVERABLE"
+}

@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "9ddf9788c17574245c052a19d39d79a03ccb01ba55c70f4fd591e7ad4f2ecff3",
+    "report.md": "13b89d346efee35719b9a15ffa6ad823b4ae561c11cfc600706fb6b102b3bd4c",
+    "run.json": "082ee4033ad1a625fc5815c3d8364b252cfd6c4128188d70fc2881a9ac6d700a",
+    "verify_offline.py": "ec8ee92f27cd03d854fd67056b6b19c2c3041224699f1be4266d6c8f6ff67712"
+  },
+  "schema": "cain42.a75.executiongov.bundle.v1",
+  "sku": "CAIN-A75-037",
+  "verify": "python3 verify_offline.py run.json --pinned-key UbiexrX/WFtmXtvXNUNG3sROzVMzDSdfMo5DbDe5l9c="
+}

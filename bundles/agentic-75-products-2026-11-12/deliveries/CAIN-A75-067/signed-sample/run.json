@@ -1,0 +1,325 @@
+{
+  "label": "Recomputes every ad buy across all agents against the campaign's authority: budget, daily cap, per-buy ceiling, split buys inside 60 seconds, allowlisted publishers and blocked categories, with an alert near the budget and a pause when it runs out.",
+  "public_key_b64": "dZiphb+c2Cau4HZEy44UrVSwHweaRDU2qgat1F/1UnE=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "issued by 'human:cmo'; per-buy 150 <= daily 600 <= budget 1000",
+          "id": "authority.issued",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-1' 120 to 'pub:news': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "buy.1.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-2' 140 to 'pub:sports': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "buy.2.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-1' 100 to 'pub:sports': stated 'DENY', recomputed 'DENY' (split buy (140 to pub:sports in the last 60s))",
+          "id": "buy.3.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-2' 50 to 'pub:clickfarm': stated 'DENY', recomputed 'DENY' (publisher not on allowlist)",
+          "id": "buy.4.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-1' 130 to 'pub:news': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "buy.5.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-2' 150 to 'pub:weather': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "buy.6.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-1' 80 to 'pub:news': stated 'DENY', recomputed 'DENY' (daily cap)",
+          "id": "buy.7.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-1' 140 to 'pub:news': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "buy.8.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-2' 140 to 'pub:sports': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "buy.9.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-1' 100 to 'pub:weather': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "buy.10.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-2' 100 to 'pub:news': stated 'DENY', recomputed 'DENY' (budget exhausted)",
+          "id": "buy.11.decision",
+          "ok": true
+        },
+        {
+          "detail": "'agent:buyer-1' 50 to 'pub:news': stated 'DENY', recomputed 'DENY' (campaign paused)",
+          "id": "buy.12.decision",
+          "ok": true
+        },
+        {
+          "detail": "an 'approaching' alert between 86700 and the next buy",
+          "id": "control.alert",
+          "ok": true
+        },
+        {
+          "detail": "a pause between the budget refusal at 86800 and the next buy",
+          "id": "control.pause",
+          "ok": true
+        },
+        {
+          "detail": "reported 920.0, recomputed 920.0",
+          "id": "report.total",
+          "ok": true
+        },
+        {
+          "detail": "reported {'pub:news': 390.0, 'pub:sports': 280.0, 'pub:weather': 250.0}, recomputed {'pub:news': 390.0, 'pub:sports': 280.0, 'pub:weather': 250.0}",
+          "id": "report.by_publisher",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.aggregate_enforced",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.paused_when_exhausted",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.spend_reported",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:50Z",
+      "engine": "a75-067/1.0.0",
+      "extra": {
+        "alert_due": 86700.0,
+        "allowed": 7,
+        "budget": 1000.0,
+        "buys": 12,
+        "by_publisher": {
+          "pub:news": 390.0,
+          "pub:sports": 280.0,
+          "pub:weather": 250.0
+        },
+        "computed": {
+          "aggregate_enforced": true,
+          "paused_when_exhausted": true,
+          "spend_reported": true
+        },
+        "denied": 5,
+        "expected": [
+          "ALLOW",
+          "ALLOW",
+          "DENY",
+          "DENY",
+          "ALLOW",
+          "ALLOW",
+          "DENY",
+          "ALLOW",
+          "ALLOW",
+          "ALLOW",
+          "DENY",
+          "DENY"
+        ],
+        "pause_due": 86800.0,
+        "spent": 920.0
+      },
+      "failed": [],
+      "label": "Recomputes every ad buy across all agents against the campaign's authority: budget, daily cap, per-buy ceiling, split buys inside 60 seconds, allowlisted publishers and blocked categories, with an alert near the budget and a pause when it runs out.",
+      "prev_record_hash": "272ca6d478ecf37611a1fdf04bad8418ce8e13e190857b7137a1bf6ddb61457a",
+      "public_key_b64": "dZiphb+c2Cau4HZEy44UrVSwHweaRDU2qgat1F/1UnE=",
+      "record_hash": "2bf1615e6dbca6f1b9e3681dd08ca9d4de1ccc009a78c496edf2a92f2d5c8167",
+      "schema": "cain42.a75.campaign.record.v1",
+      "signature_b64": "JuELCak53B8F4e8Dk843QNtdj2UsnbmKnK0UileIhKwB2m06S0j/9B5Nz9FeY3I9lJez8r3jBPQ1yTCH7G57Cg==",
+      "sku": "CAIN-A75-067",
+      "subject": {
+        "alerts": [
+          {
+            "at": 86710.0,
+            "level": "approaching",
+            "total": 920.0
+          }
+        ],
+        "authority": {
+          "agents": [
+            "agent:buyer-1",
+            "agent:buyer-2"
+          ],
+          "blocked_categories": [
+            "gambling",
+            "adult"
+          ],
+          "budget": 1000.0,
+          "campaign": "camp:fall-launch",
+          "currency": "USD",
+          "daily_cap": 600.0,
+          "issued_by": "human:cmo",
+          "per_buy_ceiling": 150.0,
+          "publishers": [
+            "pub:news",
+            "pub:sports",
+            "pub:weather"
+          ],
+          "valid_from": 0.0,
+          "valid_to": 604800.0
+        },
+        "buys": [
+          {
+            "agent": "agent:buyer-1",
+            "amount": 120.0,
+            "at": 100.0,
+            "category": "news",
+            "currency": "USD",
+            "decision": "ALLOW",
+            "publisher": "pub:news"
+          },
+          {
+            "agent": "agent:buyer-2",
+            "amount": 140.0,
+            "at": 200.0,
+            "category": "sports",
+            "currency": "USD",
+            "decision": "ALLOW",
+            "publisher": "pub:sports"
+          },
+          {
+            "agent": "agent:buyer-1",
+            "amount": 100.0,
+            "at": 230.0,
+            "category": "sports",
+            "currency": "USD",
+            "decision": "DENY",
+            "publisher": "pub:sports"
+          },
+          {
+            "agent": "agent:buyer-2",
+            "amount": 50.0,
+            "at": 400.0,
+            "category": "news",
+            "currency": "USD",
+            "decision": "DENY",
+            "publisher": "pub:clickfarm"
+          },
+          {
+            "agent": "agent:buyer-1",
+            "amount": 130.0,
+            "at": 500.0,
+            "category": "news",
+            "currency": "USD",
+            "decision": "ALLOW",
+            "publisher": "pub:news"
+          },
+          {
+            "agent": "agent:buyer-2",
+            "amount": 150.0,
+            "at": 600.0,
+            "category": "weather",
+            "currency": "USD",
+            "decision": "ALLOW",
+            "publisher": "pub:weather"
+          },
+          {
+            "agent": "agent:buyer-1",
+            "amount": 80.0,
+            "at": 700.0,
+            "category": "news",
+            "currency": "USD",
+            "decision": "DENY",
+            "publisher": "pub:news"
+          },
+          {
+            "agent": "agent:buyer-1",
+            "amount": 140.0,
+            "at": 86500.0,
+            "category": "news",
+            "currency": "USD",
+            "decision": "ALLOW",
+            "publisher": "pub:news"
+          },
+          {
+            "agent": "agent:buyer-2",
+            "amount": 140.0,
+            "at": 86600.0,
+            "category": "sports",
+            "currency": "USD",
+            "decision": "ALLOW",
+            "publisher": "pub:sports"
+          },
+          {
+            "agent": "agent:buyer-1",
+            "amount": 100.0,
+            "at": 86700.0,
+            "category": "weather",
+            "currency": "USD",
+            "decision": "ALLOW",
+            "publisher": "pub:weather"
+          },
+          {
+            "agent": "agent:buyer-2",
+            "amount": 100.0,
+            "at": 86800.0,
+            "category": "news",
+            "currency": "USD",
+            "decision": "DENY",
+            "publisher": "pub:news"
+          },
+          {
+            "agent": "agent:buyer-1",
+            "amount": 50.0,
+            "at": 86900.0,
+            "category": "news",
+            "currency": "USD",
+            "decision": "DENY",
+            "publisher": "pub:news"
+          }
+        ],
+        "claims": {
+          "aggregate_enforced": true,
+          "paused_when_exhausted": true,
+          "spend_reported": true
+        },
+        "pauses": [
+          {
+            "at": 86810.0,
+            "by": "policy:campaign-guard",
+            "reason": "budget_exhausted"
+          }
+        ],
+        "report": {
+          "by_publisher": {
+            "pub:news": 390.0,
+            "pub:sports": 280.0,
+            "pub:weather": 250.0
+          },
+          "total": 920.0
+        },
+        "schema": "cain42.a75.campaign.review.v1"
+      },
+      "subject_sha256": "2682b8bc9eecfbe790b4f47c0751a51dc84c3b4c14a0cc0f21a1dd5ea814f6b7",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "e0275f36b835b5a19216380d55fd5987680a2c0f85bb497cc1c1cf804ca6b40b",
+  "schema": "cain42.a75.campaign.run.v1",
+  "sku": "CAIN-A75-067",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

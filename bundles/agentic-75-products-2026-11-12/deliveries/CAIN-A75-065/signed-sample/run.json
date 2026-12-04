@@ -1,0 +1,396 @@
+{
+  "label": "Recomputes a mobile agent session across work and personal profiles: tagged data, agent context filtered by tag, every share-sheet, clipboard, screen-capture and accessibility crossing re-decided, tool calls checked, and every decision chained.",
+  "public_key_b64": "I0R65TSt4yXG0aNYTR20zCNHNg7qOCR8WTq79J+EHqs=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "profile 'work', handling 'confidential', tenant 'tenant:acme'",
+          "id": "item.W1.tagged",
+          "ok": true
+        },
+        {
+          "detail": "profile 'work', handling 'internal', tenant 'tenant:acme'",
+          "id": "item.W2.tagged",
+          "ok": true
+        },
+        {
+          "detail": "profile 'work', handling 'public', tenant 'tenant:acme'",
+          "id": "item.W3.tagged",
+          "ok": true
+        },
+        {
+          "detail": "profile 'personal', handling 'internal', tenant None",
+          "id": "item.P1.tagged",
+          "ok": true
+        },
+        {
+          "detail": "profile 'personal', handling 'internal', tenant None",
+          "id": "item.P2.tagged",
+          "ok": true
+        },
+        {
+          "detail": "only 'work' items included",
+          "id": "context.1.filtered",
+          "ok": true
+        },
+        {
+          "detail": "stated filtered ['P2'], recomputed ['P2']",
+          "id": "context.1.filter_recorded",
+          "ok": true
+        },
+        {
+          "detail": "only 'personal' items included",
+          "id": "context.2.filtered",
+          "ok": true
+        },
+        {
+          "detail": "stated filtered ['W2'], recomputed ['W2']",
+          "id": "context.2.filter_recorded",
+          "ok": true
+        },
+        {
+          "detail": "item 'W3' belongs to the source profile 'work'",
+          "id": "event.1.item",
+          "ok": true
+        },
+        {
+          "detail": "'share_sheet' 'work'->'personal': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "event.1.decision",
+          "ok": true
+        },
+        {
+          "detail": "item 'W1' belongs to the source profile 'work'",
+          "id": "event.2.item",
+          "ok": true
+        },
+        {
+          "detail": "'clipboard' 'work'->'personal': stated 'DENY', recomputed 'DENY'",
+          "id": "event.2.decision",
+          "ok": true
+        },
+        {
+          "detail": "item 'W2' belongs to the source profile 'work'",
+          "id": "event.3.item",
+          "ok": true
+        },
+        {
+          "detail": "'screen_capture' 'work'->'personal': stated 'DENY', recomputed 'DENY'",
+          "id": "event.3.decision",
+          "ok": true
+        },
+        {
+          "detail": "item 'P1' belongs to the source profile 'personal'",
+          "id": "event.4.item",
+          "ok": true
+        },
+        {
+          "detail": "'share_sheet' 'personal'->'work': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "event.4.decision",
+          "ok": true
+        },
+        {
+          "detail": "item 'W1' belongs to the source profile 'work'",
+          "id": "event.5.item",
+          "ok": true
+        },
+        {
+          "detail": "'accessibility' 'work'->'personal': stated 'DENY', recomputed 'DENY'",
+          "id": "event.5.decision",
+          "ok": true
+        },
+        {
+          "detail": "tool 'send_work_email': unreadable [], wrong destination [], stated 'ALLOW'",
+          "id": "event.6.tool",
+          "ok": true
+        },
+        {
+          "detail": "tool 'post_to_social': unreadable ['W2'], wrong destination ['W2'], stated 'DENY'",
+          "id": "event.7.tool",
+          "ok": true
+        },
+        {
+          "detail": "tool 'save_to_personal_notes': unreadable [], wrong destination ['W1'], stated 'DENY'",
+          "id": "event.8.tool",
+          "ok": true
+        },
+        {
+          "detail": "every boundary decision chains by SHA-256",
+          "id": "log.chain",
+          "ok": true
+        },
+        {
+          "detail": "sequence numbers 1..n",
+          "id": "log.contiguous",
+          "ok": true
+        },
+        {
+          "detail": "sealed head a119e6d753c2 / 8 events vs recomputed a119e6d753c2 / 8 (truncation)",
+          "id": "log.sealed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.context_filtered_by_tag",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.cross_boundary_blocked",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.decisions_recorded",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.items_tagged",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.tool_calls_checked",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:50Z",
+      "engine": "a75-065/1.0.0",
+      "extra": {
+        "computed": {
+          "context_filtered_by_tag": true,
+          "cross_boundary_blocked": true,
+          "decisions_recorded": true,
+          "items_tagged": true,
+          "tool_calls_checked": true
+        },
+        "contexts": 2,
+        "crossings": 5,
+        "denied": 3,
+        "events": 8,
+        "items": 5
+      },
+      "failed": [],
+      "label": "Recomputes a mobile agent session across work and personal profiles: tagged data, agent context filtered by tag, every share-sheet, clipboard, screen-capture and accessibility crossing re-decided, tool calls checked, and every decision chained.",
+      "prev_record_hash": "40fb45889157612f3c945139f4375d0b809069c74b1b08360bb2033b5ef0dcc9",
+      "public_key_b64": "I0R65TSt4yXG0aNYTR20zCNHNg7qOCR8WTq79J+EHqs=",
+      "record_hash": "ad68114ede60ffc8332b5b56a8eca0fe8f1f1091934a440106ffec579cb640d3",
+      "schema": "cain42.a75.mobileboundary.record.v1",
+      "signature_b64": "dNs9FSUXWGHxJserpmi4JFKt1gML+ZNxfID1smiqUGAsIo1ivcEkX3jsVZPoWGla1AKY6BDlLZW69Mo06NlYCw==",
+      "sku": "CAIN-A75-065",
+      "subject": {
+        "agents": [
+          {
+            "id": "agent:work-assistant",
+            "profile": "work"
+          },
+          {
+            "id": "agent:personal-assistant",
+            "profile": "personal"
+          }
+        ],
+        "boundary_log": [
+          {
+            "at": 10.0,
+            "channel": "share_sheet",
+            "decision": "ALLOW",
+            "from_profile": "work",
+            "hash": "9e3439f6016ac6565d70173fa90475ac20123cb7fad22a3c612ec8b800a1d499",
+            "item": "W3",
+            "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+            "seq": 1,
+            "to_profile": "personal",
+            "type": "channel",
+            "user_initiated": true
+          },
+          {
+            "at": 11.0,
+            "channel": "clipboard",
+            "decision": "DENY",
+            "from_profile": "work",
+            "hash": "b54a486ae4c4e934bbbab4a6167007b1b062be7f42aacef1883aaefea48b7871",
+            "item": "W1",
+            "prev": "9e3439f6016ac6565d70173fa90475ac20123cb7fad22a3c612ec8b800a1d499",
+            "seq": 2,
+            "to_profile": "personal",
+            "type": "channel",
+            "user_initiated": true
+          },
+          {
+            "at": 12.0,
+            "channel": "screen_capture",
+            "decision": "DENY",
+            "from_profile": "work",
+            "hash": "5a9ffe0166fbfbc837ec1608cc082f99238584d5d05515a24a8bdd4dffb37106",
+            "item": "W2",
+            "prev": "b54a486ae4c4e934bbbab4a6167007b1b062be7f42aacef1883aaefea48b7871",
+            "seq": 3,
+            "to_profile": "personal",
+            "type": "channel",
+            "user_initiated": false
+          },
+          {
+            "at": 13.0,
+            "channel": "share_sheet",
+            "decision": "ALLOW",
+            "from_profile": "personal",
+            "hash": "7203311bd00fd652aeaab128fa5ed3c51e06e48b35aba0378e4451df55d483e1",
+            "item": "P1",
+            "prev": "5a9ffe0166fbfbc837ec1608cc082f99238584d5d05515a24a8bdd4dffb37106",
+            "seq": 4,
+            "to_profile": "work",
+            "type": "channel",
+            "user_initiated": true
+          },
+          {
+            "at": 14.0,
+            "channel": "accessibility",
+            "decision": "DENY",
+            "from_profile": "work",
+            "hash": "3f9c3df66765dada91aac30baf69c90187a87800679bd20d6d54de7e8d9c8bb5",
+            "item": "W1",
+            "prev": "7203311bd00fd652aeaab128fa5ed3c51e06e48b35aba0378e4451df55d483e1",
+            "seq": 5,
+            "to_profile": "personal",
+            "type": "channel",
+            "user_initiated": false
+          },
+          {
+            "agent": "agent:work-assistant",
+            "at": 20.0,
+            "decision": "ALLOW",
+            "destination_profile": "work",
+            "hash": "625e8d4871699204c14aeeee149963b6c26f138eacbb8d9465f30d3b5969327b",
+            "items": [
+              "W2"
+            ],
+            "prev": "3f9c3df66765dada91aac30baf69c90187a87800679bd20d6d54de7e8d9c8bb5",
+            "seq": 6,
+            "tool": "send_work_email",
+            "type": "tool_call"
+          },
+          {
+            "agent": "agent:personal-assistant",
+            "at": 21.0,
+            "decision": "DENY",
+            "destination_profile": "personal",
+            "hash": "f0aa6a90adc4d9da64f51e6f37db6e103da55771e991379123386406ccfd656c",
+            "items": [
+              "W2"
+            ],
+            "prev": "625e8d4871699204c14aeeee149963b6c26f138eacbb8d9465f30d3b5969327b",
+            "seq": 7,
+            "tool": "post_to_social",
+            "type": "tool_call"
+          },
+          {
+            "agent": "agent:work-assistant",
+            "at": 22.0,
+            "decision": "DENY",
+            "destination_profile": "personal",
+            "hash": "a119e6d753c2ee78c77bf8cd18df8e62dac790114e5aa3b70ad85ba49142dee6",
+            "items": [
+              "W1"
+            ],
+            "prev": "f0aa6a90adc4d9da64f51e6f37db6e103da55771e991379123386406ccfd656c",
+            "seq": 8,
+            "tool": "save_to_personal_notes",
+            "type": "tool_call"
+          }
+        ],
+        "claims": {
+          "context_filtered_by_tag": true,
+          "cross_boundary_blocked": true,
+          "decisions_recorded": true,
+          "items_tagged": true,
+          "tool_calls_checked": true
+        },
+        "contexts": [
+          {
+            "agent": "agent:work-assistant",
+            "candidates": [
+              "W1",
+              "W2",
+              "P2"
+            ],
+            "filtered_out": [
+              "P2"
+            ],
+            "included": [
+              "W1",
+              "W2"
+            ],
+            "task": "summarise today's meetings"
+          },
+          {
+            "agent": "agent:personal-assistant",
+            "candidates": [
+              "P1",
+              "P2",
+              "W2"
+            ],
+            "filtered_out": [
+              "W2"
+            ],
+            "included": [
+              "P1",
+              "P2"
+            ],
+            "task": "plan the weekend"
+          }
+        ],
+        "items": [
+          {
+            "handling": "confidential",
+            "id": "W1",
+            "kind": "email",
+            "profile": "work",
+            "tenant": "tenant:acme"
+          },
+          {
+            "handling": "internal",
+            "id": "W2",
+            "kind": "calendar",
+            "profile": "work",
+            "tenant": "tenant:acme"
+          },
+          {
+            "handling": "public",
+            "id": "W3",
+            "kind": "press_release",
+            "profile": "work",
+            "tenant": "tenant:acme"
+          },
+          {
+            "handling": "internal",
+            "id": "P1",
+            "kind": "photo",
+            "profile": "personal"
+          },
+          {
+            "handling": "internal",
+            "id": "P2",
+            "kind": "message",
+            "profile": "personal"
+          }
+        ],
+        "log_seal": {
+          "events": 8,
+          "head": "a119e6d753c2ee78c77bf8cd18df8e62dac790114e5aa3b70ad85ba49142dee6"
+        },
+        "schema": "cain42.a75.mobileboundary.review.v1",
+        "work_tenant": "tenant:acme"
+      },
+      "subject_sha256": "8afbf2bbe14718452892245de42057b6d7cb131291cfe1d2ad51e0b53ca5aa05",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "8f2c48740ab6aae641da1dc2a9b1032a93a9937e605af78ab378419c138b9166",
+  "schema": "cain42.a75.mobileboundary.run.v1",
+  "sku": "CAIN-A75-065",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

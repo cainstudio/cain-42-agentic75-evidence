@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "503365f4dfa443820b48f661a25a351fd9c479253c5449271c334e941e6b8ca7",
+    "report.md": "740c480da5f03f42da95d3b1345476693e7e4cf55666c5de1a3e4bf68e9d0e3c",
+    "run.json": "65fd5f50356d342f272ea17555648380648dd2c450155f976a82bd1d63f24af5",
+    "verify_offline.py": "af47ac49c69a10b1eb7d4322f2d284970778c66cc171f09ed63f8be4fff56b25"
+  },
+  "schema": "cain42.a75.swarmdelegation.bundle.v1",
+  "sku": "CAIN-A75-006",
+  "verify": "python3 verify_offline.py run.json --pinned-key Lvkv+pZpmcCLPOR/Z6nwxUuurzIm97QJ2WIpRkycCqY="
+}

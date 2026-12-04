@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "507a0baf55406685e286b69713746493e46c1134110a9838cf7f9b56bfadacaa",
+    "report.md": "59293dd1f074612bba3139eb382ff07ab256a9f8fe00d9f23612f5f84da104c6",
+    "run.json": "7885e6cf0ebc5c9ae8efc7d9331e4977b502df1c1dafedf3b1ac3466faeb4306",
+    "verify_offline.py": "2eb75bdfaa69ebd4ea30c72490678ddf8b065f51939fcc40dab949a80e634acc"
+  },
+  "schema": "cain42.a75.clinictool.bundle.v1",
+  "sku": "CAIN-A75-033",
+  "verify": "python3 verify_offline.py run.json --pinned-key WSO9t4PhJswR5ilC9PKcSyVz8xLLjcE4XkJH7tKCgD4="
+}

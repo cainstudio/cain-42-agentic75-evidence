@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "84a052c7341806a43edb5e8e35b8dad0887f61f6f3f9127a32897ba81c1ca0e1",
+    "report.md": "067b3ffecdb14d5e1a85a0dfb4ba21713cde7042f94812a35d27cf6031007477",
+    "run.json": "2a032e360b01e7e332f9fdd937ea3a5c829998783cf371c88ad91a38df4399a1",
+    "verify_offline.py": "16dec67687afb59cac2e2f220f00061f481f9acd75607224dc0ab81ed5283b2f"
+  },
+  "schema": "cain42.a75.threat.bundle.v1",
+  "sku": "CAIN-A75-036",
+  "verify": "python3 verify_offline.py run.json --pinned-key Tb35eoLRk8PvShh3F1hDtIHE+8A66ZxeLh2dK7Oj1Bs="
+}

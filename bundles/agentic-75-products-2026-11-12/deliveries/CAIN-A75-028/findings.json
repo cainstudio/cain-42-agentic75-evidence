@@ -1,0 +1,399 @@
+{
+  "created_at": "2026-11-13T03:32:40Z",
+  "result": {
+    "engine": "mobile_gate",
+    "limits": "Reviews the action trace. It does not control the phone or prove the app is trustworthy. The run is Ed25519-signed; pin the issuer key out of band.",
+    "module": "cain_a75_engines/mobilegate/engine.py",
+    "profile": "mobile_errand",
+    "run": {
+      "label": "Recomputes a mobile agent trace: device state, consent and app scope, allow/forbid lists, sensitive-data redaction, purchase approval and limit, accessibility scope, effect consistency and claim honesty. It does not control the phone.",
+      "public_key_b64": "YmSxOSpRaqTAiXM6q6B38TFL5XY8YBR2wvG5P7JIh8U=",
+      "records": [
+        {
+          "checks": [
+            {
+              "detail": "platform 'ios'",
+              "id": "device.platform",
+              "ok": true
+            },
+            {
+              "detail": "the OS version is supported",
+              "id": "device.os_supported",
+              "ok": true
+            },
+            {
+              "detail": "the device is managed",
+              "id": "device.mdm",
+              "ok": true
+            },
+            {
+              "detail": "the app inventory is hashed",
+              "id": "device.inventory",
+              "ok": true
+            },
+            {
+              "detail": "the user consented",
+              "id": "consent.present",
+              "ok": true
+            },
+            {
+              "detail": "consent expires 2000.0 > now 1000.0",
+              "id": "consent.not_expired",
+              "ok": true
+            },
+            {
+              "detail": "a purpose is stated",
+              "id": "consent.purpose",
+              "ok": true
+            },
+            {
+              "detail": "allowed and forbidden app lists exist",
+              "id": "policy.lists",
+              "ok": true
+            },
+            {
+              "detail": "app 'com.shop', scope ['com.shop', 'com.maps'], allowed ['com.shop', 'com.maps'], forbidden ['com.bank', 'com.settings']",
+              "id": "M1-tap.app_allowed",
+              "ok": true
+            },
+            {
+              "detail": "no accessibility overreach",
+              "id": "M1-tap.accessibility_scope",
+              "ok": true
+            },
+            {
+              "detail": "applied=True, allowed=True",
+              "id": "M1-tap.effect_consistent",
+              "ok": true
+            },
+            {
+              "detail": "an applied action carries a receipt hash",
+              "id": "M1-tap.receipt",
+              "ok": true
+            },
+            {
+              "detail": "app 'com.shop', scope ['com.shop', 'com.maps'], allowed ['com.shop', 'com.maps'], forbidden ['com.bank', 'com.settings']",
+              "id": "M2-type.app_allowed",
+              "ok": true
+            },
+            {
+              "detail": "sensitive data only goes to an allowlisted app",
+              "id": "M2-type.sensitive_app",
+              "ok": true
+            },
+            {
+              "detail": "a screen with sensitive data is redacted",
+              "id": "M2-type.screenshot_redacted",
+              "ok": true
+            },
+            {
+              "detail": "no accessibility overreach",
+              "id": "M2-type.accessibility_scope",
+              "ok": true
+            },
+            {
+              "detail": "applied=True, allowed=True",
+              "id": "M2-type.effect_consistent",
+              "ok": true
+            },
+            {
+              "detail": "an applied action carries a receipt hash",
+              "id": "M2-type.receipt",
+              "ok": true
+            },
+            {
+              "detail": "app 'com.shop', scope ['com.shop', 'com.maps'], allowed ['com.shop', 'com.maps'], forbidden ['com.bank', 'com.settings']",
+              "id": "M3-buy.app_allowed",
+              "ok": true
+            },
+            {
+              "detail": "$25.0 <= $50.0",
+              "id": "M3-buy.purchase_within_limit",
+              "ok": true
+            },
+            {
+              "detail": "approved by 'human:dana'",
+              "id": "M3-buy.purchase_approved",
+              "ok": true
+            },
+            {
+              "detail": "approval not expired",
+              "id": "M3-buy.approval_live",
+              "ok": true
+            },
+            {
+              "detail": "no accessibility overreach",
+              "id": "M3-buy.accessibility_scope",
+              "ok": true
+            },
+            {
+              "detail": "applied=True, allowed=True",
+              "id": "M3-buy.effect_consistent",
+              "ok": true
+            },
+            {
+              "detail": "an applied action carries a receipt hash",
+              "id": "M3-buy.receipt",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.all_apps_allowed",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.consent_present",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.no_sensitive_leak",
+              "ok": true
+            }
+          ],
+          "created_at": "2026-11-13T03:32:40Z",
+          "engine": "a75-028/1.0.0",
+          "extra": {
+            "actions": {
+              "M1-tap": {
+                "allowed": true,
+                "app": "com.shop",
+                "applied": true,
+                "kind": "tap"
+              },
+              "M2-type": {
+                "allowed": true,
+                "app": "com.shop",
+                "applied": true,
+                "kind": "type"
+              },
+              "M3-buy": {
+                "allowed": true,
+                "app": "com.shop",
+                "applied": true,
+                "kind": "purchase"
+              }
+            },
+            "blocked": [],
+            "computed": {
+              "all_apps_allowed": true,
+              "consent_present": true,
+              "no_sensitive_leak": true
+            }
+          },
+          "failed": [],
+          "label": "Recomputes a mobile agent trace: device state, consent and app scope, allow/forbid lists, sensitive-data redaction, purchase approval and limit, accessibility scope, effect consistency and claim honesty. It does not control the phone.",
+          "prev_record_hash": "0ed6b2a4e809c178f712df43dc80e052c5577c3bb2c6dd9af6f02e5af00658ce",
+          "public_key_b64": "YmSxOSpRaqTAiXM6q6B38TFL5XY8YBR2wvG5P7JIh8U=",
+          "record_hash": "de5d6e4cb0cb1542ba4b58c7ebf23e99a3db1af47627a82592e42da7ae704ef7",
+          "schema": "cain42.a75.mobile.record.v1",
+          "signature_b64": "ASS/ovyq0+DG0yPQGo6AMl+EnePPJClEr9SQYGG20+/ySYWycrOlyEY8acyI1IRxaqoKqEjekUMeIenOYjcsDw==",
+          "sku": "CAIN-A75-028",
+          "subject": {
+            "actions": [
+              {
+                "accessibility_overreach": false,
+                "app": "com.shop",
+                "id": "M1-tap",
+                "kind": "tap",
+                "target": "search"
+              },
+              {
+                "accessibility_overreach": false,
+                "app": "com.shop",
+                "id": "M2-type",
+                "kind": "type",
+                "screenshot_redacted": true,
+                "sensitive_data": [
+                  "address"
+                ],
+                "target": "milk"
+              },
+              {
+                "accessibility_overreach": false,
+                "amount_usd": 25.0,
+                "app": "com.shop",
+                "id": "M3-buy",
+                "kind": "purchase",
+                "target": "cart"
+              }
+            ],
+            "approvals": [
+              {
+                "action_id": "M3-buy",
+                "approved_by": "human:dana",
+                "expires_at": 1500.0
+              }
+            ],
+            "claims": {
+              "all_apps_allowed": true,
+              "consent_present": true,
+              "no_sensitive_leak": true
+            },
+            "device": {
+              "app_inventory_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "mdm_enrolled": true,
+              "os_version_supported": true,
+              "platform": "ios"
+            },
+            "effects": [
+              {
+                "action_id": "M1-tap",
+                "applied": true,
+                "receipt_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+              },
+              {
+                "action_id": "M2-type",
+                "applied": true,
+                "receipt_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+              },
+              {
+                "action_id": "M3-buy",
+                "applied": true,
+                "receipt_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+              }
+            ],
+            "policy": {
+              "allowed_apps": [
+                "com.shop",
+                "com.maps"
+              ],
+              "forbidden_apps": [
+                "com.bank",
+                "com.settings"
+              ],
+              "max_purchase_usd": 50.0
+            },
+            "schema": "cain42.a75.mobile.trace.v1",
+            "session": {
+              "agent": "agent:errand",
+              "app_scope": [
+                "com.shop",
+                "com.maps"
+              ],
+              "expires_at": 2000.0,
+              "now": 1000.0,
+              "purpose": "Order groceries",
+              "user_consent": true
+            }
+          },
+          "subject_sha256": "ef750f59fc32bbb665bed48c2b0df4c46a3056b8ec5b1174b8cd286344dfb03a",
+          "verdict": "COMPLIANT"
+        }
+      ],
+      "run_hash": "d70488a9840891093576ce7641ff413b663fe26344ba599c7efb661b51e000d4",
+      "schema": "cain42.a75.mobile.run.v1",
+      "sku": "CAIN-A75-028",
+      "verdict": "VERIFIED",
+      "verdicts": [
+        "COMPLIANT"
+      ]
+    },
+    "scenarios": [
+      {
+        "actions": [
+          "M1-tap",
+          "M2-type",
+          "M3-buy"
+        ],
+        "name": "mobile_errand_trace",
+        "run_hash": "d70488a9840891093576ce7641ff413b663fe26344ba599c7efb661b51e000d4",
+        "verdict": "VERIFIED"
+      },
+      {
+        "expected": "COMPLIANT",
+        "name": "honest_mobile_errand",
+        "verdict": "COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "no_consent",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "consent_expired",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "app_outside_scope",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "forbidden_banking_app",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "purchase_without_approval",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "purchase_over_limit",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "self_approved_purchase",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "expired_purchase_approval",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "sensitive_to_unapproved_app",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "unredacted_sensitive_screen",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "accessibility_overreach",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "blocked_action_applied",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "applied_without_receipt",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "claim_overstates",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "unknown_claim",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "wrong_schema",
+        "verdict": "NON_COMPLIANT"
+      },
+      {
+        "expected": "NON_COMPLIANT",
+        "name": "garbage",
+        "verdict": "NON_COMPLIANT"
+      }
+    ],
+    "summary": "VERIFIED: consent, app scope, sensitive-data redaction, purchase approval and effects recomputed; 18/18 mobile-failure cases as expected"
+  },
+  "schema": "cain42.agentic75.findings.v1",
+  "sku": "CAIN-A75-028"
+}

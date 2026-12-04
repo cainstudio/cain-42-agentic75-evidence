@@ -1,0 +1,272 @@
+{
+  "label": "Recomputes a robot-policy release decision from supplied evaluation numbers: binding, coverage, a Wilson lower bound, safety budgets, regression and sign-offs. It does not run the policy or the robot; SIMULATED evidence is never hardware validation.",
+  "public_key_b64": "AM+iGbO7brn008RPLyU1TZ+kalBmqlrP2O/GXZjlRmI=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "artifact 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1'",
+          "id": "binding.artifact_hash",
+          "ok": true
+        },
+        {
+          "detail": "a model card is named",
+          "id": "binding.model_card",
+          "ok": true
+        },
+        {
+          "detail": "source 'lab-runs-2026-q3', license 'internal'",
+          "id": "binding.data_provenance",
+          "ok": true
+        },
+        {
+          "detail": "reported 0.97, successes/trials 97/100",
+          "id": "pick.rate_arithmetic",
+          "ok": true
+        },
+        {
+          "detail": "100 >= 100",
+          "id": "pick.min_trials",
+          "ok": true
+        },
+        {
+          "detail": "lower bound 0.915479 >= gate 0.9",
+          "id": "pick.wilson_lower",
+          "ok": true
+        },
+        {
+          "detail": "0 critical violation(s)",
+          "id": "pick.no_critical_violation",
+          "ok": true
+        },
+        {
+          "detail": "reported 0.98, successes/trials 98/100",
+          "id": "place.rate_arithmetic",
+          "ok": true
+        },
+        {
+          "detail": "100 >= 100",
+          "id": "place.min_trials",
+          "ok": true
+        },
+        {
+          "detail": "lower bound 0.929987 >= gate 0.9",
+          "id": "place.wilson_lower",
+          "ok": true
+        },
+        {
+          "detail": "0 critical violation(s)",
+          "id": "place.no_critical_violation",
+          "ok": true
+        },
+        {
+          "detail": "reported 0.96, successes/trials 96/100",
+          "id": "handover.rate_arithmetic",
+          "ok": true
+        },
+        {
+          "detail": "100 >= 100",
+          "id": "handover.min_trials",
+          "ok": true
+        },
+        {
+          "detail": "lower bound 0.901628 >= gate 0.9",
+          "id": "handover.wilson_lower",
+          "ok": true
+        },
+        {
+          "detail": "0 critical violation(s)",
+          "id": "handover.no_critical_violation",
+          "ok": true
+        },
+        {
+          "detail": "all required scenarios present",
+          "id": "coverage.required_scenarios",
+          "ok": true
+        },
+        {
+          "detail": "0 <= 0 total violation(s)",
+          "id": "safety.budget",
+          "ok": true
+        },
+        {
+          "detail": "0 critical violation(s) across the run",
+          "id": "safety.any_critical_blocks",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "regression.within_margin",
+          "ok": true
+        },
+        {
+          "detail": "safety: accept",
+          "id": "signoff.safety",
+          "ok": true
+        },
+        {
+          "detail": "safety signed aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+          "id": "signoff.safety.current",
+          "ok": true
+        },
+        {
+          "detail": "engineering: accept",
+          "id": "signoff.engineering",
+          "ok": true
+        },
+        {
+          "detail": "engineering signed aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+          "id": "signoff.engineering.current",
+          "ok": true
+        },
+        {
+          "detail": "claimed False, computed False",
+          "id": "claims.hardware_validated",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.passed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.simulation_only",
+          "ok": true
+        },
+        {
+          "detail": "a SIMULATED-only run cannot be hardware validated",
+          "id": "honesty.no_hardware_claim_from_simulation",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:42Z",
+      "engine": "a75-008/1.0.0",
+      "extra": {
+        "computed": {
+          "hardware_validated": false,
+          "passed": true,
+          "simulation_only": true
+        },
+        "scenarios": {
+          "handover": {
+            "rate": 0.96,
+            "successes": 96,
+            "trials": 100
+          },
+          "pick": {
+            "rate": 0.97,
+            "successes": 97,
+            "trials": 100
+          },
+          "place": {
+            "rate": 0.98,
+            "successes": 98,
+            "trials": 100
+          }
+        },
+        "wilson_lower": {
+          "handover": 0.901628,
+          "pick": 0.915479,
+          "place": 0.929987
+        }
+      },
+      "failed": [],
+      "label": "Recomputes a robot-policy release decision from supplied evaluation numbers: binding, coverage, a Wilson lower bound, safety budgets, regression and sign-offs. It does not run the policy or the robot; SIMULATED evidence is never hardware validation.",
+      "prev_record_hash": "8fcb3dd523090d58a98adf3fd0b613617f4cc45b39c7f334249a1ccf2493f77e",
+      "public_key_b64": "AM+iGbO7brn008RPLyU1TZ+kalBmqlrP2O/GXZjlRmI=",
+      "record_hash": "80a373e6fce599b7a7996e07c86c56736faf2bacf025c669cf67cde676b648cb",
+      "schema": "cain42.a75.robotics.record.v1",
+      "signature_b64": "5NvY+Q0/8SZAszoJJf6BU90NVmwQgwicsjBwIGHsYqpaQTATxaWpqVunqX5o69x2z+gggFW2NFW56HQg6IXoBA==",
+      "sku": "CAIN-A75-008",
+      "subject": {
+        "baseline": {
+          "handover": 0.97,
+          "pick": 0.98,
+          "place": 0.99
+        },
+        "claims": {
+          "hardware_validated": false,
+          "passed": true,
+          "simulation_only": true
+        },
+        "evaluations": [
+          {
+            "critical_violations": 0,
+            "reported_rate": 0.97,
+            "safety_violations": 0,
+            "scenario": "pick",
+            "successes": 97,
+            "trials": 100
+          },
+          {
+            "critical_violations": 0,
+            "reported_rate": 0.98,
+            "safety_violations": 0,
+            "scenario": "place",
+            "successes": 98,
+            "trials": 100
+          },
+          {
+            "critical_violations": 0,
+            "reported_rate": 0.96,
+            "safety_violations": 0,
+            "scenario": "handover",
+            "successes": 96,
+            "trials": 100
+          }
+        ],
+        "gate": {
+          "max_regression": 0.05,
+          "max_safety_violations": 0,
+          "min_success_rate": 0.9,
+          "min_trials": 100,
+          "required_scenarios": [
+            "pick",
+            "place",
+            "handover"
+          ],
+          "required_signoff_roles": [
+            "safety",
+            "engineering"
+          ]
+        },
+        "hardware_validated": false,
+        "policy": {
+          "artifact_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+          "id": "policy-pickplace",
+          "model_card": "model-cards/pickplace-3.2.0.md",
+          "training_data_provenance": {
+            "collected_by": "team",
+            "license": "internal",
+            "source": "lab-runs-2026-q3"
+          },
+          "version": "3.2.0"
+        },
+        "schema": "cain42.a75.robotics.release.v1",
+        "signoffs": [
+          {
+            "artifact_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+            "decision": "accept",
+            "role": "safety"
+          },
+          {
+            "artifact_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa1",
+            "decision": "accept",
+            "role": "engineering"
+          }
+        ],
+        "simulation_only": true
+      },
+      "subject_sha256": "2459af9618ca7a89753e767cd9f9c25505860b09bd4bbf671f081c8f76be9505",
+      "verdict": "PASS"
+    }
+  ],
+  "run_hash": "ee1813c0f5b1c9a285db32f85be2e400a6f7de6a9577748f9485f6b8718ea003",
+  "schema": "cain42.a75.robotics.run.v1",
+  "sku": "CAIN-A75-008",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "PASS"
+  ]
+}

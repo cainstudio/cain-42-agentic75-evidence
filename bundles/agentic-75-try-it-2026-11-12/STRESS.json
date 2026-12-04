@@ -1,0 +1,775 @@
+{
+  "failures": [],
+  "generated_at": "2026-11-13T03:32:03Z",
+  "products": {
+    "CAIN-A75-001": {
+      "actions": 10000,
+      "cases": null,
+      "deterministic": null,
+      "engine": "longrun",
+      "honest": "VERIFIED_RUN",
+      "note": "The long-run CLI's stress command validates a 10,000-action run (7,493 actions/s) and exits 0; its 34 engine tests cover the refusal classes separately.",
+      "ok": true,
+      "per_second": 7493,
+      "violations": null
+    },
+    "CAIN-A75-002": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": null,
+      "engine": "labpreflight",
+      "honest": {
+        "ALLOW": 15,
+        "DENY": 385,
+        "REQUIRE_APPROVAL": 0
+      },
+      "ok": true,
+      "per_second": 8563,
+      "violations": 0
+    },
+    "CAIN-A75-003": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": null,
+      "engine": "discoveryloop",
+      "honest": {
+        "NOT_SUPPORTED": 400
+      },
+      "ok": true,
+      "per_second": 4634,
+      "violations": 0
+    },
+    "CAIN-A75-004": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "proofreview",
+      "honest": {
+        "NOT_VERIFIED": 400
+      },
+      "ok": true,
+      "per_second": 7.8,
+      "violations": 0
+    },
+    "CAIN-A75-005": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "researchgraph",
+      "honest": {
+        "INCONSISTENT": 400
+      },
+      "ok": true,
+      "per_second": 180.0,
+      "violations": 0
+    },
+    "CAIN-A75-006": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "swarmdelegation",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 1845.1,
+      "violations": 0
+    },
+    "CAIN-A75-007": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "physicaltwin",
+      "honest": {
+        "REFUSED": 400
+      },
+      "ok": true,
+      "per_second": 5081.1,
+      "violations": 0
+    },
+    "CAIN-A75-008": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "roboticsgate",
+      "honest": {
+        "BLOCK": 400
+      },
+      "ok": true,
+      "per_second": 8798.2,
+      "violations": 0
+    },
+    "CAIN-A75-009": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "rndchange",
+      "honest": {
+        "REJECT": 400
+      },
+      "ok": true,
+      "per_second": 8259.3,
+      "violations": 0
+    },
+    "CAIN-A75-010": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "failurefix",
+      "honest": "CLOSED",
+      "ok": true,
+      "per_second": 9926.6,
+      "violations": 0
+    },
+    "CAIN-A75-011": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "formalartifact",
+      "honest": "CERTIFIED",
+      "ok": true,
+      "per_second": 9767.9,
+      "violations": 0
+    },
+    "CAIN-A75-012": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "binderevidence",
+      "honest": "SUPPORTED",
+      "ok": true,
+      "per_second": 5593.9,
+      "violations": 0
+    },
+    "CAIN-A75-013": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "modelorchestration",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 5775.4,
+      "violations": 0
+    },
+    "CAIN-A75-014": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "memoryauthority",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2322.8,
+      "violations": 0
+    },
+    "CAIN-A75-015": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "contextcompaction",
+      "honest": "PRESERVED",
+      "ok": true,
+      "per_second": 6737.0,
+      "violations": 0
+    },
+    "CAIN-A75-016": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "memoryconsolidation",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 7636.2,
+      "violations": 0
+    },
+    "CAIN-A75-017": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "skillreview",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3667.4,
+      "violations": 0
+    },
+    "CAIN-A75-018": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "enterprisegov",
+      "honest": "CONFORMANT",
+      "ok": true,
+      "per_second": 6554.5,
+      "violations": 0
+    },
+    "CAIN-A75-019": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "runtimecontainment",
+      "honest": "CONTAINED",
+      "ok": true,
+      "per_second": 7853.9,
+      "violations": 0
+    },
+    "CAIN-A75-020": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "oscontainment",
+      "honest": "CONTAINED",
+      "ok": true,
+      "per_second": 7794.4,
+      "violations": 0
+    },
+    "CAIN-A75-021": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "credentialreview",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3125.6,
+      "violations": 0
+    },
+    "CAIN-A75-022": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "walletmandate",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3571.2,
+      "violations": 0
+    },
+    "CAIN-A75-023": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "vulnpatch",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2819.0,
+      "violations": 0
+    },
+    "CAIN-A75-024": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "codinggate",
+      "honest": "ALLOWED",
+      "ok": true,
+      "per_second": 7790.0,
+      "violations": 0
+    },
+    "CAIN-A75-025": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "fleetdesign",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 11472.9,
+      "violations": 0
+    },
+    "CAIN-A75-026": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "wormevidence",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3205.6,
+      "violations": 0
+    },
+    "CAIN-A75-027": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "agentlease",
+      "honest": "ACTIVE",
+      "ok": true,
+      "per_second": 8169.1,
+      "violations": 0
+    },
+    "CAIN-A75-028": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "mobilegate",
+      "honest": "COMPLIANT",
+      "ok": true,
+      "per_second": 6653.7,
+      "violations": 0
+    },
+    "CAIN-A75-029": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "personalcontext",
+      "honest": "COMPLIANT",
+      "ok": true,
+      "per_second": 9566.2,
+      "violations": 0
+    },
+    "CAIN-A75-030": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "bizconnector",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 4123.7,
+      "violations": 0
+    },
+    "CAIN-A75-031": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "contextgraph",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 6769.6,
+      "violations": 0
+    },
+    "CAIN-A75-032": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "retrievalprov",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 8235.5,
+      "violations": 0
+    },
+    "CAIN-A75-033": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "clinictool",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 4116.6,
+      "violations": 0
+    },
+    "CAIN-A75-034": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "regulatedevidence",
+      "honest": "COMPLIANT",
+      "ok": true,
+      "per_second": 6334.1,
+      "violations": 0
+    },
+    "CAIN-A75-035": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "realtimegate",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 8984.2,
+      "violations": 0
+    },
+    "CAIN-A75-036": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "threatevidence",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 6939.8,
+      "violations": 0
+    },
+    "CAIN-A75-037": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "executiongov",
+      "honest": "COMPLIANT",
+      "ok": true,
+      "per_second": 9996.1,
+      "violations": 0
+    },
+    "CAIN-A75-038": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "parallelruns",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 7411.3,
+      "violations": 0
+    },
+    "CAIN-A75-039": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "fastpath",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 8709.1,
+      "violations": 0
+    },
+    "CAIN-A75-040": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "creativetool",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 4564.9,
+      "violations": 0
+    },
+    "CAIN-A75-041": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "creativeprov",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 6691.9,
+      "violations": 0
+    },
+    "CAIN-A75-042": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "backgroundlease",
+      "honest": "ACTIVE",
+      "ok": true,
+      "per_second": 12910.4,
+      "violations": 0
+    },
+    "CAIN-A75-043": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "constructionschedule",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 7348.2,
+      "violations": 0
+    },
+    "CAIN-A75-044": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "contractevidence",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 5219.6,
+      "violations": 0
+    },
+    "CAIN-A75-045": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "remediationgate",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 4299.2,
+      "violations": 0
+    },
+    "CAIN-A75-046": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "ontologypolicy",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2294.6,
+      "violations": 0
+    },
+    "CAIN-A75-047": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "commerceauthority",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2577.7,
+      "violations": 0
+    },
+    "CAIN-A75-048": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "checkoutmandate",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 1773.8,
+      "violations": 0
+    },
+    "CAIN-A75-049": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "webtool",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 4241.9,
+      "violations": 0
+    },
+    "CAIN-A75-050": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "agentrisk",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 4371.4,
+      "violations": 0
+    },
+    "CAIN-A75-051": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "agentidentity",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 4723.9,
+      "violations": 0
+    },
+    "CAIN-A75-052": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "a2adeal",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2558.0,
+      "violations": 0
+    },
+    "CAIN-A75-053": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "consumeragent",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2351.6,
+      "violations": 0
+    },
+    "CAIN-A75-054": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "tracebench",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2051.8,
+      "violations": 0
+    },
+    "CAIN-A75-055": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "memeval",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 1680.1,
+      "violations": 0
+    },
+    "CAIN-A75-056": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "benchevidence",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3042.8,
+      "violations": 0
+    },
+    "CAIN-A75-057": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "commercerefusal",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3026.1,
+      "violations": 0
+    },
+    "CAIN-A75-058": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "frameworkeval",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 712.3,
+      "violations": 0
+    },
+    "CAIN-A75-059": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "browserbatch",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2285.0,
+      "violations": 0
+    },
+    "CAIN-A75-060": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "researchtool",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 5078.2,
+      "violations": 0
+    },
+    "CAIN-A75-061": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "domainmodel",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2402.7,
+      "violations": 0
+    },
+    "CAIN-A75-062": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "localagent",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 1788.9,
+      "violations": 0
+    },
+    "CAIN-A75-063": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "chatapproval",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2407.0,
+      "violations": 0
+    },
+    "CAIN-A75-064": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "agentinventory",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2808.4,
+      "violations": 0
+    },
+    "CAIN-A75-065": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "mobileboundary",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2226.8,
+      "violations": 0
+    },
+    "CAIN-A75-066": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "errand",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 4298.2,
+      "violations": 0
+    },
+    "CAIN-A75-067": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "campaign",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3160.1,
+      "violations": 0
+    },
+    "CAIN-A75-068": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "byoagent",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 1949.8,
+      "violations": 0
+    },
+    "CAIN-A75-069": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "interop",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3931.4,
+      "violations": 0
+    },
+    "CAIN-A75-070": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "brandagent",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 4326.3,
+      "violations": 0
+    },
+    "CAIN-A75-071": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "proactive",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3533.7,
+      "violations": 0
+    },
+    "CAIN-A75-072": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "savedworkflow",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3387.0,
+      "violations": 0
+    },
+    "CAIN-A75-073": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "procedure",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2863.9,
+      "violations": 0
+    },
+    "CAIN-A75-074": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "mobileexpansion",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 3159.7,
+      "violations": 0
+    },
+    "CAIN-A75-075": {
+      "actions": null,
+      "cases": 400,
+      "deterministic": true,
+      "engine": "delegation",
+      "honest": "SOUND",
+      "ok": true,
+      "per_second": 2807.7,
+      "violations": 0
+    }
+  },
+  "schema": "cain42.agentic75.stress.v1",
+  "what": "Corruption stress per product engine. Each engine's own stress command mutates its honest sample; every mutation must be refused (violations = 0) and a deterministic replay must agree. Parameters differ by engine (most 400 cases; long-run 5,000 actions)."
+}

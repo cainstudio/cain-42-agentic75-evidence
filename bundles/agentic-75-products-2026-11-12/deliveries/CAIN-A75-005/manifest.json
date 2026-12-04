@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 21423,
+      "sha256": "8b1c44f6e3a1015ee5190c4e1aa28656164494289e50e563979434c6af7a3797"
+    },
+    "report.md": {
+      "bytes": 2517,
+      "sha256": "6659b9acb1e1aacb7a2874a157849eaaa38be0bc5ce8101f7b7beb602ce2d781"
+    }
+  },
+  "created_at": "2026-11-13T03:32:38Z",
+  "engine": "research_provenance",
+  "engine_module": "cain_a75_engines/researchgraph/engine.py",
+  "name": "Research Provenance Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-005",
+  "status": "DELIVERABLE"
+}

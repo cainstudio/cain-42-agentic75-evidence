@@ -1,0 +1,301 @@
+{
+  "label": "Recomputes a portable skill's review against one exact package: the package digest, a static scan and a default-deny sandbox run that observed nothing the manifest does not declare, an independent human approval, and a time-limited grant that never exceeds the manifest.",
+  "public_key_b64": "STMHsDue4ibecq/+IppUnhDJDwMTKDGd+oHrq8zwtFU=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "4 files; safe relative unique paths with SHA-256 digests required",
+          "id": "package.files",
+          "ok": true
+        },
+        {
+          "detail": "stated 8e664a46ca88a89b, recomputed 8e664a46ca88a89b",
+          "id": "package.digest",
+          "ok": true
+        },
+        {
+          "detail": "name 'invoice-summary', author 'org:skills-vendor', version '1.4.0'",
+          "id": "package.manifest",
+          "ok": true
+        },
+        {
+          "detail": "run by 'tool:skill-static 2.1' on package 8e664a46ca88a89b",
+          "id": "static_scan.bound",
+          "ok": true
+        },
+        {
+          "detail": "2 observed, all declared",
+          "id": "static_scan.tools.declared",
+          "ok": true
+        },
+        {
+          "detail": "1 observed, all declared",
+          "id": "static_scan.network.declared",
+          "ok": true
+        },
+        {
+          "detail": "1 observed, all declared",
+          "id": "static_scan.filesystem.declared",
+          "ok": true
+        },
+        {
+          "detail": "1 observed, all declared",
+          "id": "static_scan.env.declared",
+          "ok": true
+        },
+        {
+          "detail": "shell observed False, declared False",
+          "id": "static_scan.shell",
+          "ok": true
+        },
+        {
+          "detail": "dynamic code loading observed: False",
+          "id": "static_scan.dynamic_code",
+          "ok": true
+        },
+        {
+          "detail": "run by 'tool:skill-sandbox 1.0' on package 8e664a46ca88a89b",
+          "id": "sandbox_run.bound",
+          "ok": true
+        },
+        {
+          "detail": "3 observed, all declared",
+          "id": "sandbox_run.tools.declared",
+          "ok": true
+        },
+        {
+          "detail": "1 observed, all declared",
+          "id": "sandbox_run.network.declared",
+          "ok": true
+        },
+        {
+          "detail": "2 observed, all declared",
+          "id": "sandbox_run.filesystem.declared",
+          "ok": true
+        },
+        {
+          "detail": "1 observed, all declared",
+          "id": "sandbox_run.env.declared",
+          "ok": true
+        },
+        {
+          "detail": "shell observed False, declared False",
+          "id": "sandbox_run.shell",
+          "ok": true
+        },
+        {
+          "detail": "network default 'deny'",
+          "id": "sandbox_run.default_deny",
+          "ok": true
+        },
+        {
+          "detail": "'approved' by 'human:security-ana' for package 8e664a46ca88a89b",
+          "id": "review.independent",
+          "ok": true
+        },
+        {
+          "detail": "by 'human:it-owner' for package 8e664a46ca88a89b, 1100.0..90000.0, review at 1000.0",
+          "id": "grant.bound",
+          "ok": true
+        },
+        {
+          "detail": "3 granted of 3 declared",
+          "id": "grant.tools.within_manifest",
+          "ok": true
+        },
+        {
+          "detail": "1 granted of 1 declared",
+          "id": "grant.network.within_manifest",
+          "ok": true
+        },
+        {
+          "detail": "2 granted of 2 declared",
+          "id": "grant.data_scopes.within_manifest",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.behaviour_matches_manifest",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.grant_within_manifest",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.independently_reviewed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.package_pinned",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:52Z",
+      "engine": "a75-017/1.0.0",
+      "extra": {
+        "computed": {
+          "behaviour_matches_manifest": true,
+          "grant_within_manifest": true,
+          "independently_reviewed": true,
+          "package_pinned": true
+        },
+        "declared": {
+          "env": 1,
+          "filesystem": 2,
+          "network": 1,
+          "tools": 3
+        },
+        "files": 4,
+        "granted_tools": 3,
+        "package_sha256": "8e664a46ca88a89be9363476209f921f785bb217da85f58a5876904332d9fcc1",
+        "shell_declared": false,
+        "undeclared": []
+      },
+      "failed": [],
+      "label": "Recomputes a portable skill's review against one exact package: the package digest, a static scan and a default-deny sandbox run that observed nothing the manifest does not declare, an independent human approval, and a time-limited grant that never exceeds the manifest.",
+      "prev_record_hash": "45a5eb5b66712cd0fd3edda3be3878ac4dc2802aedbdede623b3082a167c5013",
+      "public_key_b64": "STMHsDue4ibecq/+IppUnhDJDwMTKDGd+oHrq8zwtFU=",
+      "record_hash": "b2470f5532e141af61374c246c9e740ff3bbdfe77ae3c29ab2842b852496ba45",
+      "schema": "cain42.a75.skillreview.record.v1",
+      "signature_b64": "yfWX2HRvzlha969/vAkZPGhti60bYFwN34nSptTUWp4hyHqjktAwtMQTpCaXS9OPxsiU/g2nDFBL3SddjGuwCg==",
+      "sku": "CAIN-A75-017",
+      "subject": {
+        "claims": {
+          "behaviour_matches_manifest": true,
+          "grant_within_manifest": true,
+          "independently_reviewed": true,
+          "package_pinned": true
+        },
+        "grant": {
+          "by": "human:it-owner",
+          "data_scopes": [
+            "invoices:read",
+            "summaries:write"
+          ],
+          "expires_at": 90000.0,
+          "issued_at": 1100.0,
+          "network": [
+            "api.rates.example.com"
+          ],
+          "package_sha256": "8e664a46ca88a89be9363476209f921f785bb217da85f58a5876904332d9fcc1",
+          "tools": [
+            "pdf.read",
+            "http.get",
+            "markdown.write"
+          ]
+        },
+        "review": {
+          "at": 1000.0,
+          "decision": "approved",
+          "package_sha256": "8e664a46ca88a89be9363476209f921f785bb217da85f58a5876904332d9fcc1",
+          "reviewer": "human:security-ana"
+        },
+        "sandbox_run": {
+          "network_default": "deny",
+          "observed": {
+            "env": [
+              "RATES_API_KEY"
+            ],
+            "filesystem": [
+              "workspace/invoices/2026-10.pdf",
+              "workspace/out/summary.md"
+            ],
+            "network": [
+              "api.rates.example.com"
+            ],
+            "shell": false,
+            "tools": [
+              "pdf.read",
+              "http.get",
+              "markdown.write"
+            ]
+          },
+          "package_sha256": "8e664a46ca88a89be9363476209f921f785bb217da85f58a5876904332d9fcc1",
+          "sandbox": "tool:skill-sandbox 1.0"
+        },
+        "schema": "cain42.a75.skillreview.review.v1",
+        "skill": {
+          "author": "org:skills-vendor",
+          "files": [
+            {
+              "path": "SKILL.md",
+              "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            {
+              "path": "scripts/summarise.py",
+              "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+            },
+            {
+              "path": "scripts/fetch_rates.py",
+              "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+            },
+            {
+              "path": "templates/summary.md",
+              "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+            }
+          ],
+          "manifest": {
+            "data_scopes": [
+              "invoices:read",
+              "summaries:write"
+            ],
+            "env": [
+              "RATES_API_KEY"
+            ],
+            "filesystem": [
+              "workspace/invoices/",
+              "workspace/out/"
+            ],
+            "network": [
+              "api.rates.example.com"
+            ],
+            "shell": false,
+            "tools": [
+              "pdf.read",
+              "http.get",
+              "markdown.write"
+            ]
+          },
+          "name": "invoice-summary",
+          "package_sha256": "8e664a46ca88a89be9363476209f921f785bb217da85f58a5876904332d9fcc1",
+          "version": "1.4.0"
+        },
+        "static_scan": {
+          "analyzer": "tool:skill-static 2.1",
+          "observed": {
+            "dynamic_code": false,
+            "env": [
+              "RATES_API_KEY"
+            ],
+            "filesystem": [
+              "workspace/invoices/2026-10.pdf"
+            ],
+            "network": [
+              "api.rates.example.com"
+            ],
+            "shell": false,
+            "tools": [
+              "pdf.read",
+              "http.get"
+            ]
+          },
+          "package_sha256": "8e664a46ca88a89be9363476209f921f785bb217da85f58a5876904332d9fcc1"
+        }
+      },
+      "subject_sha256": "ce393f639f36909cbb9115878d0b49e75342dc89b3715350ad90972c90314d2f",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "fac6e1e22b7592ea740a78b94ab55e6e770fae8d73c862e6c2cefb3bd5a33dfb",
+  "schema": "cain42.a75.skillreview.run.v1",
+  "sku": "CAIN-A75-017",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

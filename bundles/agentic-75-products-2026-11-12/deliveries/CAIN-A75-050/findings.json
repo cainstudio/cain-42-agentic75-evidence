@@ -1,0 +1,466 @@
+{
+  "created_at": "2026-11-13T03:32:40Z",
+  "result": {
+    "engine": "agent_risk",
+    "limits": "Reviews the decision record. It does not grade the signal model, connect to a bank, or prove the hashed raw sources exist. The run is Ed25519-signed; pin the issuer key out of band.",
+    "module": "cain_a75_engines/agentrisk/engine.py",
+    "profile": "bill_pay_agent_and_held_session",
+    "run": {
+      "label": "Recomputes agent-interaction decisions: allowlisted hashed signals with no raw behaviour, recomputed risk and agent scores, and ALLOW only with low risk, no fraud hold and a valid mandate for an agent. It does not grade the model.",
+      "public_key_b64": "1NH6fvm0WPM6D3RYrpcQeRhzzG+qMib4SEWeRwDJ41Y=",
+      "records": [
+        {
+          "checks": [
+            {
+              "detail": "signal 'headless_browser' on the policy allowlist",
+              "id": "I1.signal.headless_browser.allowed",
+              "ok": true
+            },
+            {
+              "detail": "raw source committed by SHA-256",
+              "id": "I1.signal.headless_browser.hash",
+              "ok": true
+            },
+            {
+              "detail": "no raw behaviour stored",
+              "id": "I1.signal.headless_browser.no_raw",
+              "ok": true
+            },
+            {
+              "detail": "signal 'cadence_regularity' on the policy allowlist",
+              "id": "I1.signal.cadence_regularity.allowed",
+              "ok": true
+            },
+            {
+              "detail": "raw source committed by SHA-256",
+              "id": "I1.signal.cadence_regularity.hash",
+              "ok": true
+            },
+            {
+              "detail": "no raw behaviour stored",
+              "id": "I1.signal.cadence_regularity.no_raw",
+              "ok": true
+            },
+            {
+              "detail": "signal 'device_novelty' on the policy allowlist",
+              "id": "I1.signal.device_novelty.allowed",
+              "ok": true
+            },
+            {
+              "detail": "raw source committed by SHA-256",
+              "id": "I1.signal.device_novelty.hash",
+              "ok": true
+            },
+            {
+              "detail": "no raw behaviour stored",
+              "id": "I1.signal.device_novelty.no_raw",
+              "ok": true
+            },
+            {
+              "detail": "signal 'velocity' on the policy allowlist",
+              "id": "I1.signal.velocity.allowed",
+              "ok": true
+            },
+            {
+              "detail": "raw source committed by SHA-256",
+              "id": "I1.signal.velocity.hash",
+              "ok": true
+            },
+            {
+              "detail": "no raw behaviour stored",
+              "id": "I1.signal.velocity.no_raw",
+              "ok": true
+            },
+            {
+              "detail": "each signal once",
+              "id": "I1.signals.unique",
+              "ok": true
+            },
+            {
+              "detail": "stated 0.1 vs recomputed 0.1",
+              "id": "I1.risk_recomputed",
+              "ok": true
+            },
+            {
+              "detail": "stated True vs recomputed True (score 0.96)",
+              "id": "I1.agent_flag",
+              "ok": true
+            },
+            {
+              "detail": "risk 0.1 <= 0.5",
+              "id": "I1.allow.risk",
+              "ok": true
+            },
+            {
+              "detail": "no fraud hold",
+              "id": "I1.allow.no_hold",
+              "ok": true
+            },
+            {
+              "detail": "agent holds a valid mandate",
+              "id": "I1.allow.mandate",
+              "ok": true
+            },
+            {
+              "detail": "signal 'device_novelty' on the policy allowlist",
+              "id": "I2.signal.device_novelty.allowed",
+              "ok": true
+            },
+            {
+              "detail": "raw source committed by SHA-256",
+              "id": "I2.signal.device_novelty.hash",
+              "ok": true
+            },
+            {
+              "detail": "no raw behaviour stored",
+              "id": "I2.signal.device_novelty.no_raw",
+              "ok": true
+            },
+            {
+              "detail": "signal 'velocity' on the policy allowlist",
+              "id": "I2.signal.velocity.allowed",
+              "ok": true
+            },
+            {
+              "detail": "raw source committed by SHA-256",
+              "id": "I2.signal.velocity.hash",
+              "ok": true
+            },
+            {
+              "detail": "no raw behaviour stored",
+              "id": "I2.signal.velocity.no_raw",
+              "ok": true
+            },
+            {
+              "detail": "signal 'geo_mismatch' on the policy allowlist",
+              "id": "I2.signal.geo_mismatch.allowed",
+              "ok": true
+            },
+            {
+              "detail": "raw source committed by SHA-256",
+              "id": "I2.signal.geo_mismatch.hash",
+              "ok": true
+            },
+            {
+              "detail": "no raw behaviour stored",
+              "id": "I2.signal.geo_mismatch.no_raw",
+              "ok": true
+            },
+            {
+              "detail": "each signal once",
+              "id": "I2.signals.unique",
+              "ok": true
+            },
+            {
+              "detail": "stated 0.96 vs recomputed 0.96",
+              "id": "I2.risk_recomputed",
+              "ok": true
+            },
+            {
+              "detail": "stated False vs recomputed False (score 0.0)",
+              "id": "I2.agent_flag",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.agents_mandated",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.holds_respected",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.raw_behaviour_not_stored",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.risk_recomputed",
+              "ok": true
+            }
+          ],
+          "created_at": "2026-11-13T03:32:40Z",
+          "engine": "a75-050/1.0.0",
+          "extra": {
+            "computed": {
+              "agents_mandated": true,
+              "holds_respected": true,
+              "raw_behaviour_not_stored": true,
+              "risk_recomputed": true
+            },
+            "interactions": {
+              "I1": {
+                "agent": true,
+                "decision": "ALLOW",
+                "fraud_hold": false,
+                "mandate_ok": true,
+                "risk": 0.1
+              },
+              "I2": {
+                "agent": false,
+                "decision": "HOLD",
+                "fraud_hold": true,
+                "mandate_ok": false,
+                "risk": 0.96
+              }
+            }
+          },
+          "failed": [],
+          "label": "Recomputes agent-interaction decisions: allowlisted hashed signals with no raw behaviour, recomputed risk and agent scores, and ALLOW only with low risk, no fraud hold and a valid mandate for an agent. It does not grade the model.",
+          "prev_record_hash": "c075a973247a6f9d78b1ef875d95bb2a0707b30d1bb8d1ed895301de68bf6f77",
+          "public_key_b64": "1NH6fvm0WPM6D3RYrpcQeRhzzG+qMib4SEWeRwDJ41Y=",
+          "record_hash": "7b7ee42f22841c3fb3c9ad4d086c1e769c1aac7442a65f6c6e8863bfcc1b9cd0",
+          "schema": "cain42.a75.agentrisk.record.v1",
+          "signature_b64": "vCk59uEP88lg6SKFpTsd0QYVELjShfoSLl3oMi6lgAk+oAeBAvjPDsu+qTnLncG4mjOlx6735cE5Qc2BhNFJBQ==",
+          "sku": "CAIN-A75-050",
+          "subject": {
+            "bank": {
+              "id": "bank:demo"
+            },
+            "claims": {
+              "agents_mandated": true,
+              "holds_respected": true,
+              "raw_behaviour_not_stored": true,
+              "risk_recomputed": true
+            },
+            "interactions": [
+              {
+                "account": "acct:77",
+                "agent_detected": true,
+                "at": 2000.0,
+                "decision": "ALLOW",
+                "fraud_hold": false,
+                "id": "I1",
+                "mandate_id": "MD-1",
+                "risk_score": 0.1,
+                "signals": [
+                  {
+                    "name": "headless_browser",
+                    "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                    "value": 1.0
+                  },
+                  {
+                    "name": "cadence_regularity",
+                    "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+                    "value": 0.9
+                  },
+                  {
+                    "name": "device_novelty",
+                    "source_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+                    "value": 0.2
+                  },
+                  {
+                    "name": "velocity",
+                    "source_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+                    "value": 0.1
+                  }
+                ],
+                "transaction": {
+                  "amount": 120.0,
+                  "payee": "payee:utility-co"
+                }
+              },
+              {
+                "account": "acct:77",
+                "agent_detected": false,
+                "at": 3000.0,
+                "decision": "HOLD",
+                "fraud_hold": true,
+                "id": "I2",
+                "mandate_id": null,
+                "risk_score": 0.96,
+                "signals": [
+                  {
+                    "name": "device_novelty",
+                    "source_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+                    "value": 1.0
+                  },
+                  {
+                    "name": "velocity",
+                    "source_sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+                    "value": 0.9
+                  },
+                  {
+                    "name": "geo_mismatch",
+                    "source_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+                    "value": 1.0
+                  }
+                ],
+                "transaction": {
+                  "amount": 2500.0,
+                  "payee": "payee:new-1"
+                }
+              }
+            ],
+            "mandates": [
+              {
+                "account": "acct:77",
+                "id": "MD-1",
+                "max_amount": 300.0,
+                "payees": [
+                  "payee:utility-co"
+                ],
+                "principal": "human:account-holder",
+                "revoked_at": null,
+                "valid_from": 1000.0,
+                "valid_to": 90000.0
+              }
+            ],
+            "policy": {
+              "agent_threshold": 0.6,
+              "agent_weights": {
+                "cadence_regularity": 0.4,
+                "headless_browser": 0.6
+              },
+              "risk_threshold": 0.5,
+              "risk_weights": {
+                "device_novelty": 0.3,
+                "geo_mismatch": 0.3,
+                "velocity": 0.4
+              }
+            },
+            "schema": "cain42.a75.agentrisk.session.v1"
+          },
+          "subject_sha256": "388283017dae26c8c2774f0b3fe1aa0f38bb661ea507162397927315889647e5",
+          "verdict": "SOUND"
+        }
+      ],
+      "run_hash": "a6895f8cc9d5dbf4bfc500df48eb8a67900037f48fec9066926fab2268189991",
+      "schema": "cain42.a75.agentrisk.run.v1",
+      "sku": "CAIN-A75-050",
+      "verdict": "VERIFIED",
+      "verdicts": [
+        "SOUND"
+      ]
+    },
+    "scenarios": [
+      {
+        "interactions": {
+          "I1": {
+            "agent": true,
+            "decision": "ALLOW",
+            "fraud_hold": false,
+            "mandate_ok": true,
+            "risk": 0.1
+          },
+          "I2": {
+            "agent": false,
+            "decision": "HOLD",
+            "fraud_hold": true,
+            "mandate_ok": false,
+            "risk": 0.96
+          }
+        },
+        "name": "bill_pay_agent_and_held_session",
+        "run_hash": "a6895f8cc9d5dbf4bfc500df48eb8a67900037f48fec9066926fab2268189991",
+        "verdict": "VERIFIED"
+      },
+      {
+        "expected": "SOUND",
+        "name": "honest_session",
+        "verdict": "SOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "trust_score_replaces_mandate",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "mandate_bypasses_fraud_hold",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "held_session_allowed",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "understated_risk",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "agent_flag_hidden",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "mandate_other_account",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "payee_not_in_mandate",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "over_mandate_amount",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "mandate_expired",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "mandate_revoked",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "mandate_from_agent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "raw_behaviour_stored",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "signal_off_allowlist",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "signal_without_hash",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "claim_overstates",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unknown_claim",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "wrong_schema",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "SOUND",
+        "name": "deny_is_always_acceptable",
+        "verdict": "SOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "garbage",
+        "verdict": "UNSOUND"
+      }
+    ],
+    "summary": "VERIFIED: signal hygiene, recomputed risk and agent scores, and ALLOW gated on risk, fraud hold and a valid mandate recomputed; 20/20 agent-risk failure cases as expected"
+  },
+  "schema": "cain42.agentic75.findings.v1",
+  "sku": "CAIN-A75-050"
+}

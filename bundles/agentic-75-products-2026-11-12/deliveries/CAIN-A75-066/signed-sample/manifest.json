@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "ecfe4c29a432364173ad95c61bee80556b07a43f33f3f0af0a463104d8b69d5e",
+    "report.md": "cc4d3d574e52d8fa5b87db23b321a61a28250d21b0524011cbc15c08938cc85e",
+    "run.json": "10e6e323ccb326f991387d0d86b6dee131593d4e9aff080581eae15233d209f4",
+    "verify_offline.py": "08e4e333a252ad5410b416f440c80762110ab813980f5ff29200b2656c1eb9b5"
+  },
+  "schema": "cain42.a75.errand.bundle.v1",
+  "sku": "CAIN-A75-066",
+  "verify": "python3 verify_offline.py run.json --pinned-key MJPugC9lfrmUpXPjjWPm+DWGNiJvwKRP/qWSb8Yigu4="
+}

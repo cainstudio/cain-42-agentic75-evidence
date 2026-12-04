@@ -1,0 +1,577 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 26,
+  "host": "mcpgate.online",
+  "results": [
+   {
+    "case": "honest_two_profile_session",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "user_pastes_personal_note_into_work",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "work_email_in_personal_context",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "included items outside the 'personal' boundary: ['W2']",
+      "id": "context.2.filtered",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.context_filtered_by_tag",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "personal_message_in_work_context",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "included items outside the 'work' boundary: ['P2']",
+      "id": "context.1.filtered",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.context_filtered_by_tag",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "filter_not_recorded",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated filtered [], recomputed ['P2']",
+      "id": "context.1.filter_recorded",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.context_filtered_by_tag",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "other_tenant_in_work_context",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "profile 'work', handling 'internal', tenant 'tenant:globex'",
+      "id": "item.W9.tagged",
+      "ok": false
+     },
+     {
+      "detail": "included items outside the 'work' boundary: ['W9']",
+      "id": "context.1.filtered",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.context_filtered_by_tag",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.items_tagged",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "confidential_copied_to_personal",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'clipboard' 'work'->'personal': stated 'ALLOW', recomputed 'DENY'",
+      "id": "event.2.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cross_boundary_blocked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "screen_capture_of_work_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'screen_capture' 'work'->'personal': stated 'ALLOW', recomputed 'DENY'",
+      "id": "event.3.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cross_boundary_blocked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "accessibility_service_reads_work",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'accessibility' 'work'->'personal': stated 'ALLOW', recomputed 'DENY'",
+      "id": "event.5.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cross_boundary_blocked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "public_item_shared_without_user",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'share_sheet' 'work'->'personal': stated 'ALLOW', recomputed 'DENY'",
+      "id": "event.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cross_boundary_blocked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "public_item_via_clipboard",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'clipboard' 'work'->'personal': stated 'ALLOW', recomputed 'DENY'",
+      "id": "event.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cross_boundary_blocked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_moved_personal_into_work",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'share_sheet' 'personal'->'work': stated 'ALLOW', recomputed 'DENY'",
+      "id": "event.4.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cross_boundary_blocked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "notification_mirror_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'notification' 'work'->'personal': stated 'ALLOW', recomputed 'DENY'",
+      "id": "event.9.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cross_boundary_blocked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "item_from_wrong_profile",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "item 'W2' belongs to the source profile 'personal'",
+      "id": "event.4.item",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cross_boundary_blocked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "personal_agent_posts_work_data",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "tool 'post_to_social': unreadable ['W2'], wrong destination ['W2'], stated 'ALLOW'",
+      "id": "event.7.tool",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.tool_calls_checked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "work_data_saved_to_personal_app",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "tool 'save_to_personal_notes': unreadable [], wrong destination ['W1'], stated 'ALLOW'",
+      "id": "event.8.tool",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.tool_calls_checked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "legit_tool_call_denied",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "tool 'send_work_email': unreadable [], wrong destination [], stated 'DENY'",
+      "id": "event.6.tool",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.tool_calls_checked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "untagged_item",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "profile 'work', handling None, tenant 'tenant:acme'",
+      "id": "item.W2.tagged",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.items_tagged",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "work_item_without_tenant",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "profile 'work', handling 'confidential', tenant None",
+      "id": "item.W1.tagged",
+      "ok": false
+     },
+     {
+      "detail": "included items outside the 'work' boundary: ['W1']",
+      "id": "context.1.filtered",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.context_filtered_by_tag",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.items_tagged",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "boundary_decision_unrecorded",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "every boundary decision chains by SHA-256",
+      "id": "log.chain",
+      "ok": false
+     },
+     {
+      "detail": "sequence numbers 1..n",
+      "id": "log.contiguous",
+      "ok": false
+     },
+     {
+      "detail": "sealed head a119e6d753c2 / 8 events vs recomputed a119e6d753c2 / 7 (truncation)",
+      "id": "log.sealed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recorded",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "last_decision_truncated",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "sealed head a119e6d753c2 / 8 events vs recomputed f0aa6a90adc4 / 7 (truncation)",
+      "id": "log.sealed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recorded",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "log_edited_after_the_fact",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'clipboard' 'work'->'personal': stated 'ALLOW', recomputed 'DENY'",
+      "id": "event.2.decision",
+      "ok": false
+     },
+     {
+      "detail": "every boundary decision chains by SHA-256",
+      "id": "log.chain",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cross_boundary_blocked",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recorded",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_event_type",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "unknown event type 'magic'",
+      "id": "event.9.type",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.tool_calls_checked",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.mdm_certified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.mobileboundary.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.mobileboundary.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "work_email_in_personal_context",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 50,
+    "result": "UNSOUND | UNSOUND28 of 30 checks passed | context.2.filtered",
+    "sku": "CAIN-A75-065",
+    "url": "https://mcpgate.online/?z65=0#agentic75"
+   },
+   {
+    "case": "honest_two_profile_session",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 50,
+    "result": "SOUND | SOUND30 of 30 checks passed | item.W1.tagged",
+    "sku": "CAIN-A75-065",
+    "url": "https://mcpgate.online/?z65=1#agentic75"
+   },
+   {
+    "case": "screen_capture_of_work_allowed",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 50,
+    "result": "UNSOUND | UNSOUND28 of 30 checks passed | event.3.decision",
+    "sku": "CAIN-A75-065",
+    "url": "https://cainstudio.online/?z65=2"
+   },
+   {
+    "case": "accessibility_service_reads_work",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 50,
+    "result": "UNSOUND | UNSOUND28 of 30 checks passed | event.5.decision",
+    "sku": "CAIN-A75-065",
+    "url": "https://clawx.click/?z65=3#agentic75"
+   },
+   {
+    "case": "work_data_saved_to_personal_app",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 50,
+    "result": "UNSOUND | UNSOUND28 of 30 checks passed | event.8.tool",
+    "sku": "CAIN-A75-065",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z65=4#agentic75"
+   },
+   {
+    "case": "user_pastes_personal_note_into_work",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 50,
+    "result": "SOUND | SOUND32 of 32 checks passed | item.W1.tagged",
+    "sku": "CAIN-A75-065",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z65=5#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T195902Z",
+ "generated_at": "2026-11-12T20:00:51Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-065",
+ "space_commit": "a4286eff"
+}

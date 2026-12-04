@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 10736,
+      "sha256": "cfbb710f80bf0f4e9e7135855d995b1fc961ecc82b4703ecf56da16b8c449897"
+    },
+    "report.md": {
+      "bytes": 1974,
+      "sha256": "6d18833a87c1ce3c1d98fe3eaaab8fb0b8a2256141f68637e70d6b223699976c"
+    }
+  },
+  "created_at": "2026-11-13T03:32:38Z",
+  "engine": "failure_fix",
+  "engine_module": "cain_a75_engines/failurefix/engine.py",
+  "name": "Failure-Driven Improvement Audit",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-010",
+  "status": "DELIVERABLE"
+}

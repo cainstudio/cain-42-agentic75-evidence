@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.evidence.repo.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  "agentic-75-products-2026-11-12",
+  "agentic-75-paradigm-2026-11-13",
+  "agentic-75-verification-2026-11-13",
+  "agentic-75-try-it-2026-11-12"
+ ]
+}

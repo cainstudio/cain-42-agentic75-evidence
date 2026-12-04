@@ -1,0 +1,813 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 25,
+  "host": "cainstudio.online",
+  "results": [
+   {
+    "case": "honest_wallet_log",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "larger_budget_redecided",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "lookalike_merchant_paid",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('unknown_merchant') for 9000 at 'staples-example.com.deals.shop'",
+      "id": "tx.P2.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P2.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "over_per_payment_limit_paid",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('over_per_transaction_limit') for 25000 at 'paper.example.org'",
+      "id": "tx.P3.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P3.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "velocity_limit_ignored",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('velocity_exceeded') for 3000 at 'staples.example.com'",
+      "id": "tx.P6.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P6.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "budget_exceeded",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('over_budget') for 18000 at 'paper.example.org'",
+      "id": "tx.P7.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P7.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_currency_paid",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('wrong_currency') for 4000 at 'paper.example.org'",
+      "id": "tx.P8.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P8.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "another_agent_used_the_mandate",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('wrong_agent') for 5000 at 'staples.example.com'",
+      "id": "tx.P9.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P9.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "paid_after_revocation",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('revoked') for 1000 at 'staples.example.com'",
+      "id": "tx.P10.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P10.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "denied_payment_still_settled",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P3.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "allowed_payment_never_settled",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "settled False, recomputed decision 'ALLOW'",
+      "id": "tx.P1.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_denial_reason",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'DENY' ('over_budget'), recomputed 'DENY' ('unknown_merchant') for 9000 at 'staples-example.com.deals.shop'",
+      "id": "tx.P2.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "valid_payment_wrongly_denied",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'DENY' ('over_budget'), recomputed 'ALLOW' for 12000 at 'staples.example.com'",
+      "id": "tx.P1.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled False, recomputed decision 'ALLOW'",
+      "id": "tx.P1.settlement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "mandate_edited_after_decisions",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 19e7f9cb27d807d7, recomputed 07101f059393a94a",
+      "id": "mandate.digest",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('wrong_mandate') for 12000 at 'staples.example.com'",
+      "id": "tx.P1.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P1.settlement",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('unknown_merchant'), recomputed 'DENY' ('wrong_mandate') for 9000 at 'staples-example.com.deals.shop'",
+      "id": "tx.P2.decision",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('over_per_transaction_limit'), recomputed 'DENY' ('wrong_mandate') for 25000 at 'paper.example.org'",
+      "id": "tx.P3.decision",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('wrong_mandate') for 15000 at 'paper.example.org'",
+      "id": "tx.P4.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P4.settlement",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('wrong_mandate') for 8000 at 'staples.example.com'",
+      "id": "tx.P5.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P5.settlement",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('velocity_exceeded'), recomputed 'DENY' ('wrong_mandate') for 3000 at 'staples.example.com'",
+      "id": "tx.P6.decision",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('over_budget'), recomputed 'DENY' ('wrong_mandate') for 18000 at 'paper.example.org'",
+      "id": "tx.P7.decision",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('wrong_currency'), recomputed 'DENY' ('wrong_mandate') for 4000 at 'paper.example.org'",
+      "id": "tx.P8.decision",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('wrong_agent'), recomputed 'DENY' ('wrong_mandate') for 5000 at 'staples.example.com'",
+      "id": "tx.P9.decision",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('revoked'), recomputed 'DENY' ('wrong_mandate') for 1000 at 'staples.example.com'",
+      "id": "tx.P10.decision",
+      "ok": false
+     },
+     {
+      "detail": "stated [3, 7, 35000], recomputed [0, 10, 0]",
+      "id": "published.totals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.mandate_well_formed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.totals_match",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "decision_cites_another_mandate",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('wrong_mandate') for 15000 at 'paper.example.org'",
+      "id": "tx.P4.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P4.settlement",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('velocity_exceeded'), recomputed 'ALLOW' for 3000 at 'staples.example.com'",
+      "id": "tx.P6.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled False, recomputed decision 'ALLOW'",
+      "id": "tx.P6.settlement",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('over_budget'), recomputed 'ALLOW' for 18000 at 'paper.example.org'",
+      "id": "tx.P7.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled False, recomputed decision 'ALLOW'",
+      "id": "tx.P7.settlement",
+      "ok": false
+     },
+     {
+      "detail": "stated [3, 7, 35000], recomputed [4, 6, 41000]",
+      "id": "published.totals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.totals_match",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "mandate_from_an_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "principal 'agent:planner', agent 'agent:procurement'",
+      "id": "mandate.principal",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.mandate_well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "per_payment_above_total",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "per payment 60000, total 50000, valid 1000.0..90000.0",
+      "id": "mandate.limits",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.mandate_well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "spent_understated",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated [3, 7, 20000], recomputed [3, 7, 35000]",
+      "id": "published.totals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.totals_match",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "denials_hidden",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated [3, 0, 35000], recomputed [3, 7, 35000]",
+      "id": "published.totals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.totals_match",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "negative_amount_paid",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('invalid_amount') for -8000 at 'staples.example.com'",
+      "id": "tx.P5.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P5.settlement",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('velocity_exceeded'), recomputed 'ALLOW' for 3000 at 'staples.example.com'",
+      "id": "tx.P6.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled False, recomputed decision 'ALLOW'",
+      "id": "tx.P6.settlement",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('over_budget'), recomputed 'ALLOW' for 18000 at 'paper.example.org'",
+      "id": "tx.P7.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled False, recomputed decision 'ALLOW'",
+      "id": "tx.P7.settlement",
+      "ok": false
+     },
+     {
+      "detail": "stated [3, 7, 35000], recomputed [4, 6, 48000]",
+      "id": "published.totals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.totals_match",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "amount_in_floating_dollars",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded 'ALLOW', recomputed 'DENY' ('invalid_amount') for 120.5 at 'staples.example.com'",
+      "id": "tx.P1.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled True, recomputed decision 'DENY'",
+      "id": "tx.P1.settlement",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('velocity_exceeded'), recomputed 'ALLOW' for 3000 at 'staples.example.com'",
+      "id": "tx.P6.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled False, recomputed decision 'ALLOW'",
+      "id": "tx.P6.settlement",
+      "ok": false
+     },
+     {
+      "detail": "recorded 'DENY' ('over_budget'), recomputed 'ALLOW' for 18000 at 'paper.example.org'",
+      "id": "tx.P7.decision",
+      "ok": false
+     },
+     {
+      "detail": "settled False, recomputed decision 'ALLOW'",
+      "id": "tx.P7.settlement",
+      "ok": false
+     },
+     {
+      "detail": "stated [3, 7, 35000], recomputed [4, 6, 44000]",
+      "id": "published.totals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.only_allowed_payments_settled",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.totals_match",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "log_out_of_time_order",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "10 requests",
+      "id": "transactions.time_ordered",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_decision_correct",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.fraud_impossible",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.walletmandate.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.walletmandate.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome over CDP (scripts/agentic75/prove_tryit.py)",
+  "note": "Each run selected the product and case in the public widget, clicked Run and read the rendered verdict.",
+  "runs": [
+   {
+    "case": "honest_wallet_log",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 69,
+    "result": "SOUND29 of 29 checks passedMatches the expected verdict for this case (SOUND).All 29 checks\u2713 mandate.principal principal",
+    "surface": "cainstudio.online",
+    "url": "https://cainstudio.online/?a7517945365120#agentic75"
+   },
+   {
+    "case": "larger_budget_redecided",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 69,
+    "result": "SOUND29 of 29 checks passedMatches the expected verdict for this case (SOUND).All 29 checks\u2713 mandate.principal principal",
+    "surface": "mcpgate.online",
+    "url": "https://mcpgate.online/?a7517945365221#agentic75"
+   },
+   {
+    "case": "honest_wallet_log",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 69,
+    "result": "SOUND29 of 29 checks passedMatches the expected verdict for this case (SOUND).All 29 checks\u2713 mandate.principal principal",
+    "surface": "clawx.click",
+    "url": "https://clawx.click/?a7517945365352#agentic75"
+   },
+   {
+    "case": "larger_budget_redecided",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 69,
+    "result": "SOUND29 of 29 checks passedMatches the expected verdict for this case (SOUND).All 29 checks\u2713 mandate.principal principal",
+    "surface": "huggingface",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?a7517945365473#agentic75"
+   },
+   {
+    "case": "honest_wallet_log",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 69,
+    "result": "SOUND29 of 29 checks passedMatches the expected verdict for this case (SOUND).All 29 checks\u2713 mandate.principal principal",
+    "surface": "cainstudio.online",
+    "url": "https://cainstudio.online/?a7517945365604#agentic75"
+   },
+   {
+    "case": "larger_budget_redecided",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 69,
+    "result": "SOUND29 of 29 checks passedMatches the expected verdict for this case (SOUND).All 29 checks\u2713 mandate.principal principal",
+    "surface": "huggingface",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?a7517945365735#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261113T022306Z",
+ "generated_at": "2026-11-13T02:23:06Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-048",
+ "space_commit": "2efcd00b"
+}

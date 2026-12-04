@@ -1,0 +1,210 @@
+{
+  "label": "Recomputes an autonomous R&D change claim: diff and authority binding, preregistration, CI-clearing gain, a test that failed then passes, regressions, held-out evidence and claim honesty. It does not re-run the experiment or the code.",
+  "public_key_b64": "UuwlUy36flMvwAXAkmsNwprs1LullQjv/4CVuce90ag=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "the diff hash covers exactly these files",
+          "id": "binding.diff_hash",
+          "ok": true
+        },
+        {
+          "detail": "linked 'exp-2026-11-09-parser'",
+          "id": "binding.experiment_linked",
+          "ok": true
+        },
+        {
+          "detail": "the built artifact is named by hash",
+          "id": "binding.artifact_hash",
+          "ok": true
+        },
+        {
+          "detail": "named principal",
+          "id": "authority.principal",
+          "ok": true
+        },
+        {
+          "detail": "scope ['change', 'experiment']",
+          "id": "authority.scope",
+          "ok": true
+        },
+        {
+          "detail": "expires 2000.0 > now 1000.0",
+          "id": "authority.not_expired",
+          "ok": true
+        },
+        {
+          "detail": "the hypothesis and metric were fixed before the run",
+          "id": "experiment.preregistered",
+          "ok": true
+        },
+        {
+          "detail": "30 >= 30",
+          "id": "experiment.trials",
+          "ok": true
+        },
+        {
+          "detail": "seed 7",
+          "id": "experiment.seed",
+          "ok": true
+        },
+        {
+          "detail": "direction 'higher_better'",
+          "id": "experiment.direction",
+          "ok": true
+        },
+        {
+          "detail": "gain 0.09 > 95% CI 0.02",
+          "id": "experiment.clears_ci",
+          "ok": true
+        },
+        {
+          "detail": "metric 'heldout_accuracy'",
+          "id": "experiment.metric_matches",
+          "ok": true
+        },
+        {
+          "detail": "failed then passed: ['test_parser_roundtrip']",
+          "id": "tests.one_fix_demonstrated",
+          "ok": true
+        },
+        {
+          "detail": "passed then failed: []",
+          "id": "tests.no_regression",
+          "ok": true
+        },
+        {
+          "detail": "result 'pass'",
+          "id": "held_out.present",
+          "ok": true
+        },
+        {
+          "detail": "held-out was not used to pick the change",
+          "id": "held_out.not_used_for_selection",
+          "ok": true
+        },
+        {
+          "detail": "the held-out check passes",
+          "id": "held_out.passed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.held_out_passed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.improves_metric",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.no_regression",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.tests_pass",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:42Z",
+      "engine": "a75-009/1.0.0",
+      "extra": {
+        "ci95": 0.02,
+        "computed": {
+          "held_out_passed": true,
+          "improves_metric": true,
+          "no_regression": true,
+          "tests_pass": true
+        },
+        "fixed_tests": [
+          "test_parser_roundtrip"
+        ],
+        "gain": 0.09,
+        "regressed_tests": []
+      },
+      "failed": [],
+      "label": "Recomputes an autonomous R&D change claim: diff and authority binding, preregistration, CI-clearing gain, a test that failed then passes, regressions, held-out evidence and claim honesty. It does not re-run the experiment or the code.",
+      "prev_record_hash": "9c13847d31287273122ecfae44179078476d6bb67d2961038e5d408afefa3c31",
+      "public_key_b64": "UuwlUy36flMvwAXAkmsNwprs1LullQjv/4CVuce90ag=",
+      "record_hash": "c722bbb0d4973d65dc90da287b4b68e0f8a4047ef38bcc78921582b8616cea77",
+      "schema": "cain42.a75.rnd.record.v1",
+      "signature_b64": "dzmhRpp1vR6A8C4FpJn9jm+D+94iFPmqKK3MFxdmw/Ww6LOZoFCoqxtyfoeFbbShD5w1u8LCnjLl0oB3oTqvDw==",
+      "sku": "CAIN-A75-009",
+      "subject": {
+        "authority": {
+          "expires_at": 2000.0,
+          "now": 1000.0,
+          "principal": "agent:rnd-loop",
+          "scope": [
+            "change",
+            "experiment"
+          ]
+        },
+        "change": {
+          "artifact_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "diff_sha256": "8d8bf13a3b6725e517b757487ae59448385108d3b6245fb0e2a0873677733569",
+          "experiment_id": "exp-2026-11-09-parser",
+          "files": [
+            {
+              "after_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+              "before_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "path": "src/parser.py"
+            }
+          ],
+          "id": "change-parser-roundtrip",
+          "rationale": "Fix the parser dropping the final token on round-trip."
+        },
+        "claims": {
+          "held_out_passed": true,
+          "improves_metric": true,
+          "no_regression": true,
+          "tests_pass": true
+        },
+        "experiment": {
+          "baseline_value": 0.72,
+          "candidate_value": 0.81,
+          "ci95": 0.02,
+          "direction": "higher_better",
+          "hypothesis": "Round-trip preserves every token.",
+          "id": "exp-2026-11-09-parser",
+          "metric": "heldout_accuracy",
+          "min_trials": 30,
+          "preregistered": true,
+          "seed": 7,
+          "trials": 30
+        },
+        "held_out": {
+          "name": "heldout-corpus-v3",
+          "result": "pass",
+          "used_for_selection": false
+        },
+        "schema": "cain42.a75.rnd.change.v1",
+        "tests": [
+          {
+            "after": "pass",
+            "before": "fail",
+            "name": "test_parser_roundtrip"
+          },
+          {
+            "after": "pass",
+            "before": "pass",
+            "name": "test_cli_help"
+          }
+        ]
+      },
+      "subject_sha256": "307fd0b1baf02784b42c35fd1096aba35114a55b4260b441da31c1bd2ac94b82",
+      "verdict": "ACCEPT"
+    }
+  ],
+  "run_hash": "f81e7e59687e422d827dc2e18e53761b4259c9690c8213ebc733e13c919d92b7",
+  "schema": "cain42.a75.rnd.run.v1",
+  "sku": "CAIN-A75-009",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "ACCEPT"
+  ]
+}

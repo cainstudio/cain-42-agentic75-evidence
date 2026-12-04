@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 9908,
+      "sha256": "8f688809040e3b6d2d182bdb4310dd09698941c1665e22b8053682a1ec822713"
+    },
+    "report.md": {
+      "bytes": 1977,
+      "sha256": "b46c82e1293eeba8a98ee8b39302bb10ac62bf9707306392f98d989eb9767dbe"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "realtime_gate",
+  "engine_module": "cain_a75_engines/realtimegate/engine.py",
+  "name": "Real-Time Agent Gate Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-035",
+  "status": "DELIVERABLE"
+}

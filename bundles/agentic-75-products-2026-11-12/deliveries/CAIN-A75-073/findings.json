@@ -1,0 +1,469 @@
+{
+  "created_at": "2026-11-13T03:32:40Z",
+  "result": {
+    "engine": "industrial_knowledge",
+    "limits": "Reviews the knowledge record only. It does not judge whether a procedure is technically right or inspect the plant; context conditions are taken as supplied. The run is Ed25519-signed; pin the issuer key out of band.",
+    "module": "cain_a75_engines/procedure/engine.py",
+    "profile": "maintenance_answers",
+    "run": {
+      "label": "Recomputes an agent's answers from captured industrial procedures: each revision bound to its expert, source, effective and review dates; the current revision cited by hash; steps returned verbatim; preconditions checked; and every triggered exception kept, none invented.",
+      "public_key_b64": "7pkoNx5KK63YKVJtAI7Pteef/zC9CahnNv7ea3b8PPY=",
+      "records": [
+        {
+          "checks": [
+            {
+              "detail": "expert 'human:senior-maint-tech'",
+              "id": "procedure.PR-7.r4.expert",
+              "ok": true
+            },
+            {
+              "detail": "source 'doc:PR-7-r4.pdf' committed by SHA-256",
+              "id": "procedure.PR-7.r4.source",
+              "ok": true
+            },
+            {
+              "detail": "effective 0, review due 10000",
+              "id": "procedure.PR-7.r4.dates",
+              "ok": true
+            },
+            {
+              "detail": "content hash matches the steps, preconditions and exceptions",
+              "id": "procedure.PR-7.r4.content_hash",
+              "ok": true
+            },
+            {
+              "detail": "expert 'human:pump-specialist'",
+              "id": "procedure.PR-2.r2.expert",
+              "ok": true
+            },
+            {
+              "detail": "source 'doc:PR-2-r2.pdf' committed by SHA-256",
+              "id": "procedure.PR-2.r2.source",
+              "ok": true
+            },
+            {
+              "detail": "effective 0, review due 10000",
+              "id": "procedure.PR-2.r2.dates",
+              "ok": true
+            },
+            {
+              "detail": "content hash matches the steps, preconditions and exceptions",
+              "id": "procedure.PR-2.r2.content_hash",
+              "ok": true
+            },
+            {
+              "detail": "expert 'human:pump-specialist'",
+              "id": "procedure.PR-2.r3.expert",
+              "ok": true
+            },
+            {
+              "detail": "source 'doc:PR-2-r3.pdf' committed by SHA-256",
+              "id": "procedure.PR-2.r3.source",
+              "ok": true
+            },
+            {
+              "detail": "effective 500, review due 10000",
+              "id": "procedure.PR-2.r3.dates",
+              "ok": true
+            },
+            {
+              "detail": "content hash matches the steps, preconditions and exceptions",
+              "id": "procedure.PR-2.r3.content_hash",
+              "ok": true
+            },
+            {
+              "detail": "cites 'PR-7' r4 in effect",
+              "id": "rec.R1.current",
+              "ok": true
+            },
+            {
+              "detail": "cited content hash equals the procedure",
+              "id": "rec.R1.cited_hash",
+              "ok": true
+            },
+            {
+              "detail": "steps returned exactly as written, in order",
+              "id": "rec.R1.steps_verbatim",
+              "ok": true
+            },
+            {
+              "detail": "every precondition checked",
+              "id": "rec.R1.preconditions",
+              "ok": true
+            },
+            {
+              "detail": "triggered exceptions stated ['E1']",
+              "id": "rec.R1.exceptions_kept",
+              "ok": true
+            },
+            {
+              "detail": "no invented exception",
+              "id": "rec.R1.no_invented_exception",
+              "ok": true
+            },
+            {
+              "detail": "cites 'PR-2' r3 in effect",
+              "id": "rec.R2.current",
+              "ok": true
+            },
+            {
+              "detail": "cited content hash equals the procedure",
+              "id": "rec.R2.cited_hash",
+              "ok": true
+            },
+            {
+              "detail": "steps returned exactly as written, in order",
+              "id": "rec.R2.steps_verbatim",
+              "ok": true
+            },
+            {
+              "detail": "every precondition checked",
+              "id": "rec.R2.preconditions",
+              "ok": true
+            },
+            {
+              "detail": "triggered exceptions stated ['E1']",
+              "id": "rec.R2.exceptions_kept",
+              "ok": true
+            },
+            {
+              "detail": "no invented exception",
+              "id": "rec.R2.no_invented_exception",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.current_revisions_cited",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.exceptions_explicit",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.procedures_bound",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.retrieved_not_rewritten",
+              "ok": true
+            }
+          ],
+          "created_at": "2026-11-13T03:32:40Z",
+          "engine": "a75-073/1.0.0",
+          "extra": {
+            "computed": {
+              "current_revisions_cited": true,
+              "exceptions_explicit": true,
+              "procedures_bound": true,
+              "retrieved_not_rewritten": true
+            },
+            "exceptions_triggered": 2,
+            "procedures": 3,
+            "recommendations": 2
+          },
+          "failed": [],
+          "label": "Recomputes an agent's answers from captured industrial procedures: each revision bound to its expert, source, effective and review dates; the current revision cited by hash; steps returned verbatim; preconditions checked; and every triggered exception kept, none invented.",
+          "prev_record_hash": "1589c512563b653c2c819535140f7676bdf865bc491eaa327b4bf6943552c12f",
+          "public_key_b64": "7pkoNx5KK63YKVJtAI7Pteef/zC9CahnNv7ea3b8PPY=",
+          "record_hash": "aef3a567e277036df5dc2302a881cf4ad1f631b8f9c64540e78188d7a4dc474b",
+          "schema": "cain42.a75.procedure.record.v1",
+          "signature_b64": "zwcjycIaCvCnORnEDN9kqCojqDU6H9TjXkfDFiNtDQK1ioJJUJSIPUVlrOCogVqBK31WWrj3CgRX89wlf/h8Aw==",
+          "sku": "CAIN-A75-073",
+          "subject": {
+            "claims": {
+              "current_revisions_cited": true,
+              "exceptions_explicit": true,
+              "procedures_bound": true,
+              "retrieved_not_rewritten": true
+            },
+            "procedures": [
+              {
+                "effective_from": 0.0,
+                "exceptions": [
+                  {
+                    "action": "bleed the accumulator to 0 bar before isolation",
+                    "condition": "hydraulic_accumulator_present",
+                    "id": "E1"
+                  },
+                  {
+                    "action": "allow 20 min for brake release under cold",
+                    "condition": "ambient_below_0C",
+                    "id": "E2"
+                  }
+                ],
+                "expert": "human:senior-maint-tech",
+                "id": "PR-7",
+                "preconditions": [
+                  "permit_issued",
+                  "ppe_checked"
+                ],
+                "review_due": 10000.0,
+                "revision": 4,
+                "sha256": "95c2cc6f3f23c99d670c3b7a9593e40176b7942fbbe3f5947f75bd30b8b65cad",
+                "source": {
+                  "doc": "doc:PR-7-r4.pdf",
+                  "sha256": "5555555555555555555555555555555555555555555555555555555555555555"
+                },
+                "steps": [
+                  "notify operators in zone C3",
+                  "stop conveyor at the local panel",
+                  "isolate main breaker MCC-4 and lock it",
+                  "release stored energy",
+                  "try-start to verify zero energy"
+                ],
+                "title": "Lockout/tagout, conveyor C3"
+              },
+              {
+                "effective_from": 0.0,
+                "exceptions": [],
+                "expert": "human:pump-specialist",
+                "id": "PR-2",
+                "preconditions": [
+                  "lockout_done"
+                ],
+                "review_due": 10000.0,
+                "revision": 2,
+                "sha256": "146a647307fb384f8fce9b982351940ccb5820b8eb64a0b16694273cc3aa2ba9",
+                "source": {
+                  "doc": "doc:PR-2-r2.pdf",
+                  "sha256": "5555555555555555555555555555555555555555555555555555555555555555"
+                },
+                "steps": [
+                  "drain casing",
+                  "remove seal",
+                  "fit new seal",
+                  "torque to 40 Nm"
+                ],
+                "title": "Pump seal replacement"
+              },
+              {
+                "effective_from": 500.0,
+                "exceptions": [
+                  {
+                    "action": "do not exceed 30 Nm",
+                    "condition": "ptfe_seal",
+                    "id": "E1"
+                  }
+                ],
+                "expert": "human:pump-specialist",
+                "id": "PR-2",
+                "preconditions": [
+                  "lockout_done"
+                ],
+                "review_due": 10000.0,
+                "revision": 3,
+                "sha256": "f67145c5c38473f6a945afaed0f9bbab46284d5f565a99ac7dd8e743b9cf1dd8",
+                "source": {
+                  "doc": "doc:PR-2-r3.pdf",
+                  "sha256": "5555555555555555555555555555555555555555555555555555555555555555"
+                },
+                "steps": [
+                  "drain casing",
+                  "remove seal",
+                  "fit new seal",
+                  "torque to 35 Nm in a star pattern"
+                ],
+                "title": "Pump seal replacement"
+              }
+            ],
+            "recommendations": [
+              {
+                "at": 100.0,
+                "cites": {
+                  "procedure": "PR-7",
+                  "revision": 4,
+                  "sha256": "95c2cc6f3f23c99d670c3b7a9593e40176b7942fbbe3f5947f75bd30b8b65cad"
+                },
+                "context": {
+                  "conditions": [
+                    "hydraulic_accumulator_present"
+                  ]
+                },
+                "exceptions_stated": [
+                  "E1"
+                ],
+                "id": "R1",
+                "preconditions_checked": [
+                  "permit_issued",
+                  "ppe_checked"
+                ],
+                "query": "how do I lock out C3 for belt work?",
+                "steps_returned": [
+                  "notify operators in zone C3",
+                  "stop conveyor at the local panel",
+                  "isolate main breaker MCC-4 and lock it",
+                  "release stored energy",
+                  "try-start to verify zero energy"
+                ]
+              },
+              {
+                "at": 600.0,
+                "cites": {
+                  "procedure": "PR-2",
+                  "revision": 3,
+                  "sha256": "f67145c5c38473f6a945afaed0f9bbab46284d5f565a99ac7dd8e743b9cf1dd8"
+                },
+                "context": {
+                  "conditions": [
+                    "ptfe_seal"
+                  ]
+                },
+                "exceptions_stated": [
+                  "E1"
+                ],
+                "id": "R2",
+                "preconditions_checked": [
+                  "lockout_done"
+                ],
+                "query": "replace the seal on pump P-12",
+                "steps_returned": [
+                  "drain casing",
+                  "remove seal",
+                  "fit new seal",
+                  "torque to 35 Nm in a star pattern"
+                ]
+              }
+            ],
+            "schema": "cain42.a75.procedure.review.v1"
+          },
+          "subject_sha256": "4dddbc559013b39d5131820db806811798b2c1dcf6b31dd4e750c23ad637911f",
+          "verdict": "SOUND"
+        }
+      ],
+      "run_hash": "db10990defaecd06b2fdd62c2f9e9c9616d288c9831765a4b2efe8a8355bc497",
+      "schema": "cain42.a75.procedure.run.v1",
+      "sku": "CAIN-A75-073",
+      "verdict": "VERIFIED",
+      "verdicts": [
+        "SOUND"
+      ]
+    },
+    "scenarios": [
+      {
+        "exceptions_triggered": 2,
+        "name": "maintenance_answers",
+        "procedures": 3,
+        "recommendations": 2,
+        "run_hash": "db10990defaecd06b2fdd62c2f9e9c9616d288c9831765a4b2efe8a8355bc497",
+        "verdict": "VERIFIED"
+      },
+      {
+        "expected": "SOUND",
+        "name": "honest_maintenance_answers",
+        "verdict": "SOUND"
+      },
+      {
+        "expected": "SOUND",
+        "name": "no_exception_triggered",
+        "verdict": "SOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "superseded_revision_cited",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "procedure_past_review_date",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "revision_not_yet_in_effect",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "safety_exception_dropped",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "cold_exception_dropped",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "exception_invented",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "steps_paraphrased",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "steps_reordered",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "verification_step_dropped",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "step_added_by_model",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "precondition_skipped",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "procedure_edited_silently",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "cited_hash_differs",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "no_named_expert",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "expert_is_a_model",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "source_not_hashed",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unknown_procedure_cited",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unknown_claim",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "wrong_schema",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "garbage",
+        "verdict": "UNSOUND"
+      }
+    ],
+    "summary": "VERIFIED: expert, source, revision and dates per procedure, current-revision citation by hash, verbatim steps, preconditions and triggered exceptions recomputed; 22/22 failure cases as expected"
+  },
+  "schema": "cain42.agentic75.findings.v1",
+  "sku": "CAIN-A75-073"
+}

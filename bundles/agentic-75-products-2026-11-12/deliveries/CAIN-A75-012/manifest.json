@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 10241,
+      "sha256": "61ad87126683f5d6adea1bc02d188fc4b27e53704976e315b4eb0cb55ecee465"
+    },
+    "report.md": {
+      "bytes": 2287,
+      "sha256": "cb312a1d49aeb2431c4af12597d6e8f19e0dd6ee1aa98c023f9fd5127b377d68"
+    }
+  },
+  "created_at": "2026-11-13T03:32:38Z",
+  "engine": "binder_evidence",
+  "engine_module": "cain_a75_engines/binderevidence/engine.py",
+  "name": "Research Evidence Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-012",
+  "status": "DELIVERABLE"
+}

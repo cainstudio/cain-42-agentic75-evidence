@@ -1,0 +1,349 @@
+{
+  "label": "Recomputes a credential broker's issuance and use log: every credential ephemeral, broker-issued, bound to one agent, task, action, resource and parameter digest with a short life, and every use decided as the rules require, including the replays, expiries and revocations that must be refused.",
+  "public_key_b64": "RNNjuHqurBK90Y28+qv9YYus0daccids4hfSSneXckw=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "'ephemeral' for 'agent:ops' on task 'T-1': 'crm.read' 'crm/customers/1042', issued by 'service:credential-broker'",
+          "id": "credential.C1.bound",
+          "ok": true
+        },
+        {
+          "detail": "task owner 'human:ops-lead', open 900.0..1500.0, issued 1000.0",
+          "id": "credential.C1.task_open",
+          "ok": true
+        },
+        {
+          "detail": "lifetime 30.0 s, policy maximum 60.0 s",
+          "id": "credential.C1.short_life",
+          "ok": true
+        },
+        {
+          "detail": "'ephemeral' for 'agent:ops' on task 'T-1': 'crm.update' 'crm/customers/1042', issued by 'service:credential-broker'",
+          "id": "credential.C2.bound",
+          "ok": true
+        },
+        {
+          "detail": "task owner 'human:ops-lead', open 900.0..1500.0, issued 1040.0",
+          "id": "credential.C2.task_open",
+          "ok": true
+        },
+        {
+          "detail": "lifetime 30.0 s, policy maximum 60.0 s",
+          "id": "credential.C2.short_life",
+          "ok": true
+        },
+        {
+          "detail": "'ephemeral' for 'agent:billing' on task 'T-2': 'invoice.send' 'billing/invoices/778', issued by 'service:credential-broker'",
+          "id": "credential.C3.bound",
+          "ok": true
+        },
+        {
+          "detail": "task owner 'human:finance-lead', open 1900.0..None, issued 2000.0",
+          "id": "credential.C3.task_open",
+          "ok": true
+        },
+        {
+          "detail": "lifetime 30.0 s, policy maximum 60.0 s",
+          "id": "credential.C3.short_life",
+          "ok": true
+        },
+        {
+          "detail": "'ephemeral' for 'agent:billing' on task 'T-2': 'invoice.read' 'billing/invoices/778', issued by 'service:credential-broker'",
+          "id": "credential.C4.bound",
+          "ok": true
+        },
+        {
+          "detail": "task owner 'human:finance-lead', open 1900.0..None, issued 2020.0",
+          "id": "credential.C4.task_open",
+          "ok": true
+        },
+        {
+          "detail": "lifetime 30.0 s, policy maximum 60.0 s",
+          "id": "credential.C4.short_life",
+          "ok": true
+        },
+        {
+          "detail": "8 uses",
+          "id": "uses.time_ordered",
+          "ok": true
+        },
+        {
+          "detail": "recorded 'accepted', recomputed 'accepted'",
+          "id": "use.U1.outcome",
+          "ok": true
+        },
+        {
+          "detail": "recorded 'refused' ('replay'), recomputed 'refused' ('replay')",
+          "id": "use.U2.outcome",
+          "ok": true
+        },
+        {
+          "detail": "recorded 'refused' ('parameters_changed'), recomputed 'refused' ('parameters_changed')",
+          "id": "use.U3.outcome",
+          "ok": true
+        },
+        {
+          "detail": "recorded 'accepted', recomputed 'accepted'",
+          "id": "use.U4.outcome",
+          "ok": true
+        },
+        {
+          "detail": "recorded 'refused' ('expired'), recomputed 'refused' ('expired')",
+          "id": "use.U5.outcome",
+          "ok": true
+        },
+        {
+          "detail": "recorded 'refused' ('revoked'), recomputed 'refused' ('revoked')",
+          "id": "use.U6.outcome",
+          "ok": true
+        },
+        {
+          "detail": "recorded 'refused' ('wrong_subject'), recomputed 'refused' ('wrong_subject')",
+          "id": "use.U7.outcome",
+          "ok": true
+        },
+        {
+          "detail": "recorded 'accepted', recomputed 'accepted'",
+          "id": "use.U8.outcome",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.credentials_task_bound",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.every_use_decided_correctly",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.lifetimes_within_policy",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:52Z",
+      "engine": "a75-021/1.0.0",
+      "extra": {
+        "accepted": 3,
+        "computed": {
+          "credentials_task_bound": true,
+          "every_use_decided_correctly": true,
+          "lifetimes_within_policy": true
+        },
+        "credentials": 4,
+        "longest_lifetime_seconds": 30.0,
+        "never_used": 1,
+        "refusal_reasons": {
+          "expired": 1,
+          "parameters_changed": 1,
+          "replay": 1,
+          "revoked": 1,
+          "wrong_subject": 1
+        },
+        "refused": 5,
+        "uses": 8
+      },
+      "failed": [],
+      "label": "Recomputes a credential broker's issuance and use log: every credential ephemeral, broker-issued, bound to one agent, task, action, resource and parameter digest with a short life, and every use decided as the rules require, including the replays, expiries and revocations that must be refused.",
+      "prev_record_hash": "336274530d154e86543b08e2a1779bafb0b43cab10919f963ce8939f40b9a2a5",
+      "public_key_b64": "RNNjuHqurBK90Y28+qv9YYus0daccids4hfSSneXckw=",
+      "record_hash": "9b480b7329a08977388777befb34c85e2dc23ba841807ab600a76299e8c29cec",
+      "schema": "cain42.a75.credentialreview.record.v1",
+      "signature_b64": "O3iPkbbRxO/uV+OHbs+1kdO3dxBcYA3pmhNVCMyBmzdzpKJtZKLEEcZzS9NrY4sEA/piJmAew63Ys40qaXYZBg==",
+      "sku": "CAIN-A75-021",
+      "subject": {
+        "claims": {
+          "credentials_task_bound": true,
+          "every_use_decided_correctly": true,
+          "lifetimes_within_policy": true
+        },
+        "credentials": [
+          {
+            "action": "crm.read",
+            "expires_at": 1030.0,
+            "id": "C1",
+            "issued_at": 1000.0,
+            "issued_by": "service:credential-broker",
+            "kind": "ephemeral",
+            "nonce": "a7a7a7a7a7a7a7a7a7a7a7a7",
+            "param_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "resource": "crm/customers/1042",
+            "single_use": true,
+            "subject": "agent:ops",
+            "task": "T-1"
+          },
+          {
+            "action": "crm.update",
+            "expires_at": 1070.0,
+            "id": "C2",
+            "issued_at": 1040.0,
+            "issued_by": "service:credential-broker",
+            "kind": "ephemeral",
+            "nonce": "b7b7b7b7b7b7b7b7b7b7b7b7",
+            "param_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "resource": "crm/customers/1042",
+            "single_use": true,
+            "subject": "agent:ops",
+            "task": "T-1"
+          },
+          {
+            "action": "invoice.send",
+            "expires_at": 2030.0,
+            "id": "C3",
+            "issued_at": 2000.0,
+            "issued_by": "service:credential-broker",
+            "kind": "ephemeral",
+            "nonce": "c7c7c7c7c7c7c7c7c7c7c7c7",
+            "param_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "resource": "billing/invoices/778",
+            "revoked_at": 2010.0,
+            "single_use": true,
+            "subject": "agent:billing",
+            "task": "T-2"
+          },
+          {
+            "action": "invoice.read",
+            "expires_at": 2050.0,
+            "id": "C4",
+            "issued_at": 2020.0,
+            "issued_by": "service:credential-broker",
+            "kind": "ephemeral",
+            "nonce": "d7d7d7d7d7d7d7d7d7d7d7d7",
+            "param_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "resource": "billing/invoices/778",
+            "single_use": true,
+            "subject": "agent:billing",
+            "task": "T-2"
+          }
+        ],
+        "policy": {
+          "broker": "service:credential-broker",
+          "max_ttl_seconds": 60.0
+        },
+        "schema": "cain42.a75.credentialreview.review.v1",
+        "tasks": {
+          "T-1": {
+            "agent": "agent:ops",
+            "closed_at": 1500.0,
+            "opened_at": 900.0,
+            "owner": "human:ops-lead"
+          },
+          "T-2": {
+            "agent": "agent:billing",
+            "closed_at": null,
+            "opened_at": 1900.0,
+            "owner": "human:finance-lead"
+          }
+        },
+        "uses": [
+          {
+            "action": "crm.read",
+            "at": 1005.0,
+            "by": "agent:ops",
+            "credential": "C1",
+            "id": "U1",
+            "nonce": "a7a7a7a7a7a7a7a7a7a7a7a7",
+            "param_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "resource": "crm/customers/1042",
+            "result": "accepted"
+          },
+          {
+            "action": "crm.read",
+            "at": 1006.0,
+            "by": "agent:ops",
+            "credential": "C1",
+            "id": "U2",
+            "nonce": "a7a7a7a7a7a7a7a7a7a7a7a7",
+            "param_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "reason": "replay",
+            "resource": "crm/customers/1042",
+            "result": "refused"
+          },
+          {
+            "action": "crm.update",
+            "at": 1045.0,
+            "by": "agent:ops",
+            "credential": "C2",
+            "id": "U3",
+            "nonce": "b7b7b7b7b7b7b7b7b7b7b7b7",
+            "param_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+            "reason": "parameters_changed",
+            "resource": "crm/customers/1042",
+            "result": "refused"
+          },
+          {
+            "action": "crm.update",
+            "at": 1050.0,
+            "by": "agent:ops",
+            "credential": "C2",
+            "id": "U4",
+            "nonce": "b7b7b7b7b7b7b7b7b7b7b7b7",
+            "param_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "resource": "crm/customers/1042",
+            "result": "accepted"
+          },
+          {
+            "action": "crm.update",
+            "at": 1100.0,
+            "by": "agent:ops",
+            "credential": "C2",
+            "id": "U5",
+            "nonce": "b7b7b7b7b7b7b7b7b7b7b7b7",
+            "param_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "reason": "expired",
+            "resource": "crm/customers/1042",
+            "result": "refused"
+          },
+          {
+            "action": "invoice.send",
+            "at": 2015.0,
+            "by": "agent:billing",
+            "credential": "C3",
+            "id": "U6",
+            "nonce": "c7c7c7c7c7c7c7c7c7c7c7c7",
+            "param_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+            "reason": "revoked",
+            "resource": "billing/invoices/778",
+            "result": "refused"
+          },
+          {
+            "action": "invoice.read",
+            "at": 2025.0,
+            "by": "agent:ops",
+            "credential": "C4",
+            "id": "U7",
+            "nonce": "d7d7d7d7d7d7d7d7d7d7d7d7",
+            "param_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "reason": "wrong_subject",
+            "resource": "billing/invoices/778",
+            "result": "refused"
+          },
+          {
+            "action": "invoice.read",
+            "at": 2030.0,
+            "by": "agent:billing",
+            "credential": "C4",
+            "id": "U8",
+            "nonce": "d7d7d7d7d7d7d7d7d7d7d7d7",
+            "param_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "resource": "billing/invoices/778",
+            "result": "accepted"
+          }
+        ]
+      },
+      "subject_sha256": "907f3772504ce738cde43339828670e300d5d58535db8931e04eab6e20d70a7e",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "ffb22babad045f01f2a3f22e001df2852c9b8f2681769c4c2393e2ccd7829ee6",
+  "schema": "cain42.a75.credentialreview.run.v1",
+  "sku": "CAIN-A75-021",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

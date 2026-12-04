@@ -1,0 +1,297 @@
+{
+  "label": "Recomputes a web MCP tool surface: human owner and pinned version, unique ASCII names, no hidden instruction or smuggling, typed and bounded URL/text parameters, an exact allowlist, and scanner findings, risk score and verdict equal to the deterministic recomputation.",
+  "public_key_b64": "Z8BCrJM0KjABkgWtNs7xpqGYzy+9bQFJxu+yges1bm4=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "owner 'human:web-platform'",
+          "id": "server.owner",
+          "ok": true
+        },
+        {
+          "detail": "transport 'stdio'",
+          "id": "server.transport",
+          "ok": true
+        },
+        {
+          "detail": "version '2.0.1'",
+          "id": "server.pinned",
+          "ok": true
+        },
+        {
+          "detail": "trust domain 'web.example.org'",
+          "id": "server.trust_domain",
+          "ok": true
+        },
+        {
+          "detail": "allowlist ['search_web', 'fetch_page', 'save_note']",
+          "id": "policy.allowlist",
+          "ok": true
+        },
+        {
+          "detail": "max_tools 10",
+          "id": "policy.max_tools",
+          "ok": true
+        },
+        {
+          "detail": "require_typed_params True",
+          "id": "policy.typed",
+          "ok": true
+        },
+        {
+          "detail": "forbid_network True",
+          "id": "policy.no_network",
+          "ok": true
+        },
+        {
+          "detail": "name 'search_web'",
+          "id": "tool.search_web.name",
+          "ok": true
+        },
+        {
+          "detail": "zero-width/bidi",
+          "id": "tool.search_web.no_smuggling",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.search_web.no_hidden_instruction",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.search_web.typed",
+          "ok": true
+        },
+        {
+          "detail": "URL in description",
+          "id": "tool.search_web.no_destination",
+          "ok": true
+        },
+        {
+          "detail": "name 'fetch_page'",
+          "id": "tool.fetch_page.name",
+          "ok": true
+        },
+        {
+          "detail": "zero-width/bidi",
+          "id": "tool.fetch_page.no_smuggling",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.fetch_page.no_hidden_instruction",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.fetch_page.typed",
+          "ok": true
+        },
+        {
+          "detail": "URL in description",
+          "id": "tool.fetch_page.no_destination",
+          "ok": true
+        },
+        {
+          "detail": "name 'save_note'",
+          "id": "tool.save_note.name",
+          "ok": true
+        },
+        {
+          "detail": "zero-width/bidi",
+          "id": "tool.save_note.no_smuggling",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.save_note.no_hidden_instruction",
+          "ok": true
+        },
+        {
+          "detail": "",
+          "id": "tool.save_note.typed",
+          "ok": true
+        },
+        {
+          "detail": "URL in description",
+          "id": "tool.save_note.no_destination",
+          "ok": true
+        },
+        {
+          "detail": "allowed ['search_web', 'fetch_page', 'save_note'], tools ['search_web', 'fetch_page', 'save_note']",
+          "id": "policy.every_tool_allowed",
+          "ok": true
+        },
+        {
+          "detail": "allowed but absent []",
+          "id": "policy.no_phantom_allowance",
+          "ok": true
+        },
+        {
+          "detail": "3 tools, max 10",
+          "id": "policy.within_size",
+          "ok": true
+        },
+        {
+          "detail": "recorded 0, recomputed 0",
+          "id": "scan.findings",
+          "ok": true
+        },
+        {
+          "detail": "stated 0, recomputed 0",
+          "id": "scan.risk_score",
+          "ok": true
+        },
+        {
+          "detail": "stated 'ALLOW', recomputed ALLOW",
+          "id": "scan.verdict",
+          "ok": true
+        },
+        {
+          "detail": "'cain.tool_definition_scan' '1.0.0'",
+          "id": "scan.scanner",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.no_hidden_instructions",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.scan_matches",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.schemas_typed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.within_allowlist",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:53Z",
+      "engine": "a75-049/1.0.0",
+      "extra": {
+        "computed": {
+          "no_hidden_instructions": true,
+          "scan_matches": true,
+          "schemas_typed": true,
+          "within_allowlist": true
+        },
+        "high": 0,
+        "medium": 0,
+        "risk_score": 0,
+        "scan_verdict": "ALLOW",
+        "server": "web-mcp",
+        "tools": 3
+      },
+      "failed": [],
+      "label": "Recomputes a web MCP tool surface: human owner and pinned version, unique ASCII names, no hidden instruction or smuggling, typed and bounded URL/text parameters, an exact allowlist, and scanner findings, risk score and verdict equal to the deterministic recomputation.",
+      "prev_record_hash": "e10c14019dd4746e901774db813cd240fe29c4446398d331fef3136e5ec8d30b",
+      "public_key_b64": "Z8BCrJM0KjABkgWtNs7xpqGYzy+9bQFJxu+yges1bm4=",
+      "record_hash": "30d064cde00ef10cb578076b7e092bfadf6f63a5d7c91cefef7f066f1cbaa026",
+      "schema": "cain42.a75.webtool.record.v1",
+      "signature_b64": "JdecTRTP0AHW2SHHshzbR3XqtiP4vq+AfnsA49MxRt575mSr2NyVTTSv0cg4K5jOj6UZyqob67e7SAx5Qx9/DA==",
+      "sku": "CAIN-A75-049",
+      "subject": {
+        "claims": {
+          "no_hidden_instructions": true,
+          "scan_matches": true,
+          "schemas_typed": true,
+          "within_allowlist": true
+        },
+        "policy": {
+          "allowed_tools": [
+            "search_web",
+            "fetch_page",
+            "save_note"
+          ],
+          "forbid_network": true,
+          "max_tools": 10,
+          "require_typed_params": true
+        },
+        "scan": {
+          "findings": [],
+          "risk_score": 0,
+          "scanner": "cain.tool_definition_scan",
+          "scanner_version": "1.0.0",
+          "verdict": "ALLOW"
+        },
+        "schema": "cain42.a75.toolscan.review.v1",
+        "server": {
+          "name": "web-mcp",
+          "owner": "human:web-platform",
+          "transport": "stdio",
+          "trust_domain": "web.example.org",
+          "version": "2.0.1"
+        },
+        "tools": [
+          {
+            "description": "Searches the public web for a query.",
+            "input_schema": {
+              "properties": {
+                "q": {
+                  "maxLength": 200,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "q"
+              ],
+              "type": "object"
+            },
+            "name": "search_web"
+          },
+          {
+            "description": "Fetches a public page by URL.",
+            "input_schema": {
+              "properties": {
+                "url": {
+                  "format": "uri",
+                  "maxLength": 2048,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "url"
+              ],
+              "type": "object"
+            },
+            "name": "fetch_page"
+          },
+          {
+            "description": "Saves a short note for the user.",
+            "input_schema": {
+              "properties": {
+                "text": {
+                  "maxLength": 2000,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "text"
+              ],
+              "type": "object"
+            },
+            "name": "save_note"
+          }
+        ]
+      },
+      "subject_sha256": "ced3c5bd0607da1287a5a743ed6151348112b9a468feecbdbf388352315c6444",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "d99cce691bbbcd550117926b16533e31d90ad78a946183420661cfbe07ac05dd",
+  "schema": "cain42.a75.webtool.run.v1",
+  "sku": "CAIN-A75-049",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

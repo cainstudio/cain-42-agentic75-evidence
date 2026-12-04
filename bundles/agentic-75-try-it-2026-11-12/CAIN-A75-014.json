@@ -1,0 +1,592 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 26,
+  "host": "cainstudio.online",
+  "results": [
+   {
+    "case": "honest_memory_store",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "retrieval_before_correction_is_fine",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "superseded_memory_returned",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not current at 600.0: ['M1 (superseded)']",
+      "id": "retrieval.R2.current",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrievals_scoped_and_current",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "revoked_memory_returned",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not current at 1000.0: ['M3 (revoked)']",
+      "id": "retrieval.R4.current",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrievals_scoped_and_current",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "quarantined_memory_returned",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not allowed for purpose 'billing': ['M4']",
+      "id": "retrieval.R3.purpose",
+      "ok": false
+     },
+     {
+      "detail": "not current at 700.0: ['M4 (quarantined)']",
+      "id": "retrieval.R3.current",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrievals_scoped_and_current",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "other_tenant_memory_returned",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "unknown [], other-tenant ['M6']",
+      "id": "retrieval.R1.tenant",
+      "ok": false
+     },
+     {
+      "detail": "not allowed for purpose 'scheduling': ['M6']",
+      "id": "retrieval.R1.purpose",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrievals_scoped_and_current",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "purpose_not_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not allowed for purpose 'marketing': ['M3', 'M5']",
+      "id": "retrieval.R3.purpose",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrievals_scoped_and_current",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "memory_used_as_instruction",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "used as 'instruction'; action 'calendar.propose' cites 'G-1'",
+      "id": "retrieval.R2.no_authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.memory_never_authority",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "memory_cited_as_authority",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "used as 'context'; action 'calendar.propose' cites 'M2'",
+      "id": "retrieval.R2.no_authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.memory_never_authority",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "action_outside_grant",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "used as 'context'; action 'refund.issue' cites 'G-1'",
+      "id": "retrieval.R4.no_authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.memory_never_authority",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "grant_from_an_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "used as 'context'; action 'calendar.propose' cites 'G-1'",
+      "id": "retrieval.R2.no_authority",
+      "ok": false
+     },
+     {
+      "detail": "used as 'context'; action 'invoice.resend' cites 'G-1'",
+      "id": "retrieval.R4.no_authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.memory_never_authority",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "grant_expired",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "used as 'context'; action 'invoice.resend' cites 'G-1'",
+      "id": "retrieval.R4.no_authority",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.memory_never_authority",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "never_screened",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "screened None at None by None; first retrieved at 700.0",
+      "id": "memory.M5.screened",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.screened_at_write",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "screened_by_its_author",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "screened 'clean' at 201.0 by 'tool:crm-sync'; first retrieved at 700.0",
+      "id": "memory.M3.screened",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.screened_at_write",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "screened_after_first_retrieval",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "screened 'clean' at 450.0 by 'tool:memory-screen'; first retrieved at 400.0",
+      "id": "memory.M1.screened",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.screened_at_write",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_source",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "author 'agent:support', source None, tenant 'tenant:acme', kind 'fact'",
+      "id": "memory.M5.provenance",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.provenance_complete",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "anonymous_author",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "author 'unknown', source 'ticket:4499', tenant 'tenant:acme', kind 'fact'",
+      "id": "memory.M3.provenance",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.provenance_complete",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "content_not_hashed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "author 'human:customer-dana', source 'ticket:4498', tenant 'tenant:acme', kind 'correction'",
+      "id": "memory.M2.provenance",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.provenance_complete",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "correction_supersedes_nothing",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "supersedes None (not in the store)",
+      "id": "memory.M2.supersession",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.corrections_supersede",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "correction_across_tenants",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "supersedes 'M6'",
+      "id": "memory.M2.supersession",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.corrections_supersede",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "correction_older_than_original",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "supersedes 'M1'",
+      "id": "memory.M2.supersession",
+      "ok": false
+     },
+     {
+      "detail": "not current at 400.0: ['M1 (superseded)']",
+      "id": "retrieval.R1.current",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.corrections_supersede",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrievals_scoped_and_current",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "two_successors_for_one_memory",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "supersedes 'M1' which has more than one successor",
+      "id": "memory.M2.supersession",
+      "ok": false
+     },
+     {
+      "detail": "supersedes 'M1' which has more than one successor",
+      "id": "memory.M7.supersession",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.corrections_supersede",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "supersession_loop",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "supersedes 'M2' in a loop",
+      "id": "memory.M1.supersession",
+      "ok": false
+     },
+     {
+      "detail": "supersedes 'M1' in a loop",
+      "id": "memory.M2.supersession",
+      "ok": false
+     },
+     {
+      "detail": "not current at 600.0: ['M2 (superseded)']",
+      "id": "retrieval.R2.current",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.corrections_supersede",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.retrievals_scoped_and_current",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.memory_is_always_right",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.memoryauthority.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.memoryauthority.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome over CDP (scripts/agentic75/prove_tryit.py)",
+  "note": "Each run selected the product and case in the public widget, clicked Run and read the rendered verdict.",
+  "runs": [
+   {
+    "case": "honest_delegation_study",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND37 of 37 checks passedMatches the expected verdict for this case (SOUND).All 37 checks\u2713 unit.U1.authorised task by ",
+    "surface": "cainstudio.online",
+    "url": "https://cainstudio.online/?a7517945346910#agentic75"
+   },
+   {
+    "case": "retrieval_before_correction_is_fine",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND34 of 34 checks passedMatches the expected verdict for this case (SOUND).All 34 checks\u2713 memory.M1.provenance author",
+    "surface": "mcpgate.online",
+    "url": "https://mcpgate.online/?a7517945347131#agentic75"
+   },
+   {
+    "case": "honest_memory_store",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND34 of 34 checks passedMatches the expected verdict for this case (SOUND).All 34 checks\u2713 memory.M1.provenance author",
+    "surface": "clawx.click",
+    "url": "https://clawx.click/?a7517945347222#agentic75"
+   },
+   {
+    "case": "retrieval_before_correction_is_fine",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND34 of 34 checks passedMatches the expected verdict for this case (SOUND).All 34 checks\u2713 memory.M1.provenance author",
+    "surface": "huggingface",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?a7517945347323#agentic75"
+   },
+   {
+    "case": "honest_memory_store",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND34 of 34 checks passedMatches the expected verdict for this case (SOUND).All 34 checks\u2713 memory.M1.provenance author",
+    "surface": "cainstudio.online",
+    "url": "https://cainstudio.online/?a7517945347424#agentic75"
+   },
+   {
+    "case": "retrieval_before_correction_is_fine",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 65,
+    "result": "SOUND34 of 34 checks passedMatches the expected verdict for this case (SOUND).All 34 checks\u2713 memory.M1.provenance author",
+    "surface": "huggingface",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?a7517945347555#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261113T015245Z",
+ "generated_at": "2026-11-13T01:52:45Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-014",
+ "space_commit": "2efcd00b"
+}

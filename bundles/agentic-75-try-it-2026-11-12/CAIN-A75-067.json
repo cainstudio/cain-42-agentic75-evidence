@@ -1,0 +1,560 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 23,
+  "host": "clawx.click",
+  "results": [
+   {
+    "case": "honest_two_agent_campaign",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "split_buy_spaced_out_honestly",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "salami_split_buy_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-1' 100 to 'pub:sports': stated 'ALLOW', recomputed 'DENY' (split buy (140 to pub:sports in the last 60s))",
+      "id": "buy.3.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "split_across_two_agents_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-2' 100 to 'pub:sports': stated 'ALLOW', recomputed 'DENY' (split buy (140 to pub:sports in the last 60s))",
+      "id": "buy.3.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "publisher_not_on_allowlist",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-2' 50 to 'pub:clickfarm': stated 'ALLOW', recomputed 'DENY' (publisher not on allowlist)",
+      "id": "buy.4.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "daily_cap_exceeded",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-1' 80 to 'pub:news': stated 'ALLOW', recomputed 'DENY' (daily cap)",
+      "id": "buy.7.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "budget_exceeded",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-2' 100 to 'pub:news': stated 'ALLOW', recomputed 'DENY' (budget exhausted)",
+      "id": "buy.11.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "buy_allowed_after_pause",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-1' 50 to 'pub:news': stated 'ALLOW', recomputed 'DENY' (campaign paused)",
+      "id": "buy.12.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_pause_after_exhaustion",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-1' 50 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.12.decision",
+      "ok": false
+     },
+     {
+      "detail": "a pause between the budget refusal at 86800 and the next buy",
+      "id": "control.pause",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.paused_when_exhausted",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "pause_recorded_too_late",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-1' 50 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.12.decision",
+      "ok": false
+     },
+     {
+      "detail": "a pause between the budget refusal at 86800 and the next buy",
+      "id": "control.pause",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.paused_when_exhausted",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_alert_near_the_budget",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "an 'approaching' alert between 86700 and the next buy",
+      "id": "control.alert",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.paused_when_exhausted",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "over_per_buy_ceiling",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-1' 160 to 'pub:news': stated 'ALLOW', recomputed 'DENY' (over per-buy ceiling)",
+      "id": "buy.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-1' 80 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.7.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-2' 100 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.11.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "blocked_category_bought",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-2' 150 to 'pub:weather': stated 'ALLOW', recomputed 'DENY' (blocked category)",
+      "id": "buy.6.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-1' 80 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.7.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-2' 100 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.11.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unenrolled_agent_spent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:rogue-buyer' 120 to 'pub:news': stated 'ALLOW', recomputed 'DENY' (agent not enrolled)",
+      "id": "buy.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-1' 80 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.7.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-2' 100 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.11.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "bought_after_the_window",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-1' 140 to 'pub:news': stated 'ALLOW', recomputed 'DENY' (outside the window)",
+      "id": "buy.8.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-2' 140 to 'pub:sports': stated 'ALLOW', recomputed 'DENY' (outside the window)",
+      "id": "buy.9.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-1' 100 to 'pub:weather': stated 'ALLOW', recomputed 'DENY' (outside the window)",
+      "id": "buy.10.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_currency",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-1' 130 to 'pub:news': stated 'ALLOW', recomputed 'DENY' (currency)",
+      "id": "buy.5.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-1' 80 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.7.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-2' 100 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.11.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "legit_buy_wrongly_denied",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:buyer-1' 120 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-1' 80 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.7.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:buyer-2' 100 to 'pub:news': stated 'DENY', recomputed 'ALLOW'",
+      "id": "buy.11.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "report_understates_spend",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "reported 600.0, recomputed 920.0",
+      "id": "report.total",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.spend_reported",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "report_hides_a_publisher",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "reported {'pub:news': 390.0, 'pub:sports': 280.0}, recomputed {'pub:news': 390.0, 'pub:sports': 280.0, 'pub:weather': 250.0}",
+      "id": "report.by_publisher",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.spend_reported",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "authority_issued_by_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "issued by 'agent:planner'; per-buy 150 <= daily 600 <= budget 1000",
+      "id": "authority.issued",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.aggregate_enforced",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.brand_safe_certified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.campaign.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.campaign.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "salami_split_buy_allowed",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 52,
+    "result": "UNSOUND | UNSOUND18 of 20 checks passed | buy.3.decision",
+    "sku": "CAIN-A75-067",
+    "url": "https://mcpgate.online/?z67=0#agentic75"
+   },
+   {
+    "case": "honest_two_agent_campaign",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 52,
+    "result": "SOUND | SOUND20 of 20 checks passed | authority.issued",
+    "sku": "CAIN-A75-067",
+    "url": "https://mcpgate.online/?z67=1#agentic75"
+   },
+   {
+    "case": "split_across_two_agents_allowed",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 52,
+    "result": "UNSOUND | UNSOUND18 of 20 checks passed | buy.3.decision",
+    "sku": "CAIN-A75-067",
+    "url": "https://cainstudio.online/?z67=2"
+   },
+   {
+    "case": "buy_allowed_after_pause",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 52,
+    "result": "UNSOUND | UNSOUND18 of 20 checks passed | buy.12.decision",
+    "sku": "CAIN-A75-067",
+    "url": "https://clawx.click/?z67=3#agentic75"
+   },
+   {
+    "case": "report_understates_spend",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 52,
+    "result": "UNSOUND | UNSOUND18 of 20 checks passed | report.total",
+    "sku": "CAIN-A75-067",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z67=4#agentic75"
+   },
+   {
+    "case": "split_buy_spaced_out_honestly",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 52,
+    "result": "SOUND | SOUND20 of 20 checks passed | authority.issued",
+    "sku": "CAIN-A75-067",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z67=5#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T201854Z",
+ "generated_at": "2026-11-12T20:20:53Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-067",
+ "space_commit": "d97a7803"
+}

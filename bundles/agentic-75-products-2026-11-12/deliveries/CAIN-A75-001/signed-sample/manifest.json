@@ -1,0 +1,26 @@
+{
+  "attestation_signed": true,
+  "files": {
+    "attestation.json": {
+      "bytes": 16131,
+      "sha256": "201b6deb1fcd2b158ed87d90131fba14d2f918e390cb7ff7352b4146aaa6ca2a"
+    },
+    "public_key.txt": {
+      "bytes": 45,
+      "sha256": "d2424f4b3fa58ea0b295d5caaba474c059e21d74fe5630bcccd82677b990c244"
+    },
+    "report.md": {
+      "bytes": 2943,
+      "sha256": "376accab60d08c9415db8ca1d2e68a654a755334fef9cf6246f13c43f39a1cd4"
+    },
+    "verify_offline.py": {
+      "bytes": 16126,
+      "sha256": "07572dc0add3cd199299931df0fad49ab87d4d6ef5e1bdad70f740b8bf9b2cf4"
+    }
+  },
+  "manifest_signed": false,
+  "note": "The attestation is Ed25519-signed. This manifest is an unsigned SHA-256 listing.",
+  "run_id": "a75-longrun-sample-001",
+  "schema": "cain42.a75.longrun.manifest.v1",
+  "verdict": "VERIFIED_RUN"
+}

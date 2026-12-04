@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 21832,
+      "sha256": "f093c680de1c1b2ed9dab22f369a9feb7658cb926e1dc431aa643c5172e73e97"
+    },
+    "report.md": {
+      "bytes": 2141,
+      "sha256": "9d20359c3ef85f6269dc507cdd31bd9f66c1bf401ef6fcb5136ea5a26da75f1c"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "consumer_agent",
+  "engine_module": "cain_a75_engines/consumeragent/engine.py",
+  "name": "Consumer Agent Authority Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-053",
+  "status": "DELIVERABLE"
+}

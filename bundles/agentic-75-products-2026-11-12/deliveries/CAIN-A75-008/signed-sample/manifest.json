@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "20ecbaa8ebd140e24fb1d43f330f1e18250e7f2e01a9ca55709f8ead5de1da4f",
+    "report.md": "09b670ea26ee009fc0bc3a95a20dbab5fb14d9bbe6a8dd137df7826a60088e30",
+    "run.json": "6d1cb640eb781d73d8e93932ce24ef1aa02aa5ef84b524a5a13d7d2079a12e31",
+    "verify_offline.py": "81821c2f473e19f55bb2f4e46e1315a40635781e01bf01a1920c9861fc223592"
+  },
+  "schema": "cain42.a75.robotics.bundle.v1",
+  "sku": "CAIN-A75-008",
+  "verify": "python3 verify_offline.py run.json --pinned-key AM+iGbO7brn008RPLyU1TZ+kalBmqlrP2O/GXZjlRmI="
+}

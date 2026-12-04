@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "0e73a3e09cb53c5977aa023b859368145eba45dbbb117acaf551d594e793fe7b",
+    "report.md": "86fed30f0584e7277bf7bd17839f3513b4945d021e534938ed9bf1e5869adb96",
+    "run.json": "be83637ec7b2799ba38ab2e3814ef15248ce8671af301be32cd4b8542cce7fde",
+    "verify_offline.py": "6541d73148fabcf4a5b6b89d58391969e4be1faca4b5c5ea252599eecef41891"
+  },
+  "schema": "cain42.a75.regulated.bundle.v1",
+  "sku": "CAIN-A75-034",
+  "verify": "python3 verify_offline.py run.json --pinned-key zTXFfoDyWVoCfbZmw9tSQarmK/kn1FepsQb/sOttbzA="
+}

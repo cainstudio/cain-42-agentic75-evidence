@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "054a50b742a26d5247a701119f6272a17e9b55dd426ea7b433bec959aa148d30",
+    "report.md": "4ac89f49618e3f515cfa644efea06a0aee059b6e66ac80ebc3c2e80fbd8645e7",
+    "run.json": "3a56c75fcb9d4a00cceb663a8bd14d9f5695767950880327d1c45199a29e3c1a",
+    "verify_offline.py": "c85d985757354936b83692e149018075ee3b5cf4945e748ae01175237132b9d6"
+  },
+  "schema": "cain42.a75.vulnpatch.bundle.v1",
+  "sku": "CAIN-A75-023",
+  "verify": "python3 verify_offline.py run.json --pinned-key L34xltj/t0vZzHcQ6HtSLo6Ehpll0nmXqtvhIk3UluA="
+}

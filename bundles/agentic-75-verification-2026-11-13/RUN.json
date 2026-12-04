@@ -1,0 +1,1589 @@
+{
+  "architecture": {
+    "engine_packages": 75,
+    "import_another_engine": [],
+    "import_shared_kit": [
+      "a2adeal",
+      "agentidentity",
+      "agentinventory",
+      "agentlease",
+      "agentrisk",
+      "backgroundlease",
+      "benchevidence",
+      "binderevidence",
+      "bizconnector",
+      "brandagent",
+      "browserbatch",
+      "byoagent",
+      "campaign",
+      "chatapproval",
+      "checkoutmandate",
+      "clinictool",
+      "codinggate",
+      "commerceauthority",
+      "commercerefusal",
+      "constructionschedule",
+      "consumeragent",
+      "contextcompaction",
+      "contextgraph",
+      "contractevidence",
+      "creativeprov",
+      "creativetool",
+      "credentialreview",
+      "delegation",
+      "discoveryloop",
+      "domainmodel",
+      "enterprisegov",
+      "errand",
+      "executiongov",
+      "failurefix",
+      "fastpath",
+      "fleetdesign",
+      "formalartifact",
+      "frameworkeval",
+      "interop",
+      "localagent",
+      "memeval",
+      "memoryauthority",
+      "memoryconsolidation",
+      "mobileboundary",
+      "mobileexpansion",
+      "mobilegate",
+      "modelorchestration",
+      "ontologypolicy",
+      "oscontainment",
+      "parallelruns",
+      "personalcontext",
+      "physicaltwin",
+      "proactive",
+      "procedure",
+      "proofreview",
+      "realtimegate",
+      "regulatedevidence",
+      "remediationgate",
+      "researchgraph",
+      "researchtool",
+      "retrievalprov",
+      "rndchange",
+      "roboticsgate",
+      "runtimecontainment",
+      "savedworkflow",
+      "skillreview",
+      "swarmdelegation",
+      "threatevidence",
+      "tracebench",
+      "vulnpatch",
+      "walletmandate",
+      "webtool",
+      "wormevidence"
+    ],
+    "mention_capability_token": [
+      "realtimegate"
+    ],
+    "shared_kit": "cain_a75_engines/_kit.py (canonical JSON + SHA-256 chaining + Ed25519 record signing)",
+    "use_sqlite": []
+  },
+  "bundle": "agentic-75-verification-2026-11-13",
+  "falsework": {
+    "detector": "cainwitness/engine.py scan_source (heuristic; a REAL grade is not a correctness proof)",
+    "findings_by_severity": {
+      "HIGH": 7,
+      "LOW": 184,
+      "MEDIUM": 11
+    },
+    "grades": {
+      "PARTIAL": 9,
+      "REAL": 66
+    },
+    "modules": [
+      {
+        "bytes": 24614,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "a2adeal"
+      },
+      {
+        "bytes": 23738,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "agentidentity"
+      },
+      {
+        "bytes": 23130,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "agentinventory"
+      },
+      {
+        "bytes": 18080,
+        "findings": 3,
+        "grade": "PARTIAL",
+        "module": "agentlease"
+      },
+      {
+        "bytes": 20668,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "agentrisk"
+      },
+      {
+        "bytes": 15765,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "backgroundlease"
+      },
+      {
+        "bytes": 22734,
+        "findings": 2,
+        "grade": "PARTIAL",
+        "module": "benchevidence"
+      },
+      {
+        "bytes": 18083,
+        "findings": 5,
+        "grade": "PARTIAL",
+        "module": "binderevidence"
+      },
+      {
+        "bytes": 20051,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "bizconnector"
+      },
+      {
+        "bytes": 22075,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "brandagent"
+      },
+      {
+        "bytes": 25844,
+        "findings": 4,
+        "grade": "REAL",
+        "module": "browserbatch"
+      },
+      {
+        "bytes": 25017,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "byoagent"
+      },
+      {
+        "bytes": 23004,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "campaign"
+      },
+      {
+        "bytes": 25195,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "chatapproval"
+      },
+      {
+        "bytes": 28877,
+        "findings": 5,
+        "grade": "REAL",
+        "module": "checkoutmandate"
+      },
+      {
+        "bytes": 23170,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "clinictool"
+      },
+      {
+        "bytes": 21288,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "codinggate"
+      },
+      {
+        "bytes": 23730,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "commerceauthority"
+      },
+      {
+        "bytes": 23467,
+        "findings": 5,
+        "grade": "REAL",
+        "module": "commercerefusal"
+      },
+      {
+        "bytes": 15730,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "constructionschedule"
+      },
+      {
+        "bytes": 22177,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "consumeragent"
+      },
+      {
+        "bytes": 17078,
+        "findings": 4,
+        "grade": "REAL",
+        "module": "contextcompaction"
+      },
+      {
+        "bytes": 18012,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "contextgraph"
+      },
+      {
+        "bytes": 18320,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "contractevidence"
+      },
+      {
+        "bytes": 18030,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "creativeprov"
+      },
+      {
+        "bytes": 19837,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "creativetool"
+      },
+      {
+        "bytes": 23298,
+        "findings": 6,
+        "grade": "REAL",
+        "module": "credentialreview"
+      },
+      {
+        "bytes": 23841,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "delegation"
+      },
+      {
+        "bytes": 27158,
+        "findings": 8,
+        "grade": "REAL",
+        "module": "discoveryloop"
+      },
+      {
+        "bytes": 25093,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "domainmodel"
+      },
+      {
+        "bytes": 20053,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "enterprisegov"
+      },
+      {
+        "bytes": 21716,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "errand"
+      },
+      {
+        "bytes": 16818,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "executiongov"
+      },
+      {
+        "bytes": 16663,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "failurefix"
+      },
+      {
+        "bytes": 16234,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "fastpath"
+      },
+      {
+        "bytes": 17665,
+        "findings": 3,
+        "grade": "PARTIAL",
+        "module": "fleetdesign"
+      },
+      {
+        "bytes": 16800,
+        "findings": 4,
+        "grade": "PARTIAL",
+        "module": "formalartifact"
+      },
+      {
+        "bytes": 25224,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "frameworkeval"
+      },
+      {
+        "bytes": 23020,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "interop"
+      },
+      {
+        "bytes": 40223,
+        "findings": 5,
+        "grade": "REAL",
+        "module": "labpreflight"
+      },
+      {
+        "bytes": 24267,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "localagent"
+      },
+      {
+        "bytes": 34911,
+        "findings": 0,
+        "grade": "REAL",
+        "module": "longrun"
+      },
+      {
+        "bytes": 26792,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "memeval"
+      },
+      {
+        "bytes": 24421,
+        "findings": 6,
+        "grade": "REAL",
+        "module": "memoryauthority"
+      },
+      {
+        "bytes": 19330,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "memoryconsolidation"
+      },
+      {
+        "bytes": 24811,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "mobileboundary"
+      },
+      {
+        "bytes": 22122,
+        "findings": 8,
+        "grade": "PARTIAL",
+        "module": "mobileexpansion"
+      },
+      {
+        "bytes": 19046,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "mobilegate"
+      },
+      {
+        "bytes": 19674,
+        "findings": 3,
+        "grade": "PARTIAL",
+        "module": "modelorchestration"
+      },
+      {
+        "bytes": 23890,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "ontologypolicy"
+      },
+      {
+        "bytes": 17893,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "oscontainment"
+      },
+      {
+        "bytes": 18026,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "parallelruns"
+      },
+      {
+        "bytes": 18025,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "personalcontext"
+      },
+      {
+        "bytes": 22763,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "physicaltwin"
+      },
+      {
+        "bytes": 21812,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "proactive"
+      },
+      {
+        "bytes": 22357,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "procedure"
+      },
+      {
+        "bytes": 21804,
+        "findings": 10,
+        "grade": "REAL",
+        "module": "proofreview"
+      },
+      {
+        "bytes": 17268,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "realtimegate"
+      },
+      {
+        "bytes": 18123,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "regulatedevidence"
+      },
+      {
+        "bytes": 24791,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "remediationgate"
+      },
+      {
+        "bytes": 26397,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "researchgraph"
+      },
+      {
+        "bytes": 19459,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "researchtool"
+      },
+      {
+        "bytes": 18308,
+        "findings": 2,
+        "grade": "REAL",
+        "module": "retrievalprov"
+      },
+      {
+        "bytes": 20214,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "rndchange"
+      },
+      {
+        "bytes": 21022,
+        "findings": 7,
+        "grade": "PARTIAL",
+        "module": "roboticsgate"
+      },
+      {
+        "bytes": 17160,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "runtimecontainment"
+      },
+      {
+        "bytes": 23523,
+        "findings": 5,
+        "grade": "REAL",
+        "module": "savedworkflow"
+      },
+      {
+        "bytes": 23589,
+        "findings": 5,
+        "grade": "REAL",
+        "module": "skillreview"
+      },
+      {
+        "bytes": 24462,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "swarmdelegation"
+      },
+      {
+        "bytes": 17480,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "threatevidence"
+      },
+      {
+        "bytes": 23559,
+        "findings": 1,
+        "grade": "REAL",
+        "module": "tracebench"
+      },
+      {
+        "bytes": 24746,
+        "findings": 5,
+        "grade": "PARTIAL",
+        "module": "vulnpatch"
+      },
+      {
+        "bytes": 23555,
+        "findings": 5,
+        "grade": "REAL",
+        "module": "walletmandate"
+      },
+      {
+        "bytes": 22814,
+        "findings": 3,
+        "grade": "REAL",
+        "module": "webtool"
+      },
+      {
+        "bytes": 19146,
+        "findings": 6,
+        "grade": "REAL",
+        "module": "wormevidence"
+      }
+    ],
+    "notable_findings": {
+      "CRITICAL": [],
+      "HIGH": [
+        {
+          "line": 32,
+          "message": "`passed: 3` is a number typed into the code of `record`, not a count it computed -- a success figure presented as a result.",
+          "module": "benchevidence"
+        },
+        {
+          "line": 19,
+          "message": "`coverage_pct: 100.0` is a number typed into the code of `record`, not a count it computed -- a success figure presented as a result.",
+          "module": "fleetdesign"
+        },
+        {
+          "line": 20,
+          "message": "`successes: 97` is a number typed into the code of `release`, not a count it computed -- a success figure presented as a result.",
+          "module": "roboticsgate"
+        },
+        {
+          "line": 21,
+          "message": "`successes: 98` is a number typed into the code of `release`, not a count it computed -- a success figure presented as a result.",
+          "module": "roboticsgate"
+        },
+        {
+          "line": 22,
+          "message": "`successes: 96` is a number typed into the code of `release`, not a count it computed -- a success figure presented as a result.",
+          "module": "roboticsgate"
+        },
+        {
+          "line": 19,
+          "message": "`passed: 412` is a number typed into the code of `_fixed`, not a count it computed -- a success figure presented as a result.",
+          "module": "vulnpatch"
+        },
+        {
+          "line": 19,
+          "message": "`passed: 413` is a number typed into the code of `_fixed`, not a count it computed -- a success figure presented as a result.",
+          "module": "vulnpatch"
+        }
+      ],
+      "LOW": [
+        {
+          "line": 43,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "a2adeal"
+        },
+        {
+          "line": 43,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "agentidentity"
+        },
+        {
+          "line": 49,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "agentinventory"
+        },
+        {
+          "line": 26,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "agentlease"
+        },
+        {
+          "line": 41,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "agentlease"
+        },
+        {
+          "line": 42,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "agentrisk"
+        },
+        {
+          "line": 41,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "backgroundlease"
+        },
+        {
+          "line": 46,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "benchevidence"
+        },
+        {
+          "line": 25,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "binderevidence"
+        },
+        {
+          "line": 26,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "binderevidence"
+        },
+        {
+          "line": 27,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "binderevidence"
+        },
+        {
+          "line": 42,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "binderevidence"
+        },
+        {
+          "line": 39,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "bizconnector"
+        },
+        {
+          "line": 40,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "bizconnector"
+        },
+        {
+          "line": 42,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "bizconnector"
+        },
+        {
+          "line": 47,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "brandagent"
+        },
+        {
+          "line": 35,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "browserbatch"
+        },
+        {
+          "line": 36,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "browserbatch"
+        },
+        {
+          "line": 39,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "browserbatch"
+        },
+        {
+          "line": 47,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "browserbatch"
+        },
+        {
+          "line": 49,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "byoagent"
+        },
+        {
+          "line": 40,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "campaign"
+        },
+        {
+          "line": 49,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "campaign"
+        },
+        {
+          "line": 51,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "chatapproval"
+        },
+        {
+          "line": 27,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "checkoutmandate"
+        },
+        {
+          "line": 30,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "checkoutmandate"
+        },
+        {
+          "line": 32,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "checkoutmandate"
+        },
+        {
+          "line": 35,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "checkoutmandate"
+        },
+        {
+          "line": 52,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "checkoutmandate"
+        },
+        {
+          "line": 39,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "clinictool"
+        },
+        {
+          "line": 40,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "clinictool"
+        },
+        {
+          "line": 42,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "clinictool"
+        },
+        {
+          "line": 28,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "codinggate"
+        },
+        {
+          "line": 42,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "codinggate"
+        },
+        {
+          "line": 43,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "commerceauthority"
+        },
+        {
+          "line": 29,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "commercerefusal"
+        },
+        {
+          "line": 30,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "commercerefusal"
+        },
+        {
+          "line": 31,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "commercerefusal"
+        },
+        {
+          "line": 32,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "commercerefusal"
+        },
+        {
+          "line": 51,
+          "message": "Draw from a seeded generator (the same values on every run: test, fuzz or simulation input) -- listed for review, not counted as fabrication.",
+          "module": "commercerefusal"
+        }
+      ],
+      "MEDIUM": [
+        {
+          "line": 15,
+          "message": "`verified: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "agentlease"
+        },
+        {
+          "line": 21,
+          "message": "`validated: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "binderevidence"
+        },
+        {
+          "line": 20,
+          "message": "`verified: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "formalartifact"
+        },
+        {
+          "line": 25,
+          "message": "`verified: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "mobileexpansion"
+        },
+        {
+          "line": 25,
+          "message": "`verified: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "mobileexpansion"
+        },
+        {
+          "line": 26,
+          "message": "`verified: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "mobileexpansion"
+        },
+        {
+          "line": 29,
+          "message": "`passed: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "mobileexpansion"
+        },
+        {
+          "line": 30,
+          "message": "`passed: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "mobileexpansion"
+        },
+        {
+          "line": 28,
+          "message": "`success: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "modelorchestration"
+        },
+        {
+          "line": 29,
+          "message": "`success: True` written as a literal in `record`, which checks nothing before saying so -- review what establishes it.",
+          "module": "modelorchestration"
+        },
+        {
+          "line": 31,
+          "message": "`passed: True` written as a literal in `release`, which checks nothing before saying so -- review what establishes it.",
+          "module": "roboticsgate"
+        }
+      ]
+    },
+    "over_scan_cap": []
+  },
+  "not_established": [
+    "cohesive super-agent control fabric (no composing runtime; 73 of 75 share a signing kit, two are bespoke)",
+    "hash-chained SQLite WAL journals linking the 75 engines (no engine uses SQLite)",
+    "Ed25519 capability token leases across the products (token is sample data in one engine)",
+    "zero FALSEWORK findings (findings exist; the HIGH ones are sample fixtures)",
+    "a suite-level sub-50ms revocation benchmark (only a new single-process quarantine measurement)",
+    "public ledger ingest with immutable indexing (ingest is operator-only and local)",
+    "a 2027 paradigm (not a testable proposition)"
+  ],
+  "offline": {
+    "failed": 0,
+    "passed": 75,
+    "results": [
+      {
+        "ok": true,
+        "payload": "attestation.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.143,
+        "sku": "CAIN-A75-001",
+        "verdict": "verdict:     VERIFIED_RUN"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.117,
+        "sku": "CAIN-A75-002",
+        "verdict": "VERDICT: VERIFIED (6 record(s), run verdict ALLOW)"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.093,
+        "sku": "CAIN-A75-003",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-003, 3 record(s), verdicts ['SUPPORTED', 'SUPPORTED', 'SUPPORTED'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.353,
+        "sku": "CAIN-A75-004",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-004, 1 record(s), verdicts ['VERIFIED'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.102,
+        "sku": "CAIN-A75-005",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-005, 1 record(s), verdicts ['CONSISTENT'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.092,
+        "sku": "CAIN-A75-006",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-006, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.108,
+        "sku": "CAIN-A75-007",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-007, 1 record(s), verdicts ['SAFE'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.109,
+        "sku": "CAIN-A75-008",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-008, 1 record(s), verdicts ['PASS'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.117,
+        "sku": "CAIN-A75-009",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-009, 1 record(s), verdicts ['ACCEPT'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.118,
+        "sku": "CAIN-A75-010",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-010, 1 record(s), verdicts ['CLOSED'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.125,
+        "sku": "CAIN-A75-011",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-011, 1 record(s), verdicts ['CERTIFIED'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.128,
+        "sku": "CAIN-A75-012",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-012, 1 record(s), verdicts ['SUPPORTED'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.112,
+        "sku": "CAIN-A75-013",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-013, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.101,
+        "sku": "CAIN-A75-014",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-014, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.094,
+        "sku": "CAIN-A75-015",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-015, 1 record(s), verdicts ['PRESERVED'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.11,
+        "sku": "CAIN-A75-016",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-016, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.12,
+        "sku": "CAIN-A75-017",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-017, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.099,
+        "sku": "CAIN-A75-018",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-018, 1 record(s), verdicts ['CONFORMANT'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.121,
+        "sku": "CAIN-A75-019",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-019, 1 record(s), verdicts ['CONTAINED'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.121,
+        "sku": "CAIN-A75-020",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-020, 1 record(s), verdicts ['CONTAINED'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.098,
+        "sku": "CAIN-A75-021",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-021, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.102,
+        "sku": "CAIN-A75-022",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-022, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.098,
+        "sku": "CAIN-A75-023",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-023, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.104,
+        "sku": "CAIN-A75-024",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-024, 1 record(s), verdicts ['ALLOWED'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.123,
+        "sku": "CAIN-A75-025",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-025, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.101,
+        "sku": "CAIN-A75-026",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-026, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.099,
+        "sku": "CAIN-A75-027",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-027, 1 record(s), verdicts ['ACTIVE'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.108,
+        "sku": "CAIN-A75-028",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-028, 1 record(s), verdicts ['COMPLIANT'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.109,
+        "sku": "CAIN-A75-029",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-029, 1 record(s), verdicts ['COMPLIANT'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.13,
+        "sku": "CAIN-A75-030",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-030, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.117,
+        "sku": "CAIN-A75-031",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-031, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.107,
+        "sku": "CAIN-A75-032",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-032, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.122,
+        "sku": "CAIN-A75-033",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-033, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.12,
+        "sku": "CAIN-A75-034",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-034, 1 record(s), verdicts ['COMPLIANT'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.114,
+        "sku": "CAIN-A75-035",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-035, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.11,
+        "sku": "CAIN-A75-036",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-036, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.096,
+        "sku": "CAIN-A75-037",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-037, 1 record(s), verdicts ['COMPLIANT'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.101,
+        "sku": "CAIN-A75-038",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-038, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.101,
+        "sku": "CAIN-A75-039",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-039, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.111,
+        "sku": "CAIN-A75-040",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-040, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.107,
+        "sku": "CAIN-A75-041",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-041, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.106,
+        "sku": "CAIN-A75-042",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-042, 1 record(s), verdicts ['ACTIVE'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.107,
+        "sku": "CAIN-A75-043",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-043, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.098,
+        "sku": "CAIN-A75-044",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-044, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.102,
+        "sku": "CAIN-A75-045",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-045, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.11,
+        "sku": "CAIN-A75-046",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-046, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.11,
+        "sku": "CAIN-A75-047",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-047, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.102,
+        "sku": "CAIN-A75-048",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-048, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.108,
+        "sku": "CAIN-A75-049",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-049, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.109,
+        "sku": "CAIN-A75-050",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-050, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.088,
+        "sku": "CAIN-A75-051",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-051, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.089,
+        "sku": "CAIN-A75-052",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-052, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.093,
+        "sku": "CAIN-A75-053",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-053, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.088,
+        "sku": "CAIN-A75-054",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-054, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.103,
+        "sku": "CAIN-A75-055",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-055, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.11,
+        "sku": "CAIN-A75-056",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-056, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.108,
+        "sku": "CAIN-A75-057",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-057, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.112,
+        "sku": "CAIN-A75-058",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-058, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.11,
+        "sku": "CAIN-A75-059",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-059, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.108,
+        "sku": "CAIN-A75-060",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-060, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.098,
+        "sku": "CAIN-A75-061",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-061, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.115,
+        "sku": "CAIN-A75-062",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-062, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.118,
+        "sku": "CAIN-A75-063",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-063, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.124,
+        "sku": "CAIN-A75-064",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-064, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.131,
+        "sku": "CAIN-A75-065",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-065, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.112,
+        "sku": "CAIN-A75-066",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-066, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.134,
+        "sku": "CAIN-A75-067",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-067, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.118,
+        "sku": "CAIN-A75-068",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-068, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.115,
+        "sku": "CAIN-A75-069",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-069, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.114,
+        "sku": "CAIN-A75-070",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-070, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.119,
+        "sku": "CAIN-A75-071",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-071, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.131,
+        "sku": "CAIN-A75-072",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-072, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.106,
+        "sku": "CAIN-A75-073",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-073, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.117,
+        "sku": "CAIN-A75-074",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-074, 1 record(s), verdicts ['SOUND'])"
+      },
+      {
+        "ok": true,
+        "payload": "run.json",
+        "present": true,
+        "returncode": 0,
+        "seconds": 0.114,
+        "sku": "CAIN-A75-075",
+        "verdict": "VERDICT: VERIFIED (CAIN-A75-075, 1 record(s), verdicts ['SOUND'])"
+      }
+    ],
+    "total": 75
+  },
+  "quarantine_latency": {
+    "is_quarantined_ms": {
+      "max": 0.58,
+      "p50": 0.334,
+      "p95": 0.49,
+      "p99": 0.525
+    },
+    "n": 300,
+    "quarantine_agent_ms": {
+      "max": 3.19,
+      "p50": 1.972,
+      "p95": 2.19,
+      "p99": 2.557
+    },
+    "scope": "single process, local SQLite WAL file, in-process cache; NOT cluster-wide, NOT measured across the 75 engines"
+  },
+  "run": {
+    "date": "2026-11-13",
+    "generated_at": "2026-11-13T05:42:49Z",
+    "git_head": "bc326cd203a48074ac7e6d23ffad0b6d9234c464",
+    "host": "vultr",
+    "note": "One run on one host. Selftest and offline verification read the checked-in samples and the published products bundle; they are not customer runs.",
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.43",
+    "python": "3.14.4"
+  },
+  "schema": "cain42.agentic75.verification-run.v1",
+  "selftest": {
+    "cmd": "/usr/bin/python3 -m cain_agentic_products.cli selftest --out /tmp/tmpk7ocvjyi",
+    "cwd": "/root/cain-studio-platform",
+    "manifests_checked": 75,
+    "manifests_verified": 75,
+    "rehash_failures": [],
+    "result_line": "75/75 DELIVERABLE SKUs produced a verified manifest.",
+    "returncode": 0,
+    "seconds": 5.363,
+    "stderr_tail": "",
+    "stdout_tail": "CAIN-A75-053  OK  consumer_agent  /tmp/tmpk7ocvjyi/CAIN-A75-053\nCAIN-A75-054  OK  trace_bench  /tmp/tmpk7ocvjyi/CAIN-A75-054\nCAIN-A75-055  OK  memory_eval  /tmp/tmpk7ocvjyi/CAIN-A75-055\nCAIN-A75-056  OK  bench_evidence  /tmp/tmpk7ocvjyi/CAIN-A75-056\nCAIN-A75-057  OK  commerce_refusal  /tmp/tmpk7ocvjyi/CAIN-A75-057\nCAIN-A75-058  OK  framework_eval  /tmp/tmpk7ocvjyi/CAIN-A75-058\nCAIN-A75-059  OK  browser_batch  /tmp/tmpk7ocvjyi/CAIN-A75-059\nCAIN-A75-060  OK  research_boundary  /tmp/tmpk7ocvjyi/CAIN-A75-060\nCAIN-A75-061  OK  domain_model  /tmp/tmpk7ocvjyi/CAIN-A75-061\nCAIN-A75-062  OK  local_agent  /tmp/tmpk7ocvjyi/CAIN-A75-062\nCAIN-A75-063  OK  chat_approval  /tmp/tmpk7ocvjyi/CAIN-A75-063\nCAIN-A75-064  OK  agent_inventory  /tmp/tmpk7ocvjyi/CAIN-A75-064\nCAIN-A75-065  OK  mobile_boundary  /tmp/tmpk7ocvjyi/CAIN-A75-065\nCAIN-A75-066  OK  browser_errand  /tmp/tmpk7ocvjyi/CAIN-A75-066\nCAIN-A75-067  OK  campaign_authority  /tmp/tmpk7ocvjyi/CAIN-A75-067\nCAIN-A75-068  OK  byo_agent  /tmp/tmpk7ocvjyi/CAIN-A75-068\nCAIN-A75-069  OK  interop_authority  /tmp/tmpk7ocvjyi/CAIN-A75-069\nCAIN-A75-070  OK  brand_agent  /tmp/tmpk7ocvjyi/CAIN-A75-070\nCAIN-A75-071  OK  proactive_lease  /tmp/tmpk7ocvjyi/CAIN-A75-071\nCAIN-A75-072  OK  saved_workflow  /tmp/tmpk7ocvjyi/CAIN-A75-072\nCAIN-A75-073  OK  industrial_knowledge  /tmp/tmpk7ocvjyi/CAIN-A75-073\nCAIN-A75-074  OK  mobile_expansion  /tmp/tmpk7ocvjyi/CAIN-A75-074\nCAIN-A75-075  OK  delegation_measure  /tmp/tmpk7ocvjyi/CAIN-A75-075\n\n75/75 DELIVERABLE SKUs produced a verified manifest."
+  },
+  "tests": {
+    "cmd": "/usr/bin/python3 -m pytest tests/test_a75_001_longrun.py /root/cain-studio-platform/tests/test_a75_002_labpreflight.py /root/cain-studio-platform/tests/test_a75_003_discoveryloop.py /root/cain-studio-platform/tests/test_a75_004_proofreview.py /root/cain-studio-platform/tests/test_a75_005_researchgraph.py /root/cain-studio-platform/tests/test_a75_006_swarmdelegation.py /root/cain-studio-platform/tests/test_a75_007_physicaltwin.py /root/cain-studio-platform/tests/test_a75_008_roboticsgate.py /root/cain-studio-platform/tests/test_a75_009_rndchange.py /root/cain-studio-platform/tests/test_a75_010_failurefix.py /root/cain-studio-platform/tests/test_a75_011_formalartifact.py /root/cain-studio-platform/tests/test_a75_012_binderevidence.py /root/cain-studio-platform/tests/test_a75_013_modelorchestration.py /root/cain-studio-platform/tests/test_a75_014_memoryauthority.py /root/cain-studio-platform/tests/test_a75_015_contextcompaction.py /root/cain-studio-platform/tests/test_a75_016_memoryconsolidation.py /root/cain-studio-platform/tests/test_a75_017_skillreview.py /root/cain-studio-platform/tests/test_a75_018_enterprisegov.py /root/cain-studio-platform/tests/test_a75_019_runtimecontainment.py /root/cain-studio-platform/tests/test_a75_020_oscontainment.py /root/cain-studio-platform/tests/test_a75_021_credentialreview.py /root/cain-studio-platform/tests/test_a75_022_walletmandate.py /root/cain-studio-platform/tests/test_a75_023_vulnpatch.py /root/cain-studio-platform/tests/test_a75_024_codinggate.py /root/cain-studio-platform/tests/test_a75_025_fleetdesign.py /root/cain-studio-platform/tests/test_a75_026_wormevidence.py /root/cain-studio-platform/tests/test_a75_027_agentlease.py /root/cain-studio-platform/tests/test_a75_028_mobilegate.py /root/cain-studio-platform/tests/test_a75_029_personalcontext.py /root/cain-studio-platform/tests/test_a75_030_bizconnector.py /root/cain-studio-platform/tests/test_a75_031_contextgraph.py /root/cain-studio-platform/tests/test_a75_032_retrievalprov.py /root/cain-studio-platform/tests/test_a75_033_clinictool.py /root/cain-studio-platform/tests/test_a75_034_regulatedevidence.py /root/cain-studio-platform/tests/test_a75_035_realtimegate.py /root/cain-studio-platform/tests/test_a75_036_threatevidence.py /root/cain-studio-platform/tests/test_a75_037_executiongov.py /root/cain-studio-platform/tests/test_a75_038_parallelruns.py /root/cain-studio-platform/tests/test_a75_039_fastpath.py /root/cain-studio-platform/tests/test_a75_040_creativetool.py /root/cain-studio-platform/tests/test_a75_041_creativeprov.py /root/cain-studio-platform/tests/test_a75_042_backgroundlease.py /root/cain-studio-platform/tests/test_a75_043_constructionschedule.py /root/cain-studio-platform/tests/test_a75_044_contractevidence.py /root/cain-studio-platform/tests/test_a75_045_remediationgate.py /root/cain-studio-platform/tests/test_a75_046_ontologypolicy.py /root/cain-studio-platform/tests/test_a75_047_commerceauthority.py /root/cain-studio-platform/tests/test_a75_048_checkoutmandate.py /root/cain-studio-platform/tests/test_a75_049_webtool.py /root/cain-studio-platform/tests/test_a75_050_agentrisk.py /root/cain-studio-platform/tests/test_a75_051_agentidentity.py /root/cain-studio-platform/tests/test_a75_052_a2adeal.py /root/cain-studio-platform/tests/test_a75_053_consumeragent.py /root/cain-studio-platform/tests/test_a75_054_tracebench.py /root/cain-studio-platform/tests/test_a75_055_memeval.py /root/cain-studio-platform/tests/test_a75_056_benchevidence.py /root/cain-studio-platform/tests/test_a75_057_commercerefusal.py /root/cain-studio-platform/tests/test_a75_058_frameworkeval.py /root/cain-studio-platform/tests/test_a75_059_browserbatch.py /root/cain-studio-platform/tests/test_a75_060_researchtool.py /root/cain-studio-platform/tests/test_a75_061_domainmodel.py /root/cain-studio-platform/tests/test_a75_062_localagent.py /root/cain-studio-platform/tests/test_a75_063_chatapproval.py /root/cain-studio-platform/tests/test_a75_064_agentinventory.py /root/cain-studio-platform/tests/test_a75_065_mobileboundary.py /root/cain-studio-platform/tests/test_a75_066_errand.py /root/cain-studio-platform/tests/test_a75_067_campaign.py /root/cain-studio-platform/tests/test_a75_068_byoagent.py /root/cain-studio-platform/tests/test_a75_069_interop.py /root/cain-studio-platform/tests/test_a75_070_brandagent.py /root/cain-studio-platform/tests/test_a75_071_proactive.py /root/cain-studio-platform/tests/test_a75_072_savedworkflow.py /root/cain-studio-platform/tests/test_a75_073_procedure.py /root/cain-studio-platform/tests/test_a75_074_mobileexpansion.py /root/cain-studio-platform/tests/test_a75_075_delegation.py tests/test_agentic_75.py tests/test_agentic_products.py tests/test_agentic_try_route.py -q --no-header -p no:cacheprovider",
+    "cwd": "/root/cain-studio-platform",
+    "returncode": 0,
+    "seconds": 220.728,
+    "stderr_tail": "",
+    "stdout_tail": "tests/test_a75_065_mobileboundary.py ................................... [ 78%]\n.................                                                        [ 78%]\ntests/test_a75_066_errand.py ........................................... [ 80%]\n                                                                         [ 80%]\ntests/test_a75_067_campaign.py .....................................     [ 81%]\ntests/test_a75_068_byoagent.py ......................................... [ 83%]\n                                                                         [ 83%]\ntests/test_a75_069_interop.py .......................................... [ 84%]\n.                                                                        [ 84%]\ntests/test_a75_070_brandagent.py ....................................... [ 86%]\n                                                                         [ 86%]\ntests/test_a75_071_proactive.py .......................................  [ 87%]\ntests/test_a75_072_savedworkflow.py .................................... [ 89%]\n...                                                                      [ 89%]\ntests/test_a75_073_procedure.py .....................................    [ 90%]\ntests/test_a75_074_mobileexpansion.py .................................. [ 91%]\n..                                                                       [ 91%]\ntests/test_a75_075_delegation.py ..................................      [ 93%]\ntests/test_agentic_75.py ............................................... [ 94%]\n........................................                                 [ 96%]\ntests/test_agentic_products.py ......................................... [ 97%]\n................................................                         [ 99%]\ntests/test_agentic_try_route.py ......                                   [100%]\n\n======================= 2687 passed in 216.85s (0:03:36) =======================",
+    "summary_line": "2687 passed in 216.85s (0:03:36)"
+  }
+}

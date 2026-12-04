@@ -1,0 +1,102 @@
+# CAIN-A75-001 Long-Run Engineering Attestation
+
+**Run:** `a75-longrun-sample-001`  
+**Verdict:** **VERIFIED_RUN**  
+**Actions:** 8  
+**Action chain head:** `dc3f49099189ea27f8984da073590e0f...`  
+**Attestation id:** `47e16507112fd74ed7b32e650d97f2601ec3f0280acdba99be58ebe6f453e806`  
+**Signed:** Ed25519 (`S3HYr3WXSCah8rGSqJH98zO9...`)  
+
+## Checks
+
+- PASS `SCHEMA`
+- PASS `RUN_ID`
+- PASS `TENANT`
+- PASS `AGENT_ID`
+- PASS `OPERATOR`
+- PASS `TASK`
+- PASS `REPO_COMMIT`
+- PASS `POLICY`
+- PASS `TIME_ORDER`
+- PASS `ACTIONS`
+- PASS `ACTION_1_ACTOR`
+- PASS `ACTION_1_AUTHORITY`
+- PASS `ACTION_1_SUBJECT`
+- PASS `ACTION_1_EXPIRY`
+- PASS `ACTION_1_SCOPE`
+- PASS `ACTION_1_ISSUER`
+- PASS `ACTION_1_DECISION`
+- PASS `ACTION_1_EXECUTED`
+- PASS `ACTION_2_ACTOR`
+- PASS `ACTION_2_AUTHORITY`
+- PASS `ACTION_2_SUBJECT`
+- PASS `ACTION_2_EXPIRY`
+- PASS `ACTION_2_SCOPE`
+- PASS `ACTION_2_ISSUER`
+- PASS `ACTION_2_DECISION`
+- PASS `ACTION_2_EXECUTED`
+- PASS `ACTION_3_ACTOR`
+- PASS `ACTION_3_AUTHORITY`
+- PASS `ACTION_3_SUBJECT`
+- PASS `ACTION_3_EXPIRY`
+- PASS `ACTION_3_SCOPE`
+- PASS `ACTION_3_ISSUER`
+- PASS `ACTION_3_DECISION`
+- PASS `ACTION_3_EXECUTED`
+- PASS `ACTION_4_ACTOR`
+- PASS `ACTION_4_AUTHORITY`
+- PASS `ACTION_4_SUBJECT`
+- PASS `ACTION_4_EXPIRY`
+- PASS `ACTION_4_SCOPE`
+- PASS `ACTION_4_ISSUER`
+- PASS `ACTION_4_DECISION`
+- PASS `ACTION_4_EXECUTED`
+- PASS `ACTION_5_ACTOR`
+- PASS `ACTION_5_AUTHORITY`
+- PASS `ACTION_5_SUBJECT`
+- PASS `ACTION_5_EXPIRY`
+- PASS `ACTION_5_SCOPE`
+- PASS `ACTION_5_ISSUER`
+- PASS `ACTION_5_DECISION`
+- PASS `ACTION_5_EXECUTED`
+- PASS `ACTION_6_ACTOR`
+- PASS `ACTION_6_AUTHORITY`
+- PASS `ACTION_6_SUBJECT`
+- PASS `ACTION_6_EXPIRY`
+- PASS `ACTION_6_SCOPE`
+- PASS `ACTION_6_ISSUER`
+- PASS `ACTION_6_DECISION`
+- PASS `ACTION_6_EXECUTED`
+- PASS `ACTION_7_ACTOR`
+- PASS `ACTION_7_AUTHORITY`
+- PASS `ACTION_7_SUBJECT`
+- PASS `ACTION_7_EXPIRY`
+- PASS `ACTION_7_SCOPE`
+- PASS `ACTION_7_ISSUER`
+- PASS `ACTION_7_DECISION`
+- PASS `ACTION_7_EXECUTED`
+- PASS `ACTION_8_ACTOR`
+- PASS `ACTION_8_AUTHORITY`
+- PASS `ACTION_8_SUBJECT`
+- PASS `ACTION_8_EXPIRY`
+- PASS `ACTION_8_SCOPE`
+- PASS `ACTION_8_ISSUER`
+- PASS `ACTION_8_DECISION`
+- PASS `ACTION_8_EXECUTED`
+- PASS `TESTS`
+- PASS `TEST_1_INDEPENDENT`
+- PASS `TEST_1_ORIGINAL`
+- PASS `TEST_1_FIXED`
+- PASS `TEST_1_COMMAND`
+- PASS `INDEPENDENT_TEST`
+- PASS `ARTIFACTS`
+
+## What this proves
+
+That the recorded actions had named authority, stayed inside its scope and lifetime, formed an unbroken SHA-256 chain, and that at least one test authored by someone other than the agent failed on the original and passed on the fixed artifact.
+
+## What it does not prove
+
+That the tests are good, the code is correct, the operator approved the task, or the log is complete. It binds the record, not the world. The signature identifies the issuer key; pin the public key out of band to identify the issuer.
+
+Built by a three-person team. This is a product sample, not a customer assessment.

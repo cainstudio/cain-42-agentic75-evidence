@@ -1,0 +1,10 @@
+{
+  "files": {
+    "public_key.txt": "e17d4b1fe96ee3c0cdde81c1f14efe75af708fa25192dd0cbe32378649ac197f",
+    "report.md": "898c7899e82a1381c846935f2155f735bedf270e2abe773ce2f131ef88ed1863",
+    "run.json": "77d611ec7fd34724b378a0bfc567b18fa5b0ce18af00b56a577dca93543012d9",
+    "verify_offline.py": "f01d7b39a8e8c51fa43fbe32510adae6c116f1ce36ed85ca9d6f47216b87995c"
+  },
+  "schema": "cain42.a75.lab.preflight.bundle.v1",
+  "verify": "python3 verify_offline.py run.json --pinned-key uow6SNujj4Cuk0GHsw7fxAuDPldKTC7xuWWinaewO40="
+}

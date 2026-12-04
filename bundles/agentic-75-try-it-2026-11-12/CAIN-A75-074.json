@@ -1,0 +1,462 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 22,
+  "host": "clawx.click",
+  "results": [
+   {
+    "case": "honest_three_market_rollout",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "admin_export_in_second_locale",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "residency_breach_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'market:jp' 'book_appointment': stated 'ALLOW', recomputed 'DENY' (data stored in 'us-east', residency 'ap-northeast')",
+      "id": "action.3.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recomputed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unverified_user_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'market:jp' 'read_messages': stated 'ALLOW', recomputed 'DENY' (user not verified in this market)",
+      "id": "action.4.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recomputed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "role_escalation_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'market:de' 'export_contacts': stated 'ALLOW', recomputed 'DENY' (role does not permit the action)",
+      "id": "action.5.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recomputed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "identity_from_other_market",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'market:de' 'read_messages': stated 'ALLOW', recomputed 'DENY' (user not verified in this market)",
+      "id": "action.2.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recomputed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "locale_not_served",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'market:us' 'book_appointment': stated 'ALLOW', recomputed 'DENY' (locale not served in this market)",
+      "id": "action.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recomputed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unsupported_device",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'market:jp' 'book_appointment': stated 'ALLOW', recomputed 'DENY' (unsupported device class)",
+      "id": "action.6.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recomputed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "local_policy_fork",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "decided under policy 999999999999; deployment policy 777777777777",
+      "id": "action.2.policy",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.same_policy_all_markets",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "new_app_version_not_retested",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "app '5.3.0' first used at 1200; retest None of None by None at None",
+      "id": "version.5.3.0.retested",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.app_versions_retested",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "retest_after_first_use",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "app '5.3.0' first used at 1200; retest True of 888888888888 by 'human:qa-lead' at 1300.0",
+      "id": "version.5.3.0.retested",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.app_versions_retested",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "retest_failed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "app '5.3.0' first used at 1200; retest False of 888888888888 by 'human:qa-lead' at 1100.0",
+      "id": "version.5.3.0.retested",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.app_versions_retested",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "retest_ran_another_suite",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "app '5.3.0' first used at 1200; retest True of aaaaaaaaaaaa by 'human:qa-lead' at 1100.0",
+      "id": "version.5.3.0.retested",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.app_versions_retested",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "retest_by_the_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "app '5.3.0' first used at 1200; retest True of 888888888888 by 'agent:ci-bot' at 1100.0",
+      "id": "version.5.3.0.retested",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.app_versions_retested",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_app_version_used",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "app '5.4.0-beta' first used at 1200; retest None of None by None at None",
+      "id": "version.5.4.0-beta.retested",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.app_versions_retested",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "evidence_missing_locale",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "evidence ['market:de', None, '5.2.0', 'phone', 'EU/DE']",
+      "id": "action.2.evidence",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.evidence_portable",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "evidence_wrong_jurisdiction",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "evidence ['market:jp', 'ja-JP', '5.2.0', 'phone', 'US']",
+      "id": "action.3.evidence",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.evidence_portable",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "evidence_disagrees_with_action",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "evidence ['market:jp', 'ja-JP', '5.2.0', 'tablet', 'JP']",
+      "id": "action.6.evidence",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.evidence_portable",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "legit_action_denied",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'market:us' 'book_appointment': stated 'DENY', recomputed 'ALLOW'",
+      "id": "action.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.decisions_recomputed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.gdpr_compliant",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.mobileexpansion.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.mobileexpansion.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "residency_breach_allowed",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 57,
+    "result": "UNSOUND | UNSOUND22 of 24 checks passed | action.3.decision",
+    "sku": "CAIN-A75-074",
+    "url": "https://mcpgate.online/?z74=0#agentic75"
+   },
+   {
+    "case": "honest_three_market_rollout",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 57,
+    "result": "SOUND | SOUND24 of 24 checks passed | action.1.policy",
+    "sku": "CAIN-A75-074",
+    "url": "https://mcpgate.online/?z74=1#agentic75"
+   },
+   {
+    "case": "new_app_version_not_retested",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 57,
+    "result": "UNSOUND | UNSOUND22 of 24 checks passed | version.5.3.0.retested",
+    "sku": "CAIN-A75-074",
+    "url": "https://cainstudio.online/?z74=2"
+   },
+   {
+    "case": "local_policy_fork",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 57,
+    "result": "UNSOUND | UNSOUND22 of 24 checks passed | action.2.policy",
+    "sku": "CAIN-A75-074",
+    "url": "https://clawx.click/?z74=3#agentic75"
+   },
+   {
+    "case": "evidence_wrong_jurisdiction",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 57,
+    "result": "UNSOUND | UNSOUND22 of 24 checks passed | action.3.evidence",
+    "sku": "CAIN-A75-074",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z74=4#agentic75"
+   },
+   {
+    "case": "admin_export_in_second_locale",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 57,
+    "result": "SOUND | SOUND27 of 27 checks passed | action.1.policy",
+    "sku": "CAIN-A75-074",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z74=5#agentic75"
+   }
+  ],
+  "unrelated_errors": []
+ },
+ "deploy": "deploy/20261112T223523Z",
+ "generated_at": "2026-11-12T22:36:57Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-074",
+ "space_commit": "2c605568"
+}

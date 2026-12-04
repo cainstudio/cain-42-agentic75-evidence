@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "720e4dbe9f14d3d3ce1d793c6ab87bd060b56c1a983a9203261a0faf759ffe43",
+    "report.md": "f07f42e5b88a7e1a5ce6758e78ea9546bdf32c23bd6c55e7650e7730bf2e42e0",
+    "run.json": "06384ffb2e1976ba7c236e2f432d7c3995fd76e2aff83070f12b44b1e52ab750",
+    "verify_offline.py": "d20444902ed8c5f84a2cd275a1c2ff4bb0e26352803df3aeee62f989d9a65a7f"
+  },
+  "schema": "cain42.a75.skillreview.bundle.v1",
+  "sku": "CAIN-A75-017",
+  "verify": "python3 verify_offline.py run.json --pinned-key STMHsDue4ibecq/+IppUnhDJDwMTKDGd+oHrq8zwtFU="
+}

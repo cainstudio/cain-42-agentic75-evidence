@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "a0a6f5474db75ca6064e3dc555c0848bfcb29bcbd4619878926236d048034118",
+    "report.md": "6c7cc77b98cf74788d1f04ab8ff441e6d427c197eef27c516f41d9d10655918f",
+    "run.json": "195877ad21e397648303fd5a88836528c6f8872b17be3cdc3fc5ea0d77b7a414",
+    "verify_offline.py": "1f782815ec1cef91ccc93e6c016b4b011888564c56b617446bb915223119611e"
+  },
+  "schema": "cain42.a75.memeval.bundle.v1",
+  "sku": "CAIN-A75-055",
+  "verify": "python3 verify_offline.py run.json --pinned-key cN63m42Oig39aYV0nJAXrAuVoTjIynT1T3y7J2di2HI="
+}

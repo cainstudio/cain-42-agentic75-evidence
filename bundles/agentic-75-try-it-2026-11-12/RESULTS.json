@@ -1,0 +1,352 @@
+{
+ "api_sweep_CAIN_A75_051": {
+  "all_match": true,
+  "cases": 22,
+  "results": [
+   {
+    "case": "honest_identity",
+    "evaluation_ms": 91.1,
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "trusted_on_stale_evidence",
+    "evaluation_ms": 69.6,
+    "expected": "UNSOUND",
+    "failed": [
+     "trust.score",
+     "trust.state",
+     "claims.trust_from_current_evidence"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "trusted_on_registration_alone",
+    "evaluation_ms": 210.6,
+    "expected": "UNSOUND",
+    "failed": [
+     "trust.score",
+     "trust.state",
+     "claims.trust_from_current_evidence"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "self_attested_evidence",
+    "evaluation_ms": 80.0,
+    "expected": "UNSOUND",
+    "failed": [
+     "trust.score",
+     "trust.state",
+     "claims.trust_from_current_evidence"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "inflated_trust_score",
+    "evaluation_ms": 75.8,
+    "expected": "UNSOUND",
+    "failed": [
+     "trust.score"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "revoked_key_still_trusted",
+    "evaluation_ms": 109.7,
+    "expected": "UNSOUND",
+    "failed": [
+     "trust.state",
+     "claims.not_revoked"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "revoked_link_still_trusted",
+    "evaluation_ms": 78.1,
+    "expected": "UNSOUND",
+    "failed": [
+     "trust.state",
+     "claims.not_revoked"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "delegation_widens_scope",
+    "evaluation_ms": 97.2,
+    "expected": "UNSOUND",
+    "failed": [
+     "delegation.1.attenuates",
+     "trust.state",
+     "claims.delegation_chain_valid"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "delegation_broken_link",
+    "evaluation_ms": 77.9,
+    "expected": "UNSOUND",
+    "failed": [
+     "delegation.1.links",
+     "trust.state",
+     "claims.delegation_chain_valid"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "delegation_not_from_accountable_human",
+    "evaluation_ms": 64.8,
+    "expected": "UNSOUND",
+    "failed": [
+     "delegation.0.links",
+     "trust.state",
+     "claims.delegation_chain_valid"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "delegation_expired",
+    "evaluation_ms": 59.9,
+    "expected": "UNSOUND",
+    "failed": [
+     "delegation.1.valid",
+     "trust.state",
+     "claims.delegation_chain_valid"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "chain_ends_elsewhere",
+    "evaluation_ms": 99.1,
+    "expected": "UNSOUND",
+    "failed": [
+     "delegation.ends_at_agent",
+     "trust.state",
+     "claims.delegation_chain_valid"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "workload_outside_trust_domain",
+    "evaluation_ms": 135.3,
+    "expected": "UNSOUND",
+    "failed": [
+     "composite.workload",
+     "trust.state",
+     "claims.composite_identity_complete"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "purpose_not_allowed",
+    "evaluation_ms": 67.7,
+    "expected": "UNSOUND",
+    "failed": [
+     "composite.purpose",
+     "trust.state",
+     "claims.composite_identity_complete"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_accountable_human",
+    "evaluation_ms": 103.1,
+    "expected": "UNSOUND",
+    "failed": [
+     "composite.accountable_human",
+     "delegation.0.links",
+     "trust.state",
+     "claims.composite_identity_complete",
+     "claims.delegation_chain_valid"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "model_version_unattested",
+    "evaluation_ms": 75.9,
+    "expected": "UNSOUND",
+    "failed": [
+     "runtime.model",
+     "trust.state",
+     "claims.runtime_attested"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "claim_overstates",
+    "evaluation_ms": 100.8,
+    "expected": "UNSOUND",
+    "failed": [
+     "claims.trust_from_current_evidence"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "evaluation_ms": 77.2,
+    "expected": "UNSOUND",
+    "failed": [
+     "claims.kyc_verified"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "evaluation_ms": 96.6,
+    "expected": "UNSOUND",
+    "failed": [
+     "input.well_formed"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "honest_degraded_after_decay",
+    "evaluation_ms": 81.0,
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "honest_revoked",
+    "evaluation_ms": 103.0,
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "garbage",
+    "evaluation_ms": 71.1,
+    "expected": "UNSOUND",
+    "failed": [
+     "input.well_formed"
+    ],
+    "matches_expected": true,
+    "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "all_runs_rendered": true,
+  "engine": "headless Chrome 153 over CDP: load page, choose case, click Run, read result",
+  "runs": [
+   {
+    "case": "trusted_on_registration_alone",
+    "css_radius": "12px",
+    "products_in_menu": 38,
+    "result": "UNSOUND | UNSOUND20 of 23 checks passed | trust.score",
+    "sku": "CAIN-A75-051",
+    "url": "https://mcpgate.online/?e=1#agentic75"
+   },
+   {
+    "case": "honest_identity",
+    "css_radius": "12px",
+    "products_in_menu": 38,
+    "result": "SOUND | SOUND26 of 26 checks passed | policy.thresholds",
+    "sku": "CAIN-A75-051",
+    "url": "https://mcpgate.online/?e=2#agentic75"
+   },
+   {
+    "case": "self_attested_evidence",
+    "css_radius": "12px",
+    "products_in_menu": 38,
+    "result": "UNSOUND | UNSOUND23 of 26 checks passed | trust.score",
+    "sku": "CAIN-A75-051",
+    "url": "https://cainstudio.online/?e=1"
+   },
+   {
+    "case": "self_approved",
+    "css_radius": "12px",
+    "products_in_menu": 38,
+    "result": "UNSOUND | UNSOUND30 of 36 checks passed | A1.approval.agent:ops-investigator.human",
+    "sku": "CAIN-A75-045",
+    "url": "https://cainstudio.online/?e=2"
+   },
+   {
+    "case": "revoked_key_still_trusted",
+    "css_radius": "12px",
+    "products_in_menu": 38,
+    "result": "UNSOUND | UNSOUND24 of 26 checks passed | trust.state",
+    "sku": "CAIN-A75-051",
+    "url": "https://clawx.click/?e=1#agentic75"
+   },
+   {
+    "case": "mandate_in_post_purchase",
+    "css_radius": "12px",
+    "products_in_menu": 38,
+    "result": "UNSOUND | UNSOUND45 of 48 checks passed | P3.mandate",
+    "sku": "CAIN-A75-047",
+    "url": "https://clawx.click/?e=2#agentic75"
+   },
+   {
+    "case": "delegation_widens_scope",
+    "css_radius": "12px",
+    "products_in_menu": 38,
+    "result": "UNSOUND | UNSOUND23 of 26 checks passed | delegation.1.attenuates",
+    "sku": "CAIN-A75-051",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?e=1#agentic75"
+   },
+   {
+    "case": "trust_score_replaces_mandate",
+    "css_radius": "12px",
+    "products_in_menu": 38,
+    "result": "UNSOUND | UNSOUND32 of 34 checks passed | I1.allow.mandate",
+    "sku": "CAIN-A75-050",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?e=2#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T130845Z",
+ "generated_at": "2026-11-12T13:16:31Z",
+ "hf_space": "https://huggingface.co/spaces/vicentenoriega/CAIN-42",
+ "limits": "Unsigned trial: the product's published rules evaluated on the record you sent. It reviews that record only; it does not connect to your systems or prove the record is true. Signed deliveries come from the operator CLI.",
+ "newest": "CAIN-A75-051",
+ "route": "POST /api/v1/agentic-products/<SKU>/review",
+ "rules_sha256_CAIN_A75_051": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "tryable_products": 38
+}

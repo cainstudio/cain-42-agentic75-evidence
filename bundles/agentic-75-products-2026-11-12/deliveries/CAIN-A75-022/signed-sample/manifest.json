@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "712c3f034cd9e47408870cc4a02cac86600113b8349f974dd03fd69495f31f73",
+    "report.md": "90898423767f07e8de42983a24fc68d3c25a872625a13bddf5ce92f8bf3ead36",
+    "run.json": "e206cd3a0a3dc60faf32b302321c5de303620d8f838a2110604c96db9ccad257",
+    "verify_offline.py": "a5e2c67b731c89a21f366b87be3825e9bc9bf234dbec2ca5b95c1aad3cea30b8"
+  },
+  "schema": "cain42.a75.walletmandate.bundle.v1",
+  "sku": "CAIN-A75-022",
+  "verify": "python3 verify_offline.py run.json --pinned-key YeXL6899y+7nUoviMzT9U/BU7B6/PdEPWP1nv5dwPWs="
+}

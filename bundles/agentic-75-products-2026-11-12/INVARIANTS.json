@@ -1,0 +1,56 @@
+{
+  "checks": [
+    {
+      "check": "catalog has 75 products",
+      "held": true,
+      "id": "A75-I1"
+    },
+    {
+      "check": "SKUs are unique",
+      "held": true,
+      "id": "A75-I2"
+    },
+    {
+      "check": "status counts sum to 75",
+      "held": true,
+      "id": "A75-I3"
+    },
+    {
+      "check": "every DELIVERABLE has an engine",
+      "held": true,
+      "id": "A75-I4"
+    },
+    {
+      "check": "every DELIVERABLE engine module exists",
+      "held": true,
+      "id": "A75-I5"
+    },
+    {
+      "check": "every product links to a development page",
+      "held": true,
+      "id": "A75-I6"
+    },
+    {
+      "check": "all 75 selftest manifests verified",
+      "held": true,
+      "id": "A75-I7"
+    },
+    {
+      "check": "every selftest manifest is unsigned",
+      "held": true,
+      "id": "A75-I8"
+    },
+    {
+      "check": "64 sample deliveries included",
+      "held": true,
+      "id": "A75-I9"
+    },
+    {
+      "check": "no vendor partnership or customer claim",
+      "held": true,
+      "id": "A75-I10"
+    }
+  ],
+  "generated_at": "2026-11-12",
+  "schema": "cain42.agentic75.invariants.v1"
+}

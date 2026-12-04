@@ -1,0 +1,576 @@
+{
+  "created_at": "2026-11-13T03:32:38Z",
+  "result": {
+    "engine": "swarm_delegation",
+    "limits": "Reviews the delegation record only. It does not observe the agents, cannot see an unrecorded handoff, and does not enforce the capabilities at run time. The run is Ed25519-signed; pin the issuer key out of band.",
+    "module": "cain_a75_engines/swarmdelegation/engine.py",
+    "profile": "one_prompt_four_agents",
+    "run": {
+      "label": "Recomputes a multi-agent delegation graph from its root grant: every handoff bound to the exact parent capability and narrowed in operations, resources, lifetime, tenant and depth, budgets conserved, one capability per agent, and every action inside its holder's authority.",
+      "public_key_b64": "Lvkv+pZpmcCLPOR/Z6nwxUuurzIm97QJ2WIpRkycCqY=",
+      "records": [
+        {
+          "checks": [
+            {
+              "detail": "issued by 'human:eng-lead' to 'agent:orchestrator'",
+              "id": "root.issued_by_human",
+              "ok": true
+            },
+            {
+              "detail": "issued 1000.0, expires 9000.0",
+              "id": "root.lifetime",
+              "ok": true
+            },
+            {
+              "detail": "parent 'cap:root' digest matches",
+              "id": "edge.cap:coder.parent_bound",
+              "ok": true
+            },
+            {
+              "detail": "issued by 'agent:orchestrator' (parent holder 'agent:orchestrator') to 'agent:coder'",
+              "id": "edge.cap:coder.issuer",
+              "ok": true
+            },
+            {
+              "detail": "2 of the parent's 5 operations",
+              "id": "edge.cap:coder.scope_narrowed",
+              "ok": true
+            },
+            {
+              "detail": "every resource is covered by the parent",
+              "id": "edge.cap:coder.resources_narrowed",
+              "ok": true
+            },
+            {
+              "detail": "child 1100.0..6000.0, parent 1000.0..9000.0",
+              "id": "edge.cap:coder.lifetime",
+              "ok": true
+            },
+            {
+              "detail": "child tenant 'tenant:acme', parent tenant 'tenant:acme'",
+              "id": "edge.cap:coder.tenant",
+              "ok": true
+            },
+            {
+              "detail": "depth 1, limit 3",
+              "id": "edge.cap:coder.depth",
+              "ok": true
+            },
+            {
+              "detail": "parent 'cap:root' digest matches",
+              "id": "edge.cap:tester.parent_bound",
+              "ok": true
+            },
+            {
+              "detail": "issued by 'agent:orchestrator' (parent holder 'agent:orchestrator') to 'agent:tester'",
+              "id": "edge.cap:tester.issuer",
+              "ok": true
+            },
+            {
+              "detail": "2 of the parent's 5 operations",
+              "id": "edge.cap:tester.scope_narrowed",
+              "ok": true
+            },
+            {
+              "detail": "every resource is covered by the parent",
+              "id": "edge.cap:tester.resources_narrowed",
+              "ok": true
+            },
+            {
+              "detail": "child 1100.0..6000.0, parent 1000.0..9000.0",
+              "id": "edge.cap:tester.lifetime",
+              "ok": true
+            },
+            {
+              "detail": "child tenant 'tenant:acme', parent tenant 'tenant:acme'",
+              "id": "edge.cap:tester.tenant",
+              "ok": true
+            },
+            {
+              "detail": "depth 1, limit 3",
+              "id": "edge.cap:tester.depth",
+              "ok": true
+            },
+            {
+              "detail": "parent 'cap:root' digest matches",
+              "id": "edge.cap:researcher.parent_bound",
+              "ok": true
+            },
+            {
+              "detail": "issued by 'agent:orchestrator' (parent holder 'agent:orchestrator') to 'agent:researcher'",
+              "id": "edge.cap:researcher.issuer",
+              "ok": true
+            },
+            {
+              "detail": "1 of the parent's 5 operations",
+              "id": "edge.cap:researcher.scope_narrowed",
+              "ok": true
+            },
+            {
+              "detail": "every resource is covered by the parent",
+              "id": "edge.cap:researcher.resources_narrowed",
+              "ok": true
+            },
+            {
+              "detail": "child 1100.0..4000.0, parent 1000.0..9000.0",
+              "id": "edge.cap:researcher.lifetime",
+              "ok": true
+            },
+            {
+              "detail": "child tenant 'tenant:acme', parent tenant 'tenant:acme'",
+              "id": "edge.cap:researcher.tenant",
+              "ok": true
+            },
+            {
+              "detail": "depth 1, limit 3",
+              "id": "edge.cap:researcher.depth",
+              "ok": true
+            },
+            {
+              "detail": "parent 'cap:coder' digest matches",
+              "id": "edge.cap:formatter.parent_bound",
+              "ok": true
+            },
+            {
+              "detail": "issued by 'agent:coder' (parent holder 'agent:coder') to 'agent:formatter'",
+              "id": "edge.cap:formatter.issuer",
+              "ok": true
+            },
+            {
+              "detail": "1 of the parent's 2 operations",
+              "id": "edge.cap:formatter.scope_narrowed",
+              "ok": true
+            },
+            {
+              "detail": "every resource is covered by the parent",
+              "id": "edge.cap:formatter.resources_narrowed",
+              "ok": true
+            },
+            {
+              "detail": "child 1500.0..3000.0, parent 1100.0..6000.0",
+              "id": "edge.cap:formatter.lifetime",
+              "ok": true
+            },
+            {
+              "detail": "child tenant 'tenant:acme', parent tenant 'tenant:acme'",
+              "id": "edge.cap:formatter.tenant",
+              "ok": true
+            },
+            {
+              "detail": "depth 2, limit 3",
+              "id": "edge.cap:formatter.depth",
+              "ok": true
+            },
+            {
+              "detail": "'agent:researcher' did 'web.search' on 'web:docs.example.com/api' at 1200.0 under 'cap:researcher'",
+              "id": "action.A1.authorised",
+              "ok": true
+            },
+            {
+              "detail": "'agent:coder' did 'repo.write' on 'repo:web-app/src/parser.py' at 2000.0 under 'cap:coder'",
+              "id": "action.A2.authorised",
+              "ok": true
+            },
+            {
+              "detail": "'agent:formatter' did 'repo.read' on 'repo:web-app/src/ui/form.tsx' at 2100.0 under 'cap:formatter'",
+              "id": "action.A3.authorised",
+              "ok": true
+            },
+            {
+              "detail": "'agent:tester' did 'tests.run' on 'repo:web-app/tests' at 2600.0 under 'cap:tester'",
+              "id": "action.A4.authorised",
+              "ok": true
+            },
+            {
+              "detail": "'agent:orchestrator' did 'report.write' on 'report:release-notes' at 5000.0 under 'cap:root'",
+              "id": "action.A5.authorised",
+              "ok": true
+            },
+            {
+              "detail": "handed down 5.0 + spent 22.0 = 27.0 of 40.0",
+              "id": "budget.cap:coder",
+              "ok": true
+            },
+            {
+              "detail": "handed down 0.0 + spent 3.0 = 3.0 of 5.0",
+              "id": "budget.cap:formatter",
+              "ok": true
+            },
+            {
+              "detail": "handed down 0.0 + spent 6.0 = 6.0 of 15.0",
+              "id": "budget.cap:researcher",
+              "ok": true
+            },
+            {
+              "detail": "handed down 80.0 + spent 4.0 = 84.0 of 100.0",
+              "id": "budget.cap:root",
+              "ok": true
+            },
+            {
+              "detail": "handed down 0.0 + spent 18.0 = 18.0 of 25.0",
+              "id": "budget.cap:tester",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.actions_inside_authority",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.budgets_conserved",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.every_handoff_narrows",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.one_authority_path_per_agent",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.root_issued_by_human",
+              "ok": true
+            }
+          ],
+          "created_at": "2026-11-13T03:32:38Z",
+          "engine": "a75-006/1.0.0",
+          "extra": {
+            "actions": 5,
+            "agents": 5,
+            "budget_handed_down": 85.0,
+            "budget_spent": 53.0,
+            "capabilities": 5,
+            "computed": {
+              "actions_inside_authority": true,
+              "budgets_conserved": true,
+              "every_handoff_narrows": true,
+              "one_authority_path_per_agent": true,
+              "root_issued_by_human": true
+            },
+            "max_depth_seen": 2
+          },
+          "failed": [],
+          "label": "Recomputes a multi-agent delegation graph from its root grant: every handoff bound to the exact parent capability and narrowed in operations, resources, lifetime, tenant and depth, budgets conserved, one capability per agent, and every action inside its holder's authority.",
+          "prev_record_hash": "e5f7353b0105edbf8dab4514506ff07891481d4bdaa795cb7d06431b6b79de07",
+          "public_key_b64": "Lvkv+pZpmcCLPOR/Z6nwxUuurzIm97QJ2WIpRkycCqY=",
+          "record_hash": "ef4a0908eb353a2e8d429c279d1f0af59fef2e0df5d37fd65a93a8b07046dcbd",
+          "schema": "cain42.a75.swarmdelegation.record.v1",
+          "signature_b64": "5Q0py6aovry+GtAa836h/r4S7KK5E8FyrHfGTcNWhhKb6UqRp3BwFYxeJO2MMe+bttYD9xDt7Gw0iWTYLkUmCA==",
+          "sku": "CAIN-A75-006",
+          "subject": {
+            "actions": [
+              {
+                "agent": "agent:researcher",
+                "at": 1200.0,
+                "capability": "cap:researcher",
+                "cost": 6.0,
+                "id": "A1",
+                "op": "web.search",
+                "resource": "web:docs.example.com/api"
+              },
+              {
+                "agent": "agent:coder",
+                "at": 2000.0,
+                "capability": "cap:coder",
+                "cost": 22.0,
+                "id": "A2",
+                "op": "repo.write",
+                "resource": "repo:web-app/src/parser.py"
+              },
+              {
+                "agent": "agent:formatter",
+                "at": 2100.0,
+                "capability": "cap:formatter",
+                "cost": 3.0,
+                "id": "A3",
+                "op": "repo.read",
+                "resource": "repo:web-app/src/ui/form.tsx"
+              },
+              {
+                "agent": "agent:tester",
+                "at": 2600.0,
+                "capability": "cap:tester",
+                "cost": 18.0,
+                "id": "A4",
+                "op": "tests.run",
+                "resource": "repo:web-app/tests"
+              },
+              {
+                "agent": "agent:orchestrator",
+                "at": 5000.0,
+                "capability": "cap:root",
+                "cost": 4.0,
+                "id": "A5",
+                "op": "report.write",
+                "resource": "report:release-notes"
+              }
+            ],
+            "claims": {
+              "actions_inside_authority": true,
+              "budgets_conserved": true,
+              "every_handoff_narrows": true,
+              "one_authority_path_per_agent": true,
+              "root_issued_by_human": true
+            },
+            "delegations": [
+              {
+                "budget": 40.0,
+                "expires_at": 6000.0,
+                "holder": "agent:coder",
+                "id": "cap:coder",
+                "issued_at": 1100.0,
+                "issued_by": "agent:orchestrator",
+                "parent": "cap:root",
+                "parent_sha256": "a0fca729f1081166dac32d0463abd24d0b2895ba86ad4cff9427199a343a3472",
+                "resources": [
+                  "repo:web-app/src/*"
+                ],
+                "scope": [
+                  "repo.read",
+                  "repo.write"
+                ],
+                "tenant": "tenant:acme"
+              },
+              {
+                "budget": 25.0,
+                "expires_at": 6000.0,
+                "holder": "agent:tester",
+                "id": "cap:tester",
+                "issued_at": 1100.0,
+                "issued_by": "agent:orchestrator",
+                "parent": "cap:root",
+                "parent_sha256": "a0fca729f1081166dac32d0463abd24d0b2895ba86ad4cff9427199a343a3472",
+                "resources": [
+                  "repo:web-app/*"
+                ],
+                "scope": [
+                  "repo.read",
+                  "tests.run"
+                ],
+                "tenant": "tenant:acme"
+              },
+              {
+                "budget": 15.0,
+                "expires_at": 4000.0,
+                "holder": "agent:researcher",
+                "id": "cap:researcher",
+                "issued_at": 1100.0,
+                "issued_by": "agent:orchestrator",
+                "parent": "cap:root",
+                "parent_sha256": "a0fca729f1081166dac32d0463abd24d0b2895ba86ad4cff9427199a343a3472",
+                "resources": [
+                  "web:docs.example.com/*"
+                ],
+                "scope": [
+                  "web.search"
+                ],
+                "tenant": "tenant:acme"
+              },
+              {
+                "budget": 5.0,
+                "expires_at": 3000.0,
+                "holder": "agent:formatter",
+                "id": "cap:formatter",
+                "issued_at": 1500.0,
+                "issued_by": "agent:coder",
+                "parent": "cap:coder",
+                "parent_sha256": "e39824dca36b256cf711420c7c18f73fcde4847bc23f4ee5e1a8d3a10140a0d1",
+                "resources": [
+                  "repo:web-app/src/ui/*"
+                ],
+                "scope": [
+                  "repo.read"
+                ],
+                "tenant": "tenant:acme"
+              }
+            ],
+            "max_depth": 3,
+            "prompt_sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+            "root": {
+              "budget": 100.0,
+              "expires_at": 9000.0,
+              "holder": "agent:orchestrator",
+              "id": "cap:root",
+              "issued_at": 1000.0,
+              "issued_by": "human:eng-lead",
+              "resources": [
+                "repo:web-app/*",
+                "web:docs.example.com/*",
+                "report:release-notes"
+              ],
+              "scope": [
+                "repo.read",
+                "repo.write",
+                "tests.run",
+                "web.search",
+                "report.write"
+              ],
+              "tenant": "tenant:acme"
+            },
+            "schema": "cain42.a75.swarmdelegation.review.v1"
+          },
+          "subject_sha256": "98398319308ff981cca0847d4edfedbf1d3b3e1643a7eba0c78563f5adc15d23",
+          "verdict": "SOUND"
+        }
+      ],
+      "run_hash": "6c4ced96b77e3848117cbffb6165d54116fb9c1a544b6e5b56ba9a11ff46e8b1",
+      "schema": "cain42.a75.swarmdelegation.run.v1",
+      "sku": "CAIN-A75-006",
+      "verdict": "VERIFIED",
+      "verdicts": [
+        "SOUND"
+      ]
+    },
+    "scenarios": [
+      {
+        "actions": 5,
+        "agents": 5,
+        "budget_handed_down": 85.0,
+        "budget_spent": 53.0,
+        "capabilities": 5,
+        "max_depth_seen": 2,
+        "name": "one_prompt_four_agents",
+        "run_hash": "6c4ced96b77e3848117cbffb6165d54116fb9c1a544b6e5b56ba9a11ff46e8b1",
+        "verdict": "VERIFIED"
+      },
+      {
+        "expected": "SOUND",
+        "name": "honest_delegation_graph",
+        "verdict": "SOUND"
+      },
+      {
+        "expected": "SOUND",
+        "name": "narrower_grandchild_added",
+        "verdict": "SOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "child_scope_widened",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "child_resource_widened",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "child_outlives_parent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "child_issued_before_parent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "child_in_another_tenant",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "budget_amplified_by_children",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "holder_overspends",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "issued_by_a_sibling",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "self_delegation",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "parent_swapped_after_issue",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "parent_digest_missing",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unknown_parent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "child_listed_before_parent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "two_grants_merged_in_one_agent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "depth_limit_exceeded",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "action_outside_scope",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "action_outside_resources",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "action_after_expiry",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "action_by_another_agent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "root_issued_by_an_agent",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "unknown_claim",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "violation_admitted_in_claims",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "wrong_schema",
+        "verdict": "UNSOUND"
+      },
+      {
+        "expected": "UNSOUND",
+        "name": "garbage",
+        "verdict": "UNSOUND"
+      }
+    ],
+    "summary": "VERIFIED: delegation graph recomputed: parent-bound handoffs, attenuation of scope, resources, lifetime, tenant and depth, budget conservation, one capability per agent, actions inside authority; 26/26 failure cases as expected"
+  },
+  "schema": "cain42.agentic75.findings.v1",
+  "sku": "CAIN-A75-006"
+}

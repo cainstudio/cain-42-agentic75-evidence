@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 19598,
+      "sha256": "810f036a0052c33bab388c7e89c0d34a06141448cf3bf8be75d343b1a480a4f5"
+    },
+    "report.md": {
+      "bytes": 2470,
+      "sha256": "54f41acefc69b502cfc3abf7bd9188d97e1ce669a49c098745be552a4da052d4"
+    }
+  },
+  "created_at": "2026-11-13T03:32:38Z",
+  "engine": "swarm_delegation",
+  "engine_module": "cain_a75_engines/swarmdelegation/engine.py",
+  "name": "Swarm Delegation Audit",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-006",
+  "status": "DELIVERABLE"
+}

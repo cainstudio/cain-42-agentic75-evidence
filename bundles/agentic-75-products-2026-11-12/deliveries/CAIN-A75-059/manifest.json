@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 16393,
+      "sha256": "81a31824ba530da2f599e55ac9c5f710a45b04d3aa0c9a452cdbfb17d884e409"
+    },
+    "report.md": {
+      "bytes": 2297,
+      "sha256": "ce41241fe965341194be0d5865364484b013f332015c35013b260bdbbb6197d3"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "browser_batch",
+  "engine_module": "cain_a75_engines/browserbatch/engine.py",
+  "name": "Browser Agent Control Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-059",
+  "status": "DELIVERABLE"
+}

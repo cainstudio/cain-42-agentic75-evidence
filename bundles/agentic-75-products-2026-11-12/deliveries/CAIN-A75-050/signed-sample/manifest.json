@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "6db6e69e3b90aac20703af52d7a4c19aed0c0a47f06e04c6b66b697b1be7e2bd",
+    "report.md": "dbed3c15c339ef2c3424f6a7e6dc0515da8f05b6ec0d98f8f82e5d3291ad5c1e",
+    "run.json": "9f266cdd1110daf5f5926c8c607ede93daf14a99e350ccc25f6a1e248d0cbe4c",
+    "verify_offline.py": "795e03de3e0f623b7b313eaadc779ab01cc478602cf48a758a0041aeb032c2e5"
+  },
+  "schema": "cain42.a75.agentrisk.bundle.v1",
+  "sku": "CAIN-A75-050",
+  "verify": "python3 verify_offline.py run.json --pinned-key 1NH6fvm0WPM6D3RYrpcQeRhzzG+qMib4SEWeRwDJ41Y="
+}

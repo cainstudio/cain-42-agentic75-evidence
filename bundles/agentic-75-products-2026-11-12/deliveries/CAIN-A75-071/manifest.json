@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 14880,
+      "sha256": "8a05ec4f5d1bb1b26ce1985ab9ac620063f3a82a9ce8e14d3472be00599fbf7a"
+    },
+    "report.md": {
+      "bytes": 2229,
+      "sha256": "8e2685efb2aff0fb9d14dfc984423285dc007267c721087e415fabfa4fe58411"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "proactive_lease",
+  "engine_module": "cain_a75_engines/proactive/engine.py",
+  "name": "Proactive Agent Lease Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-071",
+  "status": "DELIVERABLE"
+}

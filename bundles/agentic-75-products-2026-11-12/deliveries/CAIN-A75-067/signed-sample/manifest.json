@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "4d8ad860bf3dd0e69634ca2d76365d62c46bdaf8c027519b857147584d0556fc",
+    "report.md": "bf43305f8c3eb31f999caac625db67037c57f7b6436febdca8ba7911074b3079",
+    "run.json": "e5fb60187d8b823b31fc58b9847f9ede5918790588aa742e33e6048a49ac64ba",
+    "verify_offline.py": "84a5f44dcd21dae678d030e9f423bacf8b2318d3d6f2c06890231a73f6d5aa78"
+  },
+  "schema": "cain42.a75.campaign.bundle.v1",
+  "sku": "CAIN-A75-067",
+  "verify": "python3 verify_offline.py run.json --pinned-key dZiphb+c2Cau4HZEy44UrVSwHweaRDU2qgat1F/1UnE="
+}

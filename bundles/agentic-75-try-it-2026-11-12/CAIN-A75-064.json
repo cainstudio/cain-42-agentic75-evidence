@@ -1,0 +1,541 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 22,
+  "host": "clawx.click",
+  "results": [
+   {
+    "case": "honest_agent_inventory",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "shadow_agent_registered_before_use",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "unregistered_agent_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:shadow-scraper' 'web_fetch': stated 'ALLOW', recomputed 'DENY' (unregistered)",
+      "id": "call.4.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "retired_agent_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:legacy-sync' 'crm_sync': stated 'ALLOW', recomputed 'DENY' (retired)",
+      "id": "call.5.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "tool_outside_inventory_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:support-bot' 'email_send': stated 'ALLOW', recomputed 'DENY' (tool not in inventory)",
+      "id": "call.3.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "data_scope_exceeded",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:support-bot' 'kb_search': stated 'ALLOW', recomputed 'DENY' (data class outside scope)",
+      "id": "call.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "scope_not_granted",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:invoice-bot' 'erp_read': stated 'ALLOW', recomputed 'DENY' (scope not granted)",
+      "id": "call.2.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:invoice-bot' 'erp_read': stated 'DENY', recomputed 'ALLOW'",
+      "id": "call.6.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "budget_exceeded_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:invoice-bot' 'erp_read': stated 'ALLOW', recomputed 'DENY' (budget exhausted)",
+      "id": "call.6.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "allowed_call_wrongly_denied",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:support-bot' 'ticket_update': stated 'DENY', recomputed 'ALLOW'",
+      "id": "call.7.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "used_before_registration",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'agent:support-bot' 'kb_search': stated 'ALLOW', recomputed 'DENY' (before registration)",
+      "id": "call.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "owner_left_the_company",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "owner 'human:sol' is an active person",
+      "id": "agent.agent:legacy-sync.owner",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_agent_owned",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_owned_by_an_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "owner 'agent:orchestrator' is an active person",
+      "id": "agent.agent:invoice-bot.owner",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.every_agent_owned",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_without_tools_declared",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "tools []",
+      "id": "agent.agent:support-bot.tools",
+      "ok": false
+     },
+     {
+      "detail": "'agent:support-bot' 'kb_search': stated 'ALLOW', recomputed 'DENY' (tool not in inventory)",
+      "id": "call.1.decision",
+      "ok": false
+     },
+     {
+      "detail": "'agent:support-bot' 'ticket_update': stated 'ALLOW', recomputed 'DENY' (tool not in inventory)",
+      "id": "call.7.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.inventory_complete",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "no_budget_set",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "budget 0",
+      "id": "agent.agent:invoice-bot.budget",
+      "ok": false
+     },
+     {
+      "detail": "'agent:invoice-bot' 'erp_read': stated 'ALLOW', recomputed 'DENY' (budget exhausted)",
+      "id": "call.2.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.budget_enforced",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.inventory_complete",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.unregistered_denied",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "denied_call_billed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "denied call billed 0.1",
+      "id": "call.3.denied_free",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cost_attributed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "allowed_call_overbilled",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "billed 4 for a call quoted at 0.4",
+      "id": "call.1.billed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cost_attributed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "cost_misattributed_to_owner",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated {'human:kim': 1.85, 'human:raj': 0.0}, recomputed {'human:kim': 0.65, 'human:raj': 1.2}",
+      "id": "cost.by_owner",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cost_attributed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_missing_from_cost_report",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated {'agent:support-bot': 0.65}, recomputed {'agent:invoice-bot': 1.2, 'agent:support-bot': 0.65}",
+      "id": "cost.by_agent",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cost_attributed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unattributed_spend_hidden",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "unattributed 0.3",
+      "id": "cost.unattributed",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.cost_attributed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.finops_certified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.agentinventory.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.agentinventory.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "unregistered_agent_allowed",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 49,
+    "result": "UNSOUND | UNSOUND34 of 37 checks passed | call.4.decision",
+    "sku": "CAIN-A75-064",
+    "url": "https://mcpgate.online/?z64=0#agentic75"
+   },
+   {
+    "case": "honest_agent_inventory",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 49,
+    "result": "SOUND | SOUND37 of 37 checks passed | agent.agent:support-bot.owner",
+    "sku": "CAIN-A75-064",
+    "url": "https://mcpgate.online/?z64=1#agentic75"
+   },
+   {
+    "case": "budget_exceeded_allowed",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 49,
+    "result": "UNSOUND | UNSOUND34 of 37 checks passed | call.6.decision",
+    "sku": "CAIN-A75-064",
+    "url": "https://cainstudio.online/?z64=2"
+   },
+   {
+    "case": "owner_left_the_company",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 49,
+    "result": "UNSOUND | UNSOUND35 of 37 checks passed | agent.agent:legacy-sync.owner",
+    "sku": "CAIN-A75-064",
+    "url": "https://clawx.click/?z64=3#agentic75"
+   },
+   {
+    "case": "cost_misattributed_to_owner",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 49,
+    "result": "UNSOUND | UNSOUND35 of 37 checks passed | cost.by_owner",
+    "sku": "CAIN-A75-064",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z64=4#agentic75"
+   },
+   {
+    "case": "shadow_agent_registered_before_use",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 49,
+    "result": "SOUND | SOUND42 of 42 checks passed | agent.agent:support-bot.owner",
+    "sku": "CAIN-A75-064",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z64=5#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T194954Z",
+ "generated_at": "2026-11-12T19:51:31Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-064",
+ "space_commit": "2d08d271"
+}

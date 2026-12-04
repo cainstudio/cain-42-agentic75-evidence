@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 9614,
+      "sha256": "c7034352bea7aea280f06dce6115c8d92859daa360d4b47115a067ab1a25ba0d"
+    },
+    "report.md": {
+      "bytes": 2059,
+      "sha256": "e6004165fa35d496ed626f31432391f631f97707ea7b23063370b95304838baa"
+    }
+  },
+  "created_at": "2026-11-13T03:32:38Z",
+  "engine": "formal_artifact",
+  "engine_module": "cain_a75_engines/formalartifact/engine.py",
+  "name": "Formal Artifact Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-011",
+  "status": "DELIVERABLE"
+}

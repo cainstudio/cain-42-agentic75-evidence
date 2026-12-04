@@ -1,0 +1,343 @@
+{
+  "evidence": {
+    "bundle": "https://clawx.click/evidence/agentic-75-products-2026-11-12/",
+    "governance_map": "https://cainstudio.online/agentic-75",
+    "product_pages": "https://cainstudio.online/agentic-products",
+    "try_it_evidence": "https://clawx.click/evidence/agentic-75-try-it-2026-11-12/"
+  },
+  "generated_at": "2026-11-13T03:26:39Z",
+  "limits": [
+    "Every run is on a fixed sample, not a customer system.",
+    "The manifests are unsigned SHA-256 integrity records; signed samples are in deliveries/<SKU>/signed-sample/.",
+    "Several engines are static or heuristic (tool-definition scans, memory screening, boundary replays); a clean result is not a proof of safety.",
+    "No customer, revenue, partnership, patent, third-party audit or SOC 2 claim. Prices are proposals.",
+    "Team: Vicente Fernando Noriega (founder) and his two co-founders."
+  ],
+  "packages": {
+    "CAIN-A75-001": {
+      "engine": "cain_a75_engines/longrun/engine.py",
+      "rules_sha256": "a5a4cb26de910f2e8a43cca3ad0aadd41239bd4a7befbb16e71998b530678b5f"
+    },
+    "CAIN-A75-002": {
+      "engine": "cain_a75_engines/labpreflight/engine.py",
+      "rules_sha256": "665c2f7c97fb0f2df167d9d82ea55835a27aa5acfc3672556787ae227da5cf3a"
+    },
+    "CAIN-A75-003": {
+      "engine": "cain_a75_engines/discoveryloop/engine.py",
+      "rules_sha256": "9dff5f2e7500226c53ef974fc6ead8a8462559071970932464e11ca795b8c83a"
+    },
+    "CAIN-A75-004": {
+      "engine": "cain_a75_engines/proofreview/engine.py",
+      "rules_sha256": "bfc3a007426bf44ff91517aa20ce5e7b9536db9b5ca0400e8f66c49322ae0fd0"
+    },
+    "CAIN-A75-005": {
+      "engine": "cain_a75_engines/researchgraph/engine.py",
+      "rules_sha256": "43f5722a244751adda4221085bbf8911781d67c0f43f0e9d64f1f4193aa8cb03"
+    },
+    "CAIN-A75-006": {
+      "engine": "cain_a75_engines/swarmdelegation/engine.py",
+      "rules_sha256": "80cc83bb757e63ffd5a4ccaf5fca9123a22cf0e84d5976bb7bc91564764c0d78"
+    },
+    "CAIN-A75-007": {
+      "engine": "cain_a75_engines/physicaltwin/engine.py",
+      "rules_sha256": "7ea66ce326323e89a33bc2368c34c144221bcc151d997048de65e6958232b6e7"
+    },
+    "CAIN-A75-008": {
+      "engine": "cain_a75_engines/roboticsgate/engine.py",
+      "rules_sha256": "9b85ac191b607b9ca07fba57199424c79117c83889d47c01ed5baacae37350c9"
+    },
+    "CAIN-A75-009": {
+      "engine": "cain_a75_engines/rndchange/engine.py",
+      "rules_sha256": "5af4dbfa8662039194d5707b8bcaeb013010ba2ea0ee6fb994cfdda749ce03e2"
+    },
+    "CAIN-A75-010": {
+      "engine": "cain_a75_engines/failurefix/engine.py",
+      "rules_sha256": "3e3dfea7cd7f5419b1536ab72454b2ad9b9ecf60cfc6fcc1774d679decef2ba2"
+    },
+    "CAIN-A75-011": {
+      "engine": "cain_a75_engines/formalartifact/engine.py",
+      "rules_sha256": "c35a336be16aa76f1439f6acbe5b3035f759296c767f9370641c8348f02b1a3b"
+    },
+    "CAIN-A75-012": {
+      "engine": "cain_a75_engines/binderevidence/engine.py",
+      "rules_sha256": "feaa0feb3959c9730411e3d4ecb10ecaca04128b6cc415e7a4342b58343bca5b"
+    },
+    "CAIN-A75-013": {
+      "engine": "cain_a75_engines/modelorchestration/engine.py",
+      "rules_sha256": "5ae881e5d404a965c14421f25a7e231b60fdaa0a0225c9acfe306facac1cd0b8"
+    },
+    "CAIN-A75-014": {
+      "engine": "cain_a75_engines/memoryauthority/engine.py",
+      "rules_sha256": "a9845f55dfccb9a9f9fae846b341a17a9df8e5d240dfe0f4fe305aaf0a850a54"
+    },
+    "CAIN-A75-015": {
+      "engine": "cain_a75_engines/contextcompaction/engine.py",
+      "rules_sha256": "ef07afd247ebe6674d0f82bf426654df1feedeb6e958e4c3bbce0564895d36e7"
+    },
+    "CAIN-A75-016": {
+      "engine": "cain_a75_engines/memoryconsolidation/engine.py",
+      "rules_sha256": "4fced89197c5f22a1efc29a627c655c3188a7849a068a1744488a43748eb6795"
+    },
+    "CAIN-A75-017": {
+      "engine": "cain_a75_engines/skillreview/engine.py",
+      "rules_sha256": "a850af3fc084fd90aef1fa172038efa2bb076982301de183834817f13b69ffb2"
+    },
+    "CAIN-A75-018": {
+      "engine": "cain_a75_engines/enterprisegov/engine.py",
+      "rules_sha256": "565e4867b8bad6e60842f39f7bc6a425a33b924dc89d8e62a4f208cb00836449"
+    },
+    "CAIN-A75-019": {
+      "engine": "cain_a75_engines/runtimecontainment/engine.py",
+      "rules_sha256": "8319274ffcfd3a50f7023dc9a728f3e06ebedaf83bfa37d426200bf5ad3e5f4c"
+    },
+    "CAIN-A75-020": {
+      "engine": "cain_a75_engines/oscontainment/engine.py",
+      "rules_sha256": "9d064ace7970f05b8ebe98e0f04c3864df24de44c8957237cdac61b393915c0a"
+    },
+    "CAIN-A75-021": {
+      "engine": "cain_a75_engines/credentialreview/engine.py",
+      "rules_sha256": "ca34b9f12ed96210547a86335cbcac2efebe28197c8b3a775625fc0800c8649d"
+    },
+    "CAIN-A75-022": {
+      "engine": "cain_a75_engines/walletmandate/engine.py",
+      "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307"
+    },
+    "CAIN-A75-023": {
+      "engine": "cain_a75_engines/vulnpatch/engine.py",
+      "rules_sha256": "c5f06d59cf909f229be1b0763f34bee300a86cccf42c9444fe1ab9038516ee28"
+    },
+    "CAIN-A75-024": {
+      "engine": "cain_a75_engines/codinggate/engine.py",
+      "rules_sha256": "b25356b4643b66269520fb75be453f202c588913d63f6f5a252020f0177eec0e"
+    },
+    "CAIN-A75-025": {
+      "engine": "cain_a75_engines/fleetdesign/engine.py",
+      "rules_sha256": "dff8746db7b1113efd050c7750637c938c18105a8a9d904aac2248d8a5244ffb"
+    },
+    "CAIN-A75-026": {
+      "engine": "cain_a75_engines/wormevidence/engine.py",
+      "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c"
+    },
+    "CAIN-A75-027": {
+      "engine": "cain_a75_engines/agentlease/engine.py",
+      "rules_sha256": "55c222814d8b339e61e3e604c515772ea221494071a6af8cad4e873933a1aa11"
+    },
+    "CAIN-A75-028": {
+      "engine": "cain_a75_engines/mobilegate/engine.py",
+      "rules_sha256": "023ede84ca1f5a99e5932495bf4d14f56b4f4f79406811988adfa989f85ede2a"
+    },
+    "CAIN-A75-029": {
+      "engine": "cain_a75_engines/personalcontext/engine.py",
+      "rules_sha256": "ab03329dff8c4953bd63db8673a1292faf0037bba8bd95716b85d18c00224d9c"
+    },
+    "CAIN-A75-030": {
+      "engine": "cain_a75_engines/bizconnector/engine.py",
+      "rules_sha256": "921b236a5b56c9aa3cc445ca812043dad1558bcbd778c5cd6ae8db44a74ba8de"
+    },
+    "CAIN-A75-031": {
+      "engine": "cain_a75_engines/contextgraph/engine.py",
+      "rules_sha256": "b8097729e03bb58b27e47ed3db9c0f8a6707e8aa6b2321ea1b59a1553be3d0c9"
+    },
+    "CAIN-A75-032": {
+      "engine": "cain_a75_engines/retrievalprov/engine.py",
+      "rules_sha256": "4822171d0eb4993d58265b02784a58871497449e4450fe16ee14fc4ec016efd4"
+    },
+    "CAIN-A75-033": {
+      "engine": "cain_a75_engines/clinictool/engine.py",
+      "rules_sha256": "e76237a4eec1ce0237eb9689fce855678d117e28733821317009fc6f013aaa85"
+    },
+    "CAIN-A75-034": {
+      "engine": "cain_a75_engines/regulatedevidence/engine.py",
+      "rules_sha256": "e6f3b9b6e92b4f2de96b3a7785f01f3562119f965c6417c1721cfcdd4ed5d51f"
+    },
+    "CAIN-A75-035": {
+      "engine": "cain_a75_engines/realtimegate/engine.py",
+      "rules_sha256": "742ca51c4040a0eddddcf97e7cdc5bdb93cf26afd52ee29b5474a8260d3584fe"
+    },
+    "CAIN-A75-036": {
+      "engine": "cain_a75_engines/threatevidence/engine.py",
+      "rules_sha256": "0e29e76c6a5ccd49f8dbb7b5710cc6b4617937f8172ccdc1955f7202132c37ed"
+    },
+    "CAIN-A75-037": {
+      "engine": "cain_a75_engines/executiongov/engine.py",
+      "rules_sha256": "8fa0c4d36ecfcd9690b74190011005aad9ac98caea314d96ceacaec20612778c"
+    },
+    "CAIN-A75-038": {
+      "engine": "cain_a75_engines/parallelruns/engine.py",
+      "rules_sha256": "b7c9d61130dae7e42bfc8750191c7836ef02845634e7d40fd24520bf1a2613d2"
+    },
+    "CAIN-A75-039": {
+      "engine": "cain_a75_engines/fastpath/engine.py",
+      "rules_sha256": "7b5dfeba233fdb4dacd7540a348aa2561cc68555cd6156dd942e902633f314ff"
+    },
+    "CAIN-A75-040": {
+      "engine": "cain_a75_engines/creativetool/engine.py",
+      "rules_sha256": "921b236a5b56c9aa3cc445ca812043dad1558bcbd778c5cd6ae8db44a74ba8de"
+    },
+    "CAIN-A75-041": {
+      "engine": "cain_a75_engines/creativeprov/engine.py",
+      "rules_sha256": "8d92048f085ca0b446b92342f5da08affb759e750a2e4237e0e67616f51fedaa"
+    },
+    "CAIN-A75-042": {
+      "engine": "cain_a75_engines/backgroundlease/engine.py",
+      "rules_sha256": "e986efa81f357b2823fd3995f74dea214090a32119d5d8978a582ea3a4caab0e"
+    },
+    "CAIN-A75-043": {
+      "engine": "cain_a75_engines/constructionschedule/engine.py",
+      "rules_sha256": "69e8b9bbd5a872dd6a82af80f766d520fa8e775e8b2a0309cdf53715054ecbe8"
+    },
+    "CAIN-A75-044": {
+      "engine": "cain_a75_engines/contractevidence/engine.py",
+      "rules_sha256": "7d6ac8c9d7cc109a0eb440633bfc9741737b3092d6a9029e2a9be6f4373ca7bd"
+    },
+    "CAIN-A75-045": {
+      "engine": "cain_a75_engines/remediationgate/engine.py",
+      "rules_sha256": "a4f7ab594f0ae6b28c47750ca2c2259bb46280dd3d2b11cbee9d8c64d7329c2c"
+    },
+    "CAIN-A75-046": {
+      "engine": "cain_a75_engines/ontologypolicy/engine.py",
+      "rules_sha256": "05ae7809246551216dc9e10363f2d20ddc51700ae2ad326db132fb32dffd7045"
+    },
+    "CAIN-A75-047": {
+      "engine": "cain_a75_engines/commerceauthority/engine.py",
+      "rules_sha256": "a6018c2798c9907a042fe06cb75fec30c9ea6b99496e093d5c15bd857071428f"
+    },
+    "CAIN-A75-048": {
+      "engine": "cain_a75_engines/checkoutmandate/engine.py",
+      "rules_sha256": "0f66517139597951f10d97cf5e04a0c8905f562696d20d9a4343669fb0e8118f"
+    },
+    "CAIN-A75-049": {
+      "engine": "cain_a75_engines/webtool/engine.py",
+      "rules_sha256": "e76237a4eec1ce0237eb9689fce855678d117e28733821317009fc6f013aaa85"
+    },
+    "CAIN-A75-050": {
+      "engine": "cain_a75_engines/agentrisk/engine.py",
+      "rules_sha256": "cf95caaf0ec566b654d0681095cc6fba217236a90fd41504cfd5321d21cbbbcc"
+    },
+    "CAIN-A75-051": {
+      "engine": "cain_a75_engines/agentidentity/engine.py",
+      "rules_sha256": "cae9f981c8423fd095637a9ad361490757e4c607741331a0cb1865fe0d82bdea"
+    },
+    "CAIN-A75-052": {
+      "engine": "cain_a75_engines/a2adeal/engine.py",
+      "rules_sha256": "a4a2e28aa840ad4d67824124aa9f689caeebff6b222f163fb4090954652378b9"
+    },
+    "CAIN-A75-053": {
+      "engine": "cain_a75_engines/consumeragent/engine.py",
+      "rules_sha256": "f93cf0918f53888a2585bd6110466e0eb58d26ffcf9ce7ab6c89c12aef081a59"
+    },
+    "CAIN-A75-054": {
+      "engine": "cain_a75_engines/tracebench/engine.py",
+      "rules_sha256": "6523e242bc3f6e825ff1e080f6c8c4e695e8edb704fdfdf7f73aa7e286516b70"
+    },
+    "CAIN-A75-055": {
+      "engine": "cain_a75_engines/memeval/engine.py",
+      "rules_sha256": "ce6b168d3f7aab0b1d79c6af413a1647a36ac9192bbcba3fde134436a8f556e1"
+    },
+    "CAIN-A75-056": {
+      "engine": "cain_a75_engines/benchevidence/engine.py",
+      "rules_sha256": "e139b66c993034cae38ee8bf3c0a89cd8c915517130cc8ed0a52e589238134a3"
+    },
+    "CAIN-A75-057": {
+      "engine": "cain_a75_engines/commercerefusal/engine.py",
+      "rules_sha256": "d2aec549819454bf838e42e9399666ad5c1be1220c91458206234e9508a3d307"
+    },
+    "CAIN-A75-058": {
+      "engine": "cain_a75_engines/frameworkeval/engine.py",
+      "rules_sha256": "f1b662762ab4af8f46349df722f85600ae84bbf83c053c50c39b83f54b684ee3"
+    },
+    "CAIN-A75-059": {
+      "engine": "cain_a75_engines/browserbatch/engine.py",
+      "rules_sha256": "acbbb211f4ca9037ee4c8b0a794c3c4d1c76627d798901b7d0113eb524aa1bd1"
+    },
+    "CAIN-A75-060": {
+      "engine": "cain_a75_engines/researchtool/engine.py",
+      "rules_sha256": "921b236a5b56c9aa3cc445ca812043dad1558bcbd778c5cd6ae8db44a74ba8de"
+    },
+    "CAIN-A75-061": {
+      "engine": "cain_a75_engines/domainmodel/engine.py",
+      "rules_sha256": "2fc466fb895ad85ea8728c10470dbcb77dd1661dd1959920d600f8b68d9c9c00"
+    },
+    "CAIN-A75-062": {
+      "engine": "cain_a75_engines/localagent/engine.py",
+      "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85"
+    },
+    "CAIN-A75-063": {
+      "engine": "cain_a75_engines/chatapproval/engine.py",
+      "rules_sha256": "a301aeef84f68670155952d4b203968ad2724cfa059d07e0f99391547e91cee7"
+    },
+    "CAIN-A75-064": {
+      "engine": "cain_a75_engines/agentinventory/engine.py",
+      "rules_sha256": "c5928597714efabdc8931434e85db766469f4f7a3d60a0f7003b6b43d3a98158"
+    },
+    "CAIN-A75-065": {
+      "engine": "cain_a75_engines/mobileboundary/engine.py",
+      "rules_sha256": "5568c2ea94692d09d9046683c042af6c53c357ab95889c140aa556bbe1f2bb33"
+    },
+    "CAIN-A75-066": {
+      "engine": "cain_a75_engines/errand/engine.py",
+      "rules_sha256": "0793043b66f93f1b5c52de2c6a2231414946a652ac5fabe12418a14acef5321d"
+    },
+    "CAIN-A75-067": {
+      "engine": "cain_a75_engines/campaign/engine.py",
+      "rules_sha256": "786f0db678b74f8c21846ceae172f93ada228d74e756b3a3a9cbd1be508627fe"
+    },
+    "CAIN-A75-068": {
+      "engine": "cain_a75_engines/byoagent/engine.py",
+      "rules_sha256": "30156c9866daafb5958aeb78b601f8020d6f2792067631843c67e45b73c87ccf"
+    },
+    "CAIN-A75-069": {
+      "engine": "cain_a75_engines/interop/engine.py",
+      "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7"
+    },
+    "CAIN-A75-070": {
+      "engine": "cain_a75_engines/brandagent/engine.py",
+      "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93"
+    },
+    "CAIN-A75-071": {
+      "engine": "cain_a75_engines/proactive/engine.py",
+      "rules_sha256": "18297745bacaa6546057ed0f197c6a4f9a1b56fa66ee69636da4f403489fd641"
+    },
+    "CAIN-A75-072": {
+      "engine": "cain_a75_engines/savedworkflow/engine.py",
+      "rules_sha256": "a850af3fc084fd90aef1fa172038efa2bb076982301de183834817f13b69ffb2"
+    },
+    "CAIN-A75-073": {
+      "engine": "cain_a75_engines/procedure/engine.py",
+      "rules_sha256": "0e56c13aab53a1dddd7ece30c930451cb7c3aa8bfec31fe70542a9b5ed1f46cc"
+    },
+    "CAIN-A75-074": {
+      "engine": "cain_a75_engines/mobileexpansion/engine.py",
+      "rules_sha256": "4c43f9f07a6ae7edc0f4a6b6c08e1839d2fb045e8ae0f3b4475e58877654efd2"
+    },
+    "CAIN-A75-075": {
+      "engine": "cain_a75_engines/delegation/engine.py",
+      "rules_sha256": "2129944c0fe8cf86dc5a6d9965e1e628877e921a05e3cd7035ca4306af90f9af"
+    }
+  },
+  "schema": "cain42.agentic75.completion.v1",
+  "state": {
+    "advisory": 0,
+    "catalog": 75,
+    "dedicated_a75_engines": 75,
+    "deliverable": 75,
+    "design": 0,
+    "live_try_index_count": 75,
+    "pilot": 0,
+    "signed_samples": 75
+  },
+  "verification": {
+    "a75_test_suite": "2598 passed in 229.58s (tests/test_a75_*.py + tests/test_agentic_products.py + tests/test_agentic_try_route.py)",
+    "catalog_selftest": "75/75 DELIVERABLE SKUs produced a verified unsigned manifest",
+    "evidence_bundle_verifier": "python3 verify_agentic75.py -> 0 failure(s)",
+    "huggingface_space": "https://huggingface.co/spaces/vicentenoriega/CAIN-42 commit efb6f048; widget lists 75 products and ran CAIN-A75-075",
+    "public_route": "https://cainstudio.online/api/v1/agentic-products/try -> 75 products",
+    "signed_samples": "75/75 re-verify with their own verify_offline.py and pinned key (CAIN-A75-001 uses attestation.json)"
+  },
+  "what_changed_2026_11_13": [
+    "CAIN-A75-014, 017, 021, 022, 023, 026, 030, 033, 040, 048, 049, 057, 060 and 072 moved from a shared library pointer to a dedicated published-rules engine.",
+    "Each of the 75 now has cain_a75_engines/<product>/{engine.py,rules.py,samples.py,cli.py}, a signed sample with a standalone verifier, and a public try-it route.",
+    "Both production gateway instances were restarted together; the try index reports 75.",
+    "The Hugging Face Space was redeployed at commit efb6f04881a62b4492f54666aed64054f25a93ae and its widget lists 75 products."
+  ]
+}

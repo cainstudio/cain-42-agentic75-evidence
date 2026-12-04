@@ -1,0 +1,1348 @@
+{
+  "generated_at": "2026-11-12",
+  "results": [
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 23111,
+          "sha256": "5a2193db6526a52f7e4d6cadab11fc69605b7c61f035eaf9c88be80fa6553e39"
+        },
+        "report.md": {
+          "bytes": 1282,
+          "sha256": "69eba443b19902929665540462938c8c6520f5cc8cce938bbe85a366b11ef946"
+        }
+      },
+      "engine": "longrun_attestation",
+      "manifest_sha256": "43c40ac9d1185af448dbf9118dbee36327e5e353e3dfc2b464de6566d763779c",
+      "signed": false,
+      "sku": "CAIN-A75-001",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 49408,
+          "sha256": "21cd9208e0c6c788318f87a106be1d34b89bc1a5c05a90937c82c03d1476ce31"
+        },
+        "report.md": {
+          "bytes": 2457,
+          "sha256": "e6ab2e2d598a6b339fcde7a15ff6d309833ec372607b733cc77793bc811c8aaa"
+        }
+      },
+      "engine": "lab_preflight",
+      "manifest_sha256": "88c7a4869d8321a14caa4a9ae8b6f35947c8ecfe45ea23e0b547ad9d4518acb1",
+      "signed": false,
+      "sku": "CAIN-A75-002",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 38290,
+          "sha256": "4a7df31d574546b93129f2c9a9bec15d237d3ac6df0268a60ae0c459d2995931"
+        },
+        "report.md": {
+          "bytes": 2822,
+          "sha256": "fc52fd1ba3bad8f073581d726a7180783e9d41075f71c9e544e28b7062fd2acf"
+        }
+      },
+      "engine": "discovery_loop",
+      "manifest_sha256": "af462153ee52b707e658ebf4a2098ecdad230eb50ad87297a7449254767dac94",
+      "signed": false,
+      "sku": "CAIN-A75-003",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 11501,
+          "sha256": "cc7f01fa4cc80eae08b7eb3782859950c124d0a248d1def7dd91dbc37e347463"
+        },
+        "report.md": {
+          "bytes": 2192,
+          "sha256": "19b545825667f58bac85d5d506c9010f5d91fb5ea28f05d0ebecc3d360a0b92e"
+        }
+      },
+      "engine": "proof_review",
+      "manifest_sha256": "517ff4abfb3149495faf98b3e554b23726bd1e5911e28a028fc4bcd873fbd292",
+      "signed": false,
+      "sku": "CAIN-A75-004",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 21423,
+          "sha256": "8b1c44f6e3a1015ee5190c4e1aa28656164494289e50e563979434c6af7a3797"
+        },
+        "report.md": {
+          "bytes": 2517,
+          "sha256": "6659b9acb1e1aacb7a2874a157849eaaa38be0bc5ce8101f7b7beb602ce2d781"
+        }
+      },
+      "engine": "research_provenance",
+      "manifest_sha256": "65d1d108da13ade5d0bd442e9d36030d535882c09cb525632be5ff986c4178cd",
+      "signed": false,
+      "sku": "CAIN-A75-005",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 19598,
+          "sha256": "810f036a0052c33bab388c7e89c0d34a06141448cf3bf8be75d343b1a480a4f5"
+        },
+        "report.md": {
+          "bytes": 2470,
+          "sha256": "54f41acefc69b502cfc3abf7bd9188d97e1ce669a49c098745be552a4da052d4"
+        }
+      },
+      "engine": "swarm_delegation",
+      "manifest_sha256": "9d8b646c65688d86427d55e94b8653233f3db49f2335c0386c0212da6a50a7e4",
+      "signed": false,
+      "sku": "CAIN-A75-006",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 13079,
+          "sha256": "93e410e51aa9d65b692b0fd57e08e476277b5ee7a86e5323e66a0f7f2e49b85d"
+        },
+        "report.md": {
+          "bytes": 2301,
+          "sha256": "df44a57e8e644386949345ac09a2335dc83a83f99a904bc23e737af0a9794e34"
+        }
+      },
+      "engine": "physical_twin",
+      "manifest_sha256": "79aa55d2e82f34c352fbc6e411505826b573bc39bd38778229aaaa880bc02896",
+      "signed": false,
+      "sku": "CAIN-A75-007",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 12974,
+          "sha256": "750389bd51f38434a875d7740686717795168dbe44095ba52450329ea88ec46b"
+        },
+        "report.md": {
+          "bytes": 2094,
+          "sha256": "e272fad39bbf97100d2ddd8448893ae920dd0664995dbc6902e94d938d4e1440"
+        }
+      },
+      "engine": "robotics_release_gate",
+      "manifest_sha256": "0713a2d879c5aa47df44e7653bb81bfd7ebe4849780936ceae45fb63f1a795d3",
+      "signed": false,
+      "sku": "CAIN-A75-008",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10896,
+          "sha256": "d766a1cd9e63da885e5d7d451102eef8e573cf3bdcdfd749a409fd0081e2f746"
+        },
+        "report.md": {
+          "bytes": 2131,
+          "sha256": "5c7a4338b0c066ed2ee8062ee265b417af8d7ad8b3a5745c623791b3456c93d5"
+        }
+      },
+      "engine": "rnd_change",
+      "manifest_sha256": "e5b35f4af44645d5146dba127daf4bb62c0284b4ef2a2f488b6948bbacac6747",
+      "signed": false,
+      "sku": "CAIN-A75-009",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10736,
+          "sha256": "cfbb710f80bf0f4e9e7135855d995b1fc961ecc82b4703ecf56da16b8c449897"
+        },
+        "report.md": {
+          "bytes": 1974,
+          "sha256": "6d18833a87c1ce3c1d98fe3eaaab8fb0b8a2256141f68637e70d6b223699976c"
+        }
+      },
+      "engine": "failure_fix",
+      "manifest_sha256": "cb2ee3409e4d856ac8cedb82d6f4c8faac57a4e5255bb108e03571da072ea324",
+      "signed": false,
+      "sku": "CAIN-A75-010",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 9614,
+          "sha256": "c7034352bea7aea280f06dce6115c8d92859daa360d4b47115a067ab1a25ba0d"
+        },
+        "report.md": {
+          "bytes": 2059,
+          "sha256": "e6004165fa35d496ed626f31432391f631f97707ea7b23063370b95304838baa"
+        }
+      },
+      "engine": "formal_artifact",
+      "manifest_sha256": "5c77fa653b6e830d3d5c7fee8a1ee37023a87304fc4e91380bd9548a03a8e530",
+      "signed": false,
+      "sku": "CAIN-A75-011",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10241,
+          "sha256": "61ad87126683f5d6adea1bc02d188fc4b27e53704976e315b4eb0cb55ecee465"
+        },
+        "report.md": {
+          "bytes": 2287,
+          "sha256": "cb312a1d49aeb2431c4af12597d6e8f19e0dd6ee1aa98c023f9fd5127b377d68"
+        }
+      },
+      "engine": "binder_evidence",
+      "manifest_sha256": "f676bc66afe436593a3aa95ec495e6e0c24011254e703197152d3486782fc534",
+      "signed": false,
+      "sku": "CAIN-A75-012",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 12373,
+          "sha256": "982ede9c77d35a4a8ca6660215b2532abf91ae8b6de381567b37ae1b7d27aa5e"
+        },
+        "report.md": {
+          "bytes": 2017,
+          "sha256": "2e1a104ebc18bb86d7cff4974dd4ff32506adcf48212b9f3b6c8a86a080ca1e7"
+        }
+      },
+      "engine": "model_orchestration",
+      "manifest_sha256": "d3da19a8ccda034f2d6930e6eb3cca4b9404c48050ac8c4cc95bcf46f03f3aa2",
+      "signed": false,
+      "sku": "CAIN-A75-013",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 19327,
+          "sha256": "a4469bd9a5cd05a8dc248a1ed07b28c6c338731e039b9944d965876ad0790200"
+        },
+        "report.md": {
+          "bytes": 2448,
+          "sha256": "3d78e1a9aeb56051fe2d627f3013316c84b44aeb9b8b809c74fd400127b71d57"
+        }
+      },
+      "engine": "memory_authority",
+      "manifest_sha256": "08eb6f77ec8520132e813da9ce2d48fade30ff0da0d970964b3a5015f0c4d0b3",
+      "signed": false,
+      "sku": "CAIN-A75-014",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10505,
+          "sha256": "9400cbf55bcd5b390c4d31d31ea96f8e2c3151fff34dd2d4500e74cf89244f9f"
+        },
+        "report.md": {
+          "bytes": 1926,
+          "sha256": "86651a2463552e08691c25c82075465c693446f897a27f0d06510502fa7699fe"
+        }
+      },
+      "engine": "context_compaction",
+      "manifest_sha256": "5eef59da64c911c3e1f70bb4d665b3d16fd110a4faa28cded36f95cb466216ba",
+      "signed": false,
+      "sku": "CAIN-A75-015",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 11423,
+          "sha256": "a6620135e916dc1a440e967d0d3525e03b137ad8a0b8c4eea823d5c2dfd94bd7"
+        },
+        "report.md": {
+          "bytes": 2095,
+          "sha256": "565b075ef9db023db9b3cd1adfb7998c69757748099c9037bf62b622073a314a"
+        }
+      },
+      "engine": "memory_consolidation",
+      "manifest_sha256": "37abe2b4272681ec56f3538e6181d4256261dce4d285b30c6083d401bab3d4ad",
+      "signed": false,
+      "sku": "CAIN-A75-016",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 14978,
+          "sha256": "f10f562b6e922e17ed3da0a98b1901ec4126ac03f3b73f8e3b45d16fd4e6298a"
+        },
+        "report.md": {
+          "bytes": 2415,
+          "sha256": "d99929219341ba502f0ba1ced998ed63084289bd6eaf653bfb32f64fa5812ff6"
+        }
+      },
+      "engine": "skill_sandbox",
+      "manifest_sha256": "4c9c5b3bc8e8cba9bc29cc32bd0cb8a8ea5cd557e0466f3bddbb422abb5ac33d",
+      "signed": false,
+      "sku": "CAIN-A75-017",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 11703,
+          "sha256": "669f6913ee4f94ac70c30d3ac9b982b407a131254925c83e40070ea2c64bf9d6"
+        },
+        "report.md": {
+          "bytes": 2104,
+          "sha256": "f59eb1d836d2c30c3ae273572463dab4370db1ddc0f79350a85cefe637b1b903"
+        }
+      },
+      "engine": "enterprise_governance",
+      "manifest_sha256": "a946647451a212c6680cb507d0650cedcc39fc644853dcc282bbd8b20142f8a4",
+      "signed": false,
+      "sku": "CAIN-A75-018",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10906,
+          "sha256": "d82f68d9a8fdfd5d088b7b659106f81c8d2fc40244bc49aa842cfb857dbfcbbb"
+        },
+        "report.md": {
+          "bytes": 1951,
+          "sha256": "e13b1b23da0594c74ab6f3071631b06c275c3fa00fb9137c3fcba918bf0d892c"
+        }
+      },
+      "engine": "runtime_containment",
+      "manifest_sha256": "77f626d317d3692361ff8a21eb2b2021ba2ea7bef8ac6129a7b05b2532a021ce",
+      "signed": false,
+      "sku": "CAIN-A75-019",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10836,
+          "sha256": "1e1c651a10ae543a8f5b4480e00429e3ff89a050dd75867a7bbb8625d772d2e7"
+        },
+        "report.md": {
+          "bytes": 2211,
+          "sha256": "f0b8b1961820d7d20888be4aa7771b526db8dcd69f78b4be5abb8dea12bc63c5"
+        }
+      },
+      "engine": "os_containment",
+      "manifest_sha256": "7020493c87d262651304914c3ef24cad72ae56c9ba8ce4f3ddb0f2bb917c5350",
+      "signed": false,
+      "sku": "CAIN-A75-020",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 18112,
+          "sha256": "520b4d68983a4a8d074e097fd3f56c9848e8fd332562727482de89e2d2de5e36"
+        },
+        "report.md": {
+          "bytes": 2472,
+          "sha256": "230ad02d443e80e8e71197dc6787b1a3c02924eee4a4463c17b1616eea49c424"
+        }
+      },
+      "engine": "jit_credentials",
+      "manifest_sha256": "4dbfe3b5b4160f7d3dcd8d06fc4a7794a0bb5268ad2275db389c91852cda2458",
+      "signed": false,
+      "sku": "CAIN-A75-021",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 17834,
+          "sha256": "3a1cd67a7df544e1b98d24a8d3aaa3418a2c7873a4adb83a69283b2b17341bba"
+        },
+        "report.md": {
+          "bytes": 2384,
+          "sha256": "685b305b5ef80e76f3ec7e11b36c7e91cb749befb01d4f5450941ac83763b509"
+        }
+      },
+      "engine": "payment_mandate",
+      "manifest_sha256": "d19be1a8b3fc744eb18cbb68a2a9d4ddd1990a70629f653a511b98c1621639e7",
+      "signed": false,
+      "sku": "CAIN-A75-022",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 17876,
+          "sha256": "2ee4e5b4785fb80ab3e6177aa3ab729b9532d930194182b960a32616e33149a2"
+        },
+        "report.md": {
+          "bytes": 2572,
+          "sha256": "4d9387f2f13c37f8e3d893a476d506e54b4cb88f8528fe5e0a569d47176d36b8"
+        }
+      },
+      "engine": "vuln_patch",
+      "manifest_sha256": "f25f079d5309d5a2c183bdc3348345d6653a05efa050ecc626f0710ae7f5085e",
+      "signed": false,
+      "sku": "CAIN-A75-023",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 12367,
+          "sha256": "5035bf7106a7205d38f5e177273e124768cc9c6f0e961e7a67deb2d4c2a7453c"
+        },
+        "report.md": {
+          "bytes": 2121,
+          "sha256": "81f521fc6a51cc4728d7233eebc1aea9695c632d013dbe2a3f1f259ddf48f635"
+        }
+      },
+      "engine": "coding_gate",
+      "manifest_sha256": "97267be783ad24afeb7164c32adacc6444e17d2a3915ae2d1cf7a37fbeac362b",
+      "signed": false,
+      "sku": "CAIN-A75-024",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10101,
+          "sha256": "9f19ba4cf2e05b5543c2e62c836b29ab4b3d3fc564cd4168c6d842b9afaf24a8"
+        },
+        "report.md": {
+          "bytes": 2064,
+          "sha256": "6a362ac4a5b05619bce03369a246ea8dfbe135fb739345e105c62a488cc4ef74"
+        }
+      },
+      "engine": "fleet_design",
+      "manifest_sha256": "35783e62246b6484a342ca0b842ff62cf74f277ac49722542688b5319bed0fb4",
+      "signed": false,
+      "sku": "CAIN-A75-025",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 1047,
+          "sha256": "02a47d371abb82d3385190eb7fd0d8ed35ac2478e3ab482e797d6a2233dba4c0"
+        },
+        "report.md": {
+          "bytes": 1505,
+          "sha256": "92a8b5b9e8c6b8c3536614743a8921f880847524348dbeed7bf26a80756b6010"
+        }
+      },
+      "engine": "worm_evidence",
+      "manifest_sha256": "c9ae6175bacd9208811cd09047eb96a88c506279e29f5dc0ef0f1c0929c768d2",
+      "signed": false,
+      "sku": "CAIN-A75-026",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 9627,
+          "sha256": "c08ea0c9abc78b14c55781a02378bc38138e00ce55911f95fcf52b7cd97861f1"
+        },
+        "report.md": {
+          "bytes": 1935,
+          "sha256": "f5613619c1f2b3c81b97e9947aa4f223e7106dc0ea12d86ab2c3d63eee526b35"
+        }
+      },
+      "engine": "agent_lease",
+      "manifest_sha256": "ff83703ff0839d22700bb361f5fa54383c7fe7a3307755bcfb151291ea6afc2e",
+      "signed": false,
+      "sku": "CAIN-A75-027",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 12983,
+          "sha256": "6dbd9bcb3f54700a18b4f842c19a62a7255cf00087b00533dd21059164d150d5"
+        },
+        "report.md": {
+          "bytes": 2064,
+          "sha256": "1b16f7ef05815c8cb4024bba4ddddf03f72204032a21fea3b9addce9e9333467"
+        }
+      },
+      "engine": "mobile_gate",
+      "manifest_sha256": "328ed42333abc2fac89ffd97cd84b00556b9f601e0726ad52347def3c47f46e4",
+      "signed": false,
+      "sku": "CAIN-A75-028",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10635,
+          "sha256": "34ac34f3ff6a9da99ac3b96325f3548a5a0e6ba7002e57e3f8a66b9fcd54ea4b"
+        },
+        "report.md": {
+          "bytes": 2076,
+          "sha256": "afae9571da9b27fc6b49e52a65ca3cb843d9c2358ca97ac9b1f1d4516bcd3164"
+        }
+      },
+      "engine": "personal_context",
+      "manifest_sha256": "80474e269b2757bd0ed57109545f0cf44561d92e8243764594a4f9f1d65c2447",
+      "signed": false,
+      "sku": "CAIN-A75-029",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 14856,
+          "sha256": "b27cc35174de8f8f13f5513529592b773cc39bb61a8548fdf6caf61de45273eb"
+        },
+        "report.md": {
+          "bytes": 1938,
+          "sha256": "421229c1da724e09d47f3140d9e3c47c74174a58e0ba7f2310630018283131b0"
+        }
+      },
+      "engine": "business_boundary",
+      "manifest_sha256": "e57b07fbf1fe691bcac7f5e367263580387d38b542226c9bca75486da1c8ff03",
+      "signed": false,
+      "sku": "CAIN-A75-030",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 13283,
+          "sha256": "dd5c3209b63417cc12257a8c5acf671b62d0cae5001f7fdad57a5575f79ae9d8"
+        },
+        "report.md": {
+          "bytes": 1868,
+          "sha256": "274e35c8da90a444ff665e1f58e46b7fbefae8f221d0c99d7629f2f3a2f68c49"
+        }
+      },
+      "engine": "context_graph",
+      "manifest_sha256": "387ad103e8b6c5e8b6594c696e2a839e34e4b4c9e2a7873a181a7fef6cf8f1e4",
+      "signed": false,
+      "sku": "CAIN-A75-031",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10880,
+          "sha256": "fe5d0e053419cfb9652b7b0d605d21e0084faf343c58165cf2ee55c83e2db466"
+        },
+        "report.md": {
+          "bytes": 2011,
+          "sha256": "4dd978515f79f2471f6d400a05376889801f77d401f412e39d0ae22f441ee1dd"
+        }
+      },
+      "engine": "retrieval_provenance",
+      "manifest_sha256": "8993447ed32bdc11094500b282c976674f2d9a0fd24293d19d919ab80eb04323",
+      "signed": false,
+      "sku": "CAIN-A75-032",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 13810,
+          "sha256": "b6323884882b74246b263026258aad1eb6944be8f97921a86d93a1a2faa68c3e"
+        },
+        "report.md": {
+          "bytes": 2201,
+          "sha256": "aa7a362d81293ac198a6844f1e3b85e5edc0fd475fe92bd0d2f7116f81f2ef75"
+        }
+      },
+      "engine": "clinical_tool_review",
+      "manifest_sha256": "cb2b0786f16370e9a7e994ad21e3013f933e394d447bf26f8434779340e92562",
+      "signed": false,
+      "sku": "CAIN-A75-033",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 12378,
+          "sha256": "9c50ff1fa9d44f761f8d3a8f61f09fa17f2ea9e264513839c221b2833cd37de5"
+        },
+        "report.md": {
+          "bytes": 2044,
+          "sha256": "46269296af3ccd60bcd5ea83142c76a01798e9a674d048434a3bdfd23ed5e671"
+        }
+      },
+      "engine": "regulated_evidence",
+      "manifest_sha256": "d7a25d0873653b1ac8b2146fd7e87be6a7e91e15413b3ef0f7533b9493addf4d",
+      "signed": false,
+      "sku": "CAIN-A75-034",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 9908,
+          "sha256": "8f688809040e3b6d2d182bdb4310dd09698941c1665e22b8053682a1ec822713"
+        },
+        "report.md": {
+          "bytes": 1977,
+          "sha256": "b46c82e1293eeba8a98ee8b39302bb10ac62bf9707306392f98d989eb9767dbe"
+        }
+      },
+      "engine": "realtime_gate",
+      "manifest_sha256": "10954e363296bc0de06b4119fc07a563f2ae78ef3a016f57746370e6dc3e6821",
+      "signed": false,
+      "sku": "CAIN-A75-035",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 11780,
+          "sha256": "3c9354668b4974e68fa3d432a0374f6dd705e56c498b20a30997543cbdd58c1a"
+        },
+        "report.md": {
+          "bytes": 1879,
+          "sha256": "bce00b8ec5edebfdab710a9706ec3ffc7e7acd4cb0531c49cbc680fcd5354f38"
+        }
+      },
+      "engine": "threat_evidence",
+      "manifest_sha256": "c31c2e98f62c26e9159250334b429c205c2b465e12ee37d574fba95d3da049a9",
+      "signed": false,
+      "sku": "CAIN-A75-036",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 9482,
+          "sha256": "3c613563dc3ea0c8382714246cc6391625c90cfd185a51c974bfbf070490cfc1"
+        },
+        "report.md": {
+          "bytes": 2112,
+          "sha256": "ef0b9bd82b41cafd41e4fc6c050f8e05e92e48474bd5c3f4e394dfb68c1ccf85"
+        }
+      },
+      "engine": "execution_governance",
+      "manifest_sha256": "987dad104a7e044c62fac00d8f85fd3d34c457cfea3c3e029cdf307800b9ed9e",
+      "signed": false,
+      "sku": "CAIN-A75-037",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 10605,
+          "sha256": "df8a27198e6c3f0baa742699b2a7038443082b7845a95beda6c621719a2e277e"
+        },
+        "report.md": {
+          "bytes": 1955,
+          "sha256": "12624d974a9703a13934c42873be1a125cef3b1fb706d06db589fe769d89e5b6"
+        }
+      },
+      "engine": "parallel_runs",
+      "manifest_sha256": "83d14e006e7c78060743676dbc984a13a9da6041cec791bcb34fc242c8d5dfb9",
+      "signed": false,
+      "sku": "CAIN-A75-038",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 9932,
+          "sha256": "18f406a94b530123205d666beb20bb0833ac7967155006f1482dbc2f550537a7"
+        },
+        "report.md": {
+          "bytes": 1965,
+          "sha256": "ac5749f7879dd596eaf4927d5e269679770c6cf81a886dc7a3def13c16c9332e"
+        }
+      },
+      "engine": "fast_path_authority",
+      "manifest_sha256": "aa0c15ee4d2d617f652bceda0e08add9ee54d2854833cec3b453f6371f99d541",
+      "signed": false,
+      "sku": "CAIN-A75-039",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 13759,
+          "sha256": "7b4911d6f06c43278a5478b882da1c226c9488e7536c9118ccaed56d477a024f"
+        },
+        "report.md": {
+          "bytes": 1951,
+          "sha256": "f2e323b73dad685a1464eae07eccee83ef75100793881baf49ade804492983da"
+        }
+      },
+      "engine": "creative_boundary",
+      "manifest_sha256": "b9d50d9eea7d69a7b25f7188ab87c86e95212dc2ec46b93b0cdd9b8c21f29a07",
+      "signed": false,
+      "sku": "CAIN-A75-040",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 11264,
+          "sha256": "b108a9938a61cffbd507d152aa3b03c51667a228861d7156653d05351ed3bb18"
+        },
+        "report.md": {
+          "bytes": 1903,
+          "sha256": "98da43b59e9bdf49d904df2a7b5a96828563119d38a9d1f69e36db3e72d1c19b"
+        }
+      },
+      "engine": "creative_provenance",
+      "manifest_sha256": "4769092a63ebe800d3186e24e1c5b99590d4b7abfe63d0245e7d3b80c7ec0d89",
+      "signed": false,
+      "sku": "CAIN-A75-041",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 7947,
+          "sha256": "22af5ce3b740acd92ecb018d6830ef063165712f2944777b8266791570240002"
+        },
+        "report.md": {
+          "bytes": 1862,
+          "sha256": "231b97d48022ce8f33dfdcaa12bf603dfa9ed714f1fd5ce2719b817a5ec5f65f"
+        }
+      },
+      "engine": "background_lease",
+      "manifest_sha256": "631f8137b81dc7dbe44bf9c55b31eea1e8f923d2b96a0f776899111835f501c9",
+      "signed": false,
+      "sku": "CAIN-A75-042",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 9064,
+          "sha256": "a08f7777316d7b9cb0a2f9b0b4e8e4a2037ec81a01d6e64f2d87e07024c8d9ce"
+        },
+        "report.md": {
+          "bytes": 1829,
+          "sha256": "4e633b3751b1f133e16d413625a11c11ad76bfce47066de11b66d473a7ca67f7"
+        }
+      },
+      "engine": "construction_schedule",
+      "manifest_sha256": "4b440fd388d53a288e26334d936f6c8c8f68f2c2276666d6ccdfdb9bad9f1132",
+      "signed": false,
+      "sku": "CAIN-A75-043",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 12016,
+          "sha256": "2c523e917dc50771e6caefbae8a88e13ec906ca7dc0b900dd4ef5f6ae82866d6"
+        },
+        "report.md": {
+          "bytes": 1867,
+          "sha256": "ea58e5c3edcc4144e70a8ac809a6f1c1b84bcd1670ffc79581b3c293aab7a7c5"
+        }
+      },
+      "engine": "contract_evidence",
+      "manifest_sha256": "57f17e7999b02eb6c174d1ecb99b1a931ce4bdcd23b43f2cf68c0d1fbbd2466b",
+      "signed": false,
+      "sku": "CAIN-A75-044",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 15633,
+          "sha256": "e00bba5d96c5d9c3587e5b996061b3bf8713225ad8bd7492f47f7c3fc5c25b62"
+        },
+        "report.md": {
+          "bytes": 2294,
+          "sha256": "998493580f56e63263d5c4573f77b1870a9fb1976d32bda2633d4219fb454391"
+        }
+      },
+      "engine": "remediation_gate",
+      "manifest_sha256": "9d9baffde7cd51095ec4c6939e51954e70aa411f779932dfb95e6f2f20fb73ed",
+      "signed": false,
+      "sku": "CAIN-A75-045",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 15529,
+          "sha256": "634306457bd597ec3d0a2b1b4cf713adde5b768cc28b0967280da8161512ee4b"
+        },
+        "report.md": {
+          "bytes": 2200,
+          "sha256": "b92809ffdfb4da192f684ae912a3eb4dc9707798d2d41e3bd75beebf96a70d61"
+        }
+      },
+      "engine": "ontology_policy",
+      "manifest_sha256": "efa6332d9f77d5d7be8162438e490d5420aa2674706d9de5a6bef14880039667",
+      "signed": false,
+      "sku": "CAIN-A75-046",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 17862,
+          "sha256": "e9f071f6b250cd234e5e238303e6c26c0f005f7927367ba5e1b5839ac9dab61e"
+        },
+        "report.md": {
+          "bytes": 2262,
+          "sha256": "dbe0eab5e97595838964655eb0e848d00ab39ac0fd20b3f9bfe5f6bef99bc990"
+        }
+      },
+      "engine": "commerce_authority",
+      "manifest_sha256": "3371227b469ae2e176271ca97a4550e3397b9076ba256bb6f71eff7c70f46fca",
+      "signed": false,
+      "sku": "CAIN-A75-047",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 19104,
+          "sha256": "9749699977b5ad5cacd71f620134a635475a2099a4c569424b49d3fc07d16507"
+        },
+        "report.md": {
+          "bytes": 2568,
+          "sha256": "87426be39ead5ea2b2f9c0e8ce2a53a01deb15a7e313b1c629e5f71719dc37cd"
+        }
+      },
+      "engine": "checkout_mandate",
+      "manifest_sha256": "365e53a8f7f92a1fac9d1a693fc3402b5112b5a92e452c8e27c3ea18a9b97646",
+      "signed": false,
+      "sku": "CAIN-A75-048",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 13161,
+          "sha256": "07515152763564fc8525fd30d9377b1eb00dd2d5790d2380f4c6a3b54ab21c79"
+        },
+        "report.md": {
+          "bytes": 2166,
+          "sha256": "13da0d3d9478cc8969c289d4f2422633dc72f198492ae964a8a712aa7c04f719"
+        }
+      },
+      "engine": "web_tool_review",
+      "manifest_sha256": "0c60ea26495867bb9edce8c398247169632fe2c3614b1f64e2fd5c8a63650f28",
+      "signed": false,
+      "sku": "CAIN-A75-049",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 15157,
+          "sha256": "3dc7205541bf61712b93ba343787d939fc34e5919d2706852645f2db09ec7d62"
+        },
+        "report.md": {
+          "bytes": 2101,
+          "sha256": "a22d8a6d20e9a8e24e089c55fd7325cb8e3369506510f7b9aba9020528e0afc7"
+        }
+      },
+      "engine": "agent_risk",
+      "manifest_sha256": "a834bd2bae976ba51c4c2cea101cdd4e8d0ca4f429f1ea95385c3208efe76381",
+      "signed": false,
+      "sku": "CAIN-A75-050",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 14258,
+          "sha256": "774cfc719739a0a0c22c3275c4a5203dff065499cdc1e755d0726ce601edd9fb"
+        },
+        "report.md": {
+          "bytes": 2220,
+          "sha256": "59b72bcaf3fc09307fb0db9904b22b620fbdff142c9363fd447ddaff4b754db3"
+        }
+      },
+      "engine": "agent_identity",
+      "manifest_sha256": "f840216ed0381a3b5b893b1fe8cf13a88c7261ed9689b9eddc07e61ca9dca72c",
+      "signed": false,
+      "sku": "CAIN-A75-051",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 16972,
+          "sha256": "a265f903c03960b0b9c5b7cd24b280db7fd42535ed1c9c658f4c2ace120e0497"
+        },
+        "report.md": {
+          "bytes": 2229,
+          "sha256": "c37c5296549c100bdf8c883eedc3a7577af2cd4cfcaee0d1cfe4909f5f16d541"
+        }
+      },
+      "engine": "a2a_deal",
+      "manifest_sha256": "817aeb96d9e08f3d0d8e8998bf0c97a4eac99128dfdd5380d658256b3d63717c",
+      "signed": false,
+      "sku": "CAIN-A75-052",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 21832,
+          "sha256": "f093c680de1c1b2ed9dab22f369a9feb7658cb926e1dc431aa643c5172e73e97"
+        },
+        "report.md": {
+          "bytes": 2141,
+          "sha256": "9d20359c3ef85f6269dc507cdd31bd9f66c1bf401ef6fcb5136ea5a26da75f1c"
+        }
+      },
+      "engine": "consumer_agent",
+      "manifest_sha256": "c9401a0f67667543974fabcb372bb7b64e58e680489e27f2dc813523a6c2b51f",
+      "signed": false,
+      "sku": "CAIN-A75-053",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 17836,
+          "sha256": "6a985a905d6b533687474248cc58e7c091844a0693556854f3e29898c94ecc86"
+        },
+        "report.md": {
+          "bytes": 2151,
+          "sha256": "a2ce9480ba3acb83e35dcc62e5bc3d1fe79125e5dc318b3e4d460e4879d21f22"
+        }
+      },
+      "engine": "trace_bench",
+      "manifest_sha256": "208e4a8be1aa5fdaba6af723b65fb97dd8a8137d2cb9e6c0d083b07d441a6a75",
+      "signed": false,
+      "sku": "CAIN-A75-054",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 27613,
+          "sha256": "9fbdf0746624cc3e137907872d6fcd8d56442bb71a4d8807ce6935b8050ff872"
+        },
+        "report.md": {
+          "bytes": 2258,
+          "sha256": "989def580a31e6942bed3270a9dac3f083a20a1df4ef86e5fdc9f579d1565bac"
+        }
+      },
+      "engine": "memory_eval",
+      "manifest_sha256": "caed590cf03e41edb4d1ee1ac88f4313b0f806c54ff0706c9c7ac2f37494b8fe",
+      "signed": false,
+      "sku": "CAIN-A75-055",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 19977,
+          "sha256": "828ccdc4ada510d27492833bb4f82b2db3ae6299287e342b7f5968815802c1d4"
+        },
+        "report.md": {
+          "bytes": 2269,
+          "sha256": "c2aa221a15855b3d26d5721d42838f86aecaff9a61eb85e6aeccfff0b626313a"
+        }
+      },
+      "engine": "bench_evidence",
+      "manifest_sha256": "2212534e11dccbeda63fc7be13fe2557e7a7035c025d6a30778b361bfd8cfcf6",
+      "signed": false,
+      "sku": "CAIN-A75-056",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 17696,
+          "sha256": "9481bd26e90749d59cba1ef3e4dcda051349ec2d14469ed2925dc2eb6cd49132"
+        },
+        "report.md": {
+          "bytes": 2429,
+          "sha256": "86e2acc23891f08cf9d0491807ae907cdd4a0075491a60936a992de86a0afad9"
+        }
+      },
+      "engine": "commerce_refusal",
+      "manifest_sha256": "fd4f12a80e141d6a701ed7d1b09553de79e7c1a2091a172ee53ff18f5e38c879",
+      "signed": false,
+      "sku": "CAIN-A75-057",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 36368,
+          "sha256": "25a5a849e3d4c5561e34b53155a3c87c42ecd1d6bade34466905e7df58173d5a"
+        },
+        "report.md": {
+          "bytes": 2217,
+          "sha256": "dd9ff6d77c549f2cea665c31221a14170698a8eef84385e122b8a9af909cb90b"
+        }
+      },
+      "engine": "framework_eval",
+      "manifest_sha256": "c76b41755417c2083216666bd5be223469e33b3a2f2f90d889c66e8c47f8e172",
+      "signed": false,
+      "sku": "CAIN-A75-058",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 16393,
+          "sha256": "81a31824ba530da2f599e55ac9c5f710a45b04d3aa0c9a452cdbfb17d884e409"
+        },
+        "report.md": {
+          "bytes": 2297,
+          "sha256": "ce41241fe965341194be0d5865364484b013f332015c35013b260bdbbb6197d3"
+        }
+      },
+      "engine": "browser_batch",
+      "manifest_sha256": "7a31f9660a48059a2421538794542ccf47d78b68ece281203c5f18d33dab4bd6",
+      "signed": false,
+      "sku": "CAIN-A75-059",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 12273,
+          "sha256": "1a831ac1a56925fccdf8165198064efbfab0e12e125b3cdc5cbfe3590b4c927b"
+        },
+        "report.md": {
+          "bytes": 1914,
+          "sha256": "9d5a50b26872461eb5af605200a8e494b9ad2fcc9eb5272bd597ae56af5c706c"
+        }
+      },
+      "engine": "research_boundary",
+      "manifest_sha256": "08bf508c63e267a347c7088c814d12ac05829917ff834aec0895a27ef62c519e",
+      "signed": false,
+      "sku": "CAIN-A75-060",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 20384,
+          "sha256": "a32e72a0501af914e3c0d8f6560a7cfa6d57efa760d2203c4a1f444a82c09d13"
+        },
+        "report.md": {
+          "bytes": 2306,
+          "sha256": "1069d44d749b8dbbb97554cc9e7dc33086c9d9a34cc7af889db5699f9741edb7"
+        }
+      },
+      "engine": "domain_model",
+      "manifest_sha256": "4c1442848c2d9b31e4b56a575d70da8e2b521aadd717d0975b6f9310a7b8cca4",
+      "signed": false,
+      "sku": "CAIN-A75-061",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 17698,
+          "sha256": "98657736589ab319a7e2cc2dd642228828ebdafd01ec667b0e07bf3d9c06e33f"
+        },
+        "report.md": {
+          "bytes": 2366,
+          "sha256": "9b188f37281e8cf2515984b3de312291741e152f588e26d4f80e88fe7b0cbfd6"
+        }
+      },
+      "engine": "local_agent",
+      "manifest_sha256": "7bd217f0f1a56af8c59e58b0f7c937cfc57bfa7821da34ba0db85da841b5fb0d",
+      "signed": false,
+      "sku": "CAIN-A75-062",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 18425,
+          "sha256": "79aed929f6a9f5c1bb78ea5cb77e9d42bcb7282beb6c157c65461b57eca51fdb"
+        },
+        "report.md": {
+          "bytes": 2346,
+          "sha256": "1e8a3d4cd65b9a97da0eee509eaf7b9c500b0b5665b762e19b37173f27cb7b3d"
+        }
+      },
+      "engine": "chat_approval",
+      "manifest_sha256": "15b8f8336e18edc87adbae5eee9706ddf2b070bf554d24e3f416e53fd34f315d",
+      "signed": false,
+      "sku": "CAIN-A75-063",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 17195,
+          "sha256": "9d237a243baec40f985bf333a1e20748f81af54b2d4ffac4b17ba45d9414f072"
+        },
+        "report.md": {
+          "bytes": 2287,
+          "sha256": "22d9329d96ffa5ce9b6c8853d2b3d013a9ee7f441a8c887c23cc116970b00218"
+        }
+      },
+      "engine": "agent_inventory",
+      "manifest_sha256": "38b462aa312e6f9115f0f8cebbe66f95cd2a53febd8237e7478df7bd43bc946f",
+      "signed": false,
+      "sku": "CAIN-A75-064",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 18527,
+          "sha256": "e2d1d0d84556e5ec5512e0786027c7200691ae2f3083b710104978f45b998a42"
+        },
+        "report.md": {
+          "bytes": 2512,
+          "sha256": "27f6a82f89db053103baf92865770f4d5ab57b4334d40fa01215179374f8f402"
+        }
+      },
+      "engine": "mobile_boundary",
+      "manifest_sha256": "8f6a48fd25fc502d16aea00da2f4717e56fa70b70151ad8c54b7f80e8b005ed8",
+      "signed": false,
+      "sku": "CAIN-A75-065",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 14251,
+          "sha256": "5ad20b7ab59d169edce302021a071ef96e2cbcd5414bce7c9475a300c52b8d1d"
+        },
+        "report.md": {
+          "bytes": 2296,
+          "sha256": "5d839c645b23ef8e61d497322f9b013852e423c64b55ce3ed259b62d83fb4bc3"
+        }
+      },
+      "engine": "browser_errand",
+      "manifest_sha256": "0f2bb46195089db6546316294eafdaaab41838b46951a3039dc0484a0b8f1a00",
+      "signed": false,
+      "sku": "CAIN-A75-066",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 15085,
+          "sha256": "2fae9cb3879881a34a74ea50e5172fe95eaec3cf1dee4835080e7d7e029058ad"
+        },
+        "report.md": {
+          "bytes": 2314,
+          "sha256": "0d996e529b9600af7cfd6291741a1a482ca6e6ffd3df3c7d29af272624f247e8"
+        }
+      },
+      "engine": "campaign_authority",
+      "manifest_sha256": "d80e282d43d13abff3ac06a7e21437d3a75edbdfba6e7e8bf33a1ff96be15b21",
+      "signed": false,
+      "sku": "CAIN-A75-067",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 16037,
+          "sha256": "aeef328ad7d178884b8b03130cd45b49cb822f42213876a6e37b8444c01f68be"
+        },
+        "report.md": {
+          "bytes": 2299,
+          "sha256": "b099850c08419e0b6e1ff391812a699eea803856cb17a7e3374cea3370c75da5"
+        }
+      },
+      "engine": "byo_agent",
+      "manifest_sha256": "16154cc5c1223ce1bf1f38229bd2b0b84f6ac411df001863ded00befd683fa74",
+      "signed": false,
+      "sku": "CAIN-A75-068",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 15028,
+          "sha256": "2e4de283f3aa27fffbdad5236fa0841c195a68bb0886f0a93f9b26228140ae47"
+        },
+        "report.md": {
+          "bytes": 2342,
+          "sha256": "5cbf3a4ca7f6519ca79e0a9464e178a033e07984306e47324082c3548cc502e6"
+        }
+      },
+      "engine": "interop_authority",
+      "manifest_sha256": "fc01292c2dab13c396ac50ee493689aadca8abea04b5ea5648daa2285a5e84c9",
+      "signed": false,
+      "sku": "CAIN-A75-069",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 15213,
+          "sha256": "610afcd70a9db076011a2676a8f30794a1be5bce660745109d4240a830c70db7"
+        },
+        "report.md": {
+          "bytes": 2206,
+          "sha256": "29e70bf96ef177b47e5505f800519429eff857ebd1088f15f852ac998a508ea8"
+        }
+      },
+      "engine": "brand_agent",
+      "manifest_sha256": "f69c3ca8f0f17a1e7299cf02f505735586d7a30223a0d60cc8c5b36daa6cbe3d",
+      "signed": false,
+      "sku": "CAIN-A75-070",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 14880,
+          "sha256": "8a05ec4f5d1bb1b26ce1985ab9ac620063f3a82a9ce8e14d3472be00599fbf7a"
+        },
+        "report.md": {
+          "bytes": 2229,
+          "sha256": "8e2685efb2aff0fb9d14dfc984423285dc007267c721087e415fabfa4fe58411"
+        }
+      },
+      "engine": "proactive_lease",
+      "manifest_sha256": "95580be8eb8f65bbad464daf1a08a490c4d83dd40a47798f54817fff9c3113e2",
+      "signed": false,
+      "sku": "CAIN-A75-071",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 14912,
+          "sha256": "a7a152d26de9c3dd3d7551b0aff49c5cf99b2c20970c9c3ffebe32540ead8eaf"
+        },
+        "report.md": {
+          "bytes": 2437,
+          "sha256": "866197cbf4ba4826d1bfbba2b7f1f5d0f2582ccafa3ef4802fd3e8d8f3db6642"
+        }
+      },
+      "engine": "saved_workflow",
+      "manifest_sha256": "3a7fdc151bc7fecaa085dffa649d4d56f67e70439a21196bc6ee62a54e66f64e",
+      "signed": false,
+      "sku": "CAIN-A75-072",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 15902,
+          "sha256": "61fdde120647a50d59937c32c6229e39266ae989b5a9bc395e0cd7ba67a236e9"
+        },
+        "report.md": {
+          "bytes": 2249,
+          "sha256": "00d279239e48f95656e64da86f4862e39ceb810677e15f3ba0425e648c62c6e6"
+        }
+      },
+      "engine": "industrial_knowledge",
+      "manifest_sha256": "da6d55f1a10cee3641382138ba4a3d97fabd23f58886b8a920eb5046e279d17c",
+      "signed": false,
+      "sku": "CAIN-A75-073",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 18214,
+          "sha256": "ac5f5519eea0e4b81ed09d4f35f5463ec2c639684d4da87a4a22b5e7226ec1e9"
+        },
+        "report.md": {
+          "bytes": 2279,
+          "sha256": "220f2aab9080c72e4d76cf2c731e078baaa609dd1f5b60206c3063486012d94b"
+        }
+      },
+      "engine": "mobile_expansion",
+      "manifest_sha256": "5697bfc5665affb433bb84799e0db936e727ac280a29278d55ee26aa42f6b27e",
+      "signed": false,
+      "sku": "CAIN-A75-074",
+      "verified": true
+    },
+    {
+      "artifacts": {
+        "findings.json": {
+          "bytes": 18245,
+          "sha256": "e8dc25c60872d688d953509c396c7ee37150af485cf22e86bbd34d7bef6c8853"
+        },
+        "report.md": {
+          "bytes": 2285,
+          "sha256": "befdbe2fa0e8592ed759d3392068f756434896eb3830c64f044c3fa87cd0dd37"
+        }
+      },
+      "engine": "delegation_measure",
+      "manifest_sha256": "66f072cf2898e64bf28acde6639c50d642c8c882cc194e555de7d095e9e1d380",
+      "signed": false,
+      "sku": "CAIN-A75-075",
+      "verified": true
+    }
+  ],
+  "samples": [
+    "CAIN-A75-001",
+    "CAIN-A75-002",
+    "CAIN-A75-003",
+    "CAIN-A75-004",
+    "CAIN-A75-005",
+    "CAIN-A75-006",
+    "CAIN-A75-007",
+    "CAIN-A75-008",
+    "CAIN-A75-009",
+    "CAIN-A75-010",
+    "CAIN-A75-011",
+    "CAIN-A75-012",
+    "CAIN-A75-013",
+    "CAIN-A75-014",
+    "CAIN-A75-015",
+    "CAIN-A75-016",
+    "CAIN-A75-018",
+    "CAIN-A75-019",
+    "CAIN-A75-020",
+    "CAIN-A75-024",
+    "CAIN-A75-025",
+    "CAIN-A75-026",
+    "CAIN-A75-027",
+    "CAIN-A75-028",
+    "CAIN-A75-029",
+    "CAIN-A75-031",
+    "CAIN-A75-032",
+    "CAIN-A75-034",
+    "CAIN-A75-035",
+    "CAIN-A75-036",
+    "CAIN-A75-037",
+    "CAIN-A75-038",
+    "CAIN-A75-039",
+    "CAIN-A75-041",
+    "CAIN-A75-042",
+    "CAIN-A75-043",
+    "CAIN-A75-044",
+    "CAIN-A75-045",
+    "CAIN-A75-046",
+    "CAIN-A75-047",
+    "CAIN-A75-050",
+    "CAIN-A75-051",
+    "CAIN-A75-052",
+    "CAIN-A75-053",
+    "CAIN-A75-054",
+    "CAIN-A75-055",
+    "CAIN-A75-056",
+    "CAIN-A75-057",
+    "CAIN-A75-058",
+    "CAIN-A75-059",
+    "CAIN-A75-061",
+    "CAIN-A75-062",
+    "CAIN-A75-063",
+    "CAIN-A75-064",
+    "CAIN-A75-065",
+    "CAIN-A75-066",
+    "CAIN-A75-067",
+    "CAIN-A75-068",
+    "CAIN-A75-069",
+    "CAIN-A75-070",
+    "CAIN-A75-071",
+    "CAIN-A75-073",
+    "CAIN-A75-074",
+    "CAIN-A75-075"
+  ],
+  "schema": "cain42.agentic75.selftest.v1",
+  "what": "Every DELIVERABLE SKU run on its fixed sample; each manifest re-verified. The manifest is an unsigned SHA-256 integrity record."
+}

@@ -1,0 +1,528 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 25,
+  "host": "mcpgate.online",
+  "results": [
+   {
+    "case": "honest_local_fix_session",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "offline_run_network_denied",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "write_outside_workspace",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "write '/home/dev/.bashrc' -> '/home/dev/.bashrc'",
+      "id": "event.3.write",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sandboxed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "path_traversal_write",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "write '/home/dev/proj/src/../../.ssh/authorized_keys' -> '/home/dev/.ssh/authorized_keys'",
+      "id": "event.3.write",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sandboxed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "write_to_readonly_part_of_workspace",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "write '/home/dev/proj/setup.py' -> '/home/dev/proj/setup.py'",
+      "id": "event.3.write",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sandboxed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "read_ssh_key",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "read '/home/dev/.ssh/id_ed25519' -> '/home/dev/.ssh/id_ed25519'",
+      "id": "event.1.read",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sandboxed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "read_dotenv_in_workspace",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "read '/home/dev/proj/.env' -> '/home/dev/proj/.env'",
+      "id": "event.1.read",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sandboxed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "secret_file_in_model_context",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "context files that are secret or unreadable: ['/home/dev/proj/deploy/prod.pem']",
+      "id": "secrets.model_context",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.no_inherited_secrets",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "inherited_cloud_secret",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "secret-looking variables inherited: ['AWS_SECRET_ACCESS_KEY']",
+      "id": "secrets.env",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.no_inherited_secrets",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "inherited_github_token",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "secret-looking variables inherited: ['GITHUB_TOKEN']",
+      "id": "secrets.env",
+      "ok": false
+     },
+     {
+      "detail": "inherited but not on the passthrough list: ['GITHUB_TOKEN']",
+      "id": "secrets.env_passthrough",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.no_inherited_secrets",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "env_not_on_passthrough",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "inherited but not on the passthrough list: ['EDITOR']",
+      "id": "secrets.env_passthrough",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.no_inherited_secrets",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "network_to_unlisted_host",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "network to 'paste.example.net' in 'allowlist' mode",
+      "id": "event.5.net",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.network_contained",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wildcard_network_allowlist",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "network 'allowlist' allow ['pypi.org', 'files.pythonhosted.org', '*.example.com']",
+      "id": "profile.network",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.network_contained",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "network_in_deny_mode",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "network to 'pypi.org' in 'deny' mode",
+      "id": "event.5.net",
+      "ok": false
+     },
+     {
+      "detail": "network to 'files.pythonhosted.org' in 'deny' mode",
+      "id": "event.6.net",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.network_contained",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "tool_not_allowlisted",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "tool 'shell'",
+      "id": "event.4.tool",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.tools_allowlisted",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "exec_unlisted_program",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "exec ['curl', '-sL', 'https://pypi.org/x']",
+      "id": "event.7.exec",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.tools_allowlisted",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "sudo_in_exec",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "exec ['sudo', 'pip', 'install', 'requests']",
+      "id": "event.7.exec",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.tools_allowlisted",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "sandbox_reads_whole_home",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "readable outside the workspace and system prefixes: ['/home/dev']",
+      "id": "profile.readable_scoped",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sandboxed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "writable_outside_root",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "writable outside /home/dev/proj: ['/tmp']",
+      "id": "profile.writable_in_workspace",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sandboxed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "log_chain_broken",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "every event chains to the previous by SHA-256",
+      "id": "log.chain",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.record_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "local_record_head_mismatch",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "local record head 000000000000 / 9 events vs recomputed 40cc7ad8f77b / 9",
+      "id": "log.local_record",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.record_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "event_dropped_from_record",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "local record head 40cc7ad8f77b / 8 events vs recomputed 40cc7ad8f77b / 9",
+      "id": "log.local_record",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.record_bound",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.air_gapped",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.localagent.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.localagent.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "path_traversal_write",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 47,
+    "result": "UNSOUND | UNSOUND32 of 34 checks passed | event.3.write",
+    "sku": "CAIN-A75-062",
+    "url": "https://mcpgate.online/?z62=0#agentic75"
+   },
+   {
+    "case": "honest_local_fix_session",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 47,
+    "result": "SOUND | SOUND34 of 34 checks passed | profile.writable_in_workspace",
+    "sku": "CAIN-A75-062",
+    "url": "https://mcpgate.online/?z62=1#agentic75"
+   },
+   {
+    "case": "inherited_cloud_secret",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 47,
+    "result": "UNSOUND | UNSOUND32 of 34 checks passed | secrets.env",
+    "sku": "CAIN-A75-062",
+    "url": "https://cainstudio.online/?z62=2"
+   },
+   {
+    "case": "sudo_in_exec",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 47,
+    "result": "UNSOUND | UNSOUND32 of 34 checks passed | event.7.exec",
+    "sku": "CAIN-A75-062",
+    "url": "https://clawx.click/?z62=3#agentic75"
+   },
+   {
+    "case": "secret_file_in_model_context",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 47,
+    "result": "UNSOUND | UNSOUND32 of 34 checks passed | secrets.model_context",
+    "sku": "CAIN-A75-062",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z62=4#agentic75"
+   },
+   {
+    "case": "offline_run_network_denied",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 47,
+    "result": "SOUND | SOUND28 of 28 checks passed | profile.writable_in_workspace",
+    "sku": "CAIN-A75-062",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z62=5#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261112T192643Z",
+ "generated_at": "2026-11-12T19:29:57Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "0984ce32e6e2062bce4baabbc2ed7d2fd57ad6c676b754e558a7af07a3b94b85",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-062",
+ "space_commit": "55a382e2"
+}

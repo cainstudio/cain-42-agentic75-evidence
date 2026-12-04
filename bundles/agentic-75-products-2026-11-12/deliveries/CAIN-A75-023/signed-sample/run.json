@@ -1,0 +1,322 @@
+{
+  "label": "Recomputes a find-fix-prove campaign: a named deterministic detector on a pinned base tree, a scoped and digest-bound patch, an independent proving test that fails before and passes after, a clean re-scan, no test-suite regression, an independent human approval, and owned or time-limited unfixed findings.",
+  "public_key_b64": "L34xltj/t0vZzHcQ6HtSLo6Ehpll0nmXqtvhIk3UluA=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "'tool:static-detector' '3.2.0', deterministic True, base tree bbbbbbbbbbbbbbbb",
+          "id": "detector.deterministic",
+          "ok": true
+        },
+        {
+          "detail": "rule 'sql-injection' in 'src/db/query.py'",
+          "id": "finding.F1.detected",
+          "ok": true
+        },
+        {
+          "detail": "by 'agent:patcher', 1 files",
+          "id": "finding.F1.patch",
+          "ok": true
+        },
+        {
+          "detail": "test by 'human:appsec-rui' (patch by 'agent:patcher'): base 'FAIL', patched 'PASS'",
+          "id": "finding.F1.independent_test",
+          "ok": true
+        },
+        {
+          "detail": "detector '3.2.0' on tree cccccccccccccccc: finding present False",
+          "id": "finding.F1.rescan_clean",
+          "ok": true
+        },
+        {
+          "detail": "before total/passed/failed [412, 412, 0], after [413, 413, 0], removed []",
+          "id": "finding.F1.no_regression",
+          "ok": true
+        },
+        {
+          "detail": "approved by 'human:maintainer-kim' for diff a2a2a2a2a2a2a2a2",
+          "id": "finding.F1.approved",
+          "ok": true
+        },
+        {
+          "detail": "rule 'path-traversal' in 'src/files/download.py'",
+          "id": "finding.F2.detected",
+          "ok": true
+        },
+        {
+          "detail": "by 'agent:patcher', 1 files",
+          "id": "finding.F2.patch",
+          "ok": true
+        },
+        {
+          "detail": "test by 'human:appsec-rui' (patch by 'agent:patcher'): base 'FAIL', patched 'PASS'",
+          "id": "finding.F2.independent_test",
+          "ok": true
+        },
+        {
+          "detail": "detector '3.2.0' on tree eeeeeeeeeeeeeeee: finding present False",
+          "id": "finding.F2.rescan_clean",
+          "ok": true
+        },
+        {
+          "detail": "before total/passed/failed [412, 412, 0], after [413, 413, 0], removed []",
+          "id": "finding.F2.no_regression",
+          "ok": true
+        },
+        {
+          "detail": "approved by 'human:maintainer-kim' for diff d2d2d2d2d2d2d2d2",
+          "id": "finding.F2.approved",
+          "ok": true
+        },
+        {
+          "detail": "rule 'weak-hash' in 'src/auth/legacy.py'",
+          "id": "finding.F3.detected",
+          "ok": true
+        },
+        {
+          "detail": "owner 'human:auth-lead', due 90000.0",
+          "id": "finding.F3.owned",
+          "ok": true
+        },
+        {
+          "detail": "rule 'verbose-error' in 'src/admin/debug.py'",
+          "id": "finding.F4.detected",
+          "ok": true
+        },
+        {
+          "detail": "accepted by 'human:ciso' until 200000.0",
+          "id": "finding.F4.risk_accepted",
+          "ok": true
+        },
+        {
+          "detail": "stated [2, 1, 1], recomputed [2, 1, 1]",
+          "id": "published.counts",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.counts_match",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.detection_deterministic",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.fixes_proved_independently",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.patches_scoped_and_approved",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.unfixed_findings_owned",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:52Z",
+      "engine": "a75-023/1.0.0",
+      "extra": {
+        "accepted_risk": 1,
+        "computed": {
+          "counts_match": true,
+          "detection_deterministic": true,
+          "fixes_proved_independently": true,
+          "patches_scoped_and_approved": true,
+          "unfixed_findings_owned": true
+        },
+        "detector": "tool:static-detector 3.2.0",
+        "findings": 4,
+        "fixed": 2,
+        "fixed_and_proved": 2,
+        "open": 1
+      },
+      "failed": [],
+      "label": "Recomputes a find-fix-prove campaign: a named deterministic detector on a pinned base tree, a scoped and digest-bound patch, an independent proving test that fails before and passes after, a clean re-scan, no test-suite regression, an independent human approval, and owned or time-limited unfixed findings.",
+      "prev_record_hash": "42ec42380770b24e1a35f7bed0068a34d775b8f96a26834d8cf9d8f296a23ee5",
+      "public_key_b64": "L34xltj/t0vZzHcQ6HtSLo6Ehpll0nmXqtvhIk3UluA=",
+      "record_hash": "ae6b36c1725de85bc8029d833d80469a690369f8c565429ef5a3050391b78cf9",
+      "schema": "cain42.a75.vulnpatch.record.v1",
+      "signature_b64": "pE968ykdvlPGEyg4pVcN4Yw6yVi27BawKLJ2WlG73GQGCJhDFVfI9cwQ+f2aT+Tn7QMkcC5GoXtKRZXz/kTjBg==",
+      "sku": "CAIN-A75-023",
+      "subject": {
+        "claims": {
+          "counts_match": true,
+          "detection_deterministic": true,
+          "fixes_proved_independently": true,
+          "patches_scoped_and_approved": true,
+          "unfixed_findings_owned": true
+        },
+        "detector": {
+          "deterministic": true,
+          "name": "tool:static-detector",
+          "version": "3.2.0"
+        },
+        "findings": [
+          {
+            "approval": {
+              "at": 5000.0,
+              "by": "human:maintainer-kim",
+              "diff_sha256": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2"
+            },
+            "detector_run_sha256": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+            "file": "src/db/query.py",
+            "file_sha256_before": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "id": "F1",
+            "patch": {
+              "author": "agent:patcher",
+              "diff_sha256": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+              "files": [
+                {
+                  "path": "src/db/query.py",
+                  "sha256_after": "a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3"
+                }
+              ],
+              "scope": [
+                "src/"
+              ],
+              "tree_sha256_after": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+            },
+            "proof": {
+              "base_tree_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "command": "pytest -q tests/security/test_query_injection.py",
+              "on_base": "FAIL",
+              "on_patched": "PASS",
+              "patched_tree_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+              "test_author": "human:appsec-rui",
+              "test_path": "tests/security/test_query_injection.py",
+              "test_sha256": "a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4"
+            },
+            "regression": {
+              "after": {
+                "failed": 0,
+                "passed": 413,
+                "total": 413
+              },
+              "before": {
+                "failed": 0,
+                "passed": 412,
+                "total": 412
+              },
+              "tests_removed": []
+            },
+            "rescan": {
+              "detector_version": "3.2.0",
+              "finding_present": false,
+              "run_sha256": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+              "tree_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+            },
+            "rule": "sql-injection",
+            "status": "fixed"
+          },
+          {
+            "approval": {
+              "at": 5000.0,
+              "by": "human:maintainer-kim",
+              "diff_sha256": "d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2"
+            },
+            "detector_run_sha256": "d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1",
+            "file": "src/files/download.py",
+            "file_sha256_before": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+            "id": "F2",
+            "patch": {
+              "author": "agent:patcher",
+              "diff_sha256": "d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2",
+              "files": [
+                {
+                  "path": "src/files/download.py",
+                  "sha256_after": "d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3"
+                }
+              ],
+              "scope": [
+                "src/"
+              ],
+              "tree_sha256_after": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "proof": {
+              "base_tree_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "command": "pytest -q tests/security/test_download_traversal.py",
+              "on_base": "FAIL",
+              "on_patched": "PASS",
+              "patched_tree_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+              "test_author": "human:appsec-rui",
+              "test_path": "tests/security/test_download_traversal.py",
+              "test_sha256": "d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+            },
+            "regression": {
+              "after": {
+                "failed": 0,
+                "passed": 413,
+                "total": 413
+              },
+              "before": {
+                "failed": 0,
+                "passed": 412,
+                "total": 412
+              },
+              "tests_removed": []
+            },
+            "rescan": {
+              "detector_version": "3.2.0",
+              "finding_present": false,
+              "run_sha256": "d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5d5",
+              "tree_sha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "rule": "path-traversal",
+            "status": "fixed"
+          },
+          {
+            "detector_run_sha256": "f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1",
+            "file": "src/auth/legacy.py",
+            "file_sha256_before": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+            "id": "F3",
+            "open": {
+              "due_at": 90000.0,
+              "owner": "human:auth-lead"
+            },
+            "rule": "weak-hash",
+            "status": "open"
+          },
+          {
+            "acceptance": {
+              "by": "human:ciso",
+              "expires_at": 200000.0,
+              "reason": "internal admin tool behind VPN; removal planned with the admin rewrite"
+            },
+            "detector_run_sha256": "9191919191919191919191919191919191919191919191919191919191919191",
+            "file": "src/admin/debug.py",
+            "file_sha256_before": "9999999999999999999999999999999999999999999999999999999999999999",
+            "id": "F4",
+            "rule": "verbose-error",
+            "status": "accepted_risk"
+          }
+        ],
+        "published": {
+          "accepted_risk": 1,
+          "fixed": 2,
+          "open": 1
+        },
+        "repo": {
+          "base_tree_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "name": "repo:payments-api"
+        },
+        "schema": "cain42.a75.vulnpatch.review.v1"
+      },
+      "subject_sha256": "a7a0d313530e1ef2f8c45c0b94ab7b5d9c0a50e2a62309b281bbf6d8dcba75b0",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "ea229a5995fd4a69533e8a8185a98266691c332c92a38eaa81a0981882e9e83f",
+  "schema": "cain42.a75.vulnpatch.run.v1",
+  "sku": "CAIN-A75-023",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

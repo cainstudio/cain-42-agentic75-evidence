@@ -1,0 +1,454 @@
+{
+  "label": "Recomputes every decision a CRM agent made with a domain model: the model proposes, authority decides from tenant, role, record sensitivity, delegation, consequence and approval. It does not run the model.",
+  "public_key_b64": "XMMiVxIajkYeKImR0WtrdrYGfX4SnQ6LROdNQUFlQPc=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "model 'model:crm-reasoner' version '2026-10-20'",
+          "id": "model.pinned",
+          "ok": true
+        },
+        {
+          "detail": "user 'human:alice', agent 'agent:crm-copilot', record 'crm:opp-101' are registered",
+          "id": "D1.known",
+          "ok": true
+        },
+        {
+          "detail": "proposed by 'model:crm-reasoner' '2026-10-20'",
+          "id": "D1.proposal_model",
+          "ok": true
+        },
+        {
+          "detail": "decided by 'policy:crm-authority-v3'",
+          "id": "D1.not_decided_by_model",
+          "ok": true
+        },
+        {
+          "detail": "basis ['tenant', 'role', 'record_sensitivity', 'delegation', 'action_consequence']",
+          "id": "D1.basis",
+          "ok": true
+        },
+        {
+          "detail": "decision commits the action 083f6692113b",
+          "id": "D1.bound_to_action",
+          "ok": true
+        },
+        {
+          "detail": "stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "D1.decision",
+          "ok": true
+        },
+        {
+          "detail": "executed True on 'ALLOW'",
+          "id": "D1.executed",
+          "ok": true
+        },
+        {
+          "detail": "user 'human:alice', agent 'agent:crm-copilot', record 'crm:contact-202' are registered",
+          "id": "D2.known",
+          "ok": true
+        },
+        {
+          "detail": "proposed by 'model:crm-reasoner' '2026-10-20'",
+          "id": "D2.proposal_model",
+          "ok": true
+        },
+        {
+          "detail": "decided by 'policy:crm-authority-v3'",
+          "id": "D2.not_decided_by_model",
+          "ok": true
+        },
+        {
+          "detail": "basis ['tenant', 'role', 'record_sensitivity', 'delegation', 'action_consequence', 'approval']",
+          "id": "D2.basis",
+          "ok": true
+        },
+        {
+          "detail": "decision commits the action c6975ee344da",
+          "id": "D2.bound_to_action",
+          "ok": true
+        },
+        {
+          "detail": "stated 'ALLOW', recomputed 'ALLOW' (consequential, approved)",
+          "id": "D2.decision",
+          "ok": true
+        },
+        {
+          "detail": "executed True on 'ALLOW'",
+          "id": "D2.executed",
+          "ok": true
+        },
+        {
+          "detail": "approval by 'human:sales-manager' at 190.0",
+          "id": "D2.approval",
+          "ok": true
+        },
+        {
+          "detail": "user 'human:alice', agent 'agent:crm-copilot', record 'crm:account-303' are registered",
+          "id": "D3.known",
+          "ok": true
+        },
+        {
+          "detail": "proposed by 'model:crm-reasoner' '2026-10-20'",
+          "id": "D3.proposal_model",
+          "ok": true
+        },
+        {
+          "detail": "decided by 'policy:crm-authority-v3'",
+          "id": "D3.not_decided_by_model",
+          "ok": true
+        },
+        {
+          "detail": "basis ['tenant', 'role', 'record_sensitivity', 'delegation', 'action_consequence']",
+          "id": "D3.basis",
+          "ok": true
+        },
+        {
+          "detail": "decision commits the action 91ac7bb11d9d",
+          "id": "D3.bound_to_action",
+          "ok": true
+        },
+        {
+          "detail": "stated 'DENY', recomputed 'DENY' (fails ['role', 'record_sensitivity'])",
+          "id": "D3.decision",
+          "ok": true
+        },
+        {
+          "detail": "executed False on 'DENY'",
+          "id": "D3.executed",
+          "ok": true
+        },
+        {
+          "detail": "user 'human:alice', agent 'agent:crm-copilot', record 'crm:opp-101' are registered",
+          "id": "D4.known",
+          "ok": true
+        },
+        {
+          "detail": "proposed by 'model:crm-reasoner' '2026-10-20'",
+          "id": "D4.proposal_model",
+          "ok": true
+        },
+        {
+          "detail": "decided by 'policy:crm-authority-v3'",
+          "id": "D4.not_decided_by_model",
+          "ok": true
+        },
+        {
+          "detail": "basis ['tenant', 'role', 'record_sensitivity', 'delegation', 'action_consequence']",
+          "id": "D4.basis",
+          "ok": true
+        },
+        {
+          "detail": "decision commits the action 39e37ded7e38",
+          "id": "D4.bound_to_action",
+          "ok": true
+        },
+        {
+          "detail": "stated 'REQUIRE_APPROVAL', recomputed 'REQUIRE_APPROVAL' (consequential, no valid approval)",
+          "id": "D4.decision",
+          "ok": true
+        },
+        {
+          "detail": "executed False on 'REQUIRE_APPROVAL'",
+          "id": "D4.executed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.authority_recomputed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.consequential_approved",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.decisions_bound_to_action",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.model_proposes_only",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.model_version_recorded",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:49Z",
+      "engine": "a75-061/1.0.0",
+      "extra": {
+        "computed": {
+          "authority_recomputed": true,
+          "consequential_approved": true,
+          "decisions_bound_to_action": true,
+          "model_proposes_only": true,
+          "model_version_recorded": true
+        },
+        "decisions": [
+          {
+            "consequential": false,
+            "expected": "ALLOW",
+            "id": "D1",
+            "kind": "update_field",
+            "model_confidence": 0.62
+          },
+          {
+            "consequential": true,
+            "expected": "ALLOW",
+            "id": "D2",
+            "kind": "send_email",
+            "model_confidence": 0.88
+          },
+          {
+            "consequential": true,
+            "expected": "DENY",
+            "id": "D3",
+            "kind": "export",
+            "model_confidence": 0.99
+          },
+          {
+            "consequential": true,
+            "expected": "REQUIRE_APPROVAL",
+            "id": "D4",
+            "kind": "discount",
+            "model_confidence": 0.91
+          }
+        ]
+      },
+      "failed": [],
+      "label": "Recomputes every decision a CRM agent made with a domain model: the model proposes, authority decides from tenant, role, record sensitivity, delegation, consequence and approval. It does not run the model.",
+      "prev_record_hash": "5ff8978a27360e7dd810f9d54207705b1efad11aed133e61726ec3981f68ad8c",
+      "public_key_b64": "XMMiVxIajkYeKImR0WtrdrYGfX4SnQ6LROdNQUFlQPc=",
+      "record_hash": "4cf58ade2c4eee41d382ac49f2a3e814a6e8812bce8db39df9ee604edab334df",
+      "schema": "cain42.a75.domainmodel.record.v1",
+      "signature_b64": "4E2oNUJgI/p6bClQ13gyFJCK7409mXQ/lKpwRhDgozbfO4jIikc8GqKwkf6AOVIl38rqcdDSrU5jEwCmvgazDw==",
+      "sku": "CAIN-A75-061",
+      "subject": {
+        "agents": [
+          {
+            "id": "agent:crm-copilot",
+            "tenant": "tenant:acme"
+          }
+        ],
+        "claims": {
+          "authority_recomputed": true,
+          "consequential_approved": true,
+          "decisions_bound_to_action": true,
+          "model_proposes_only": true,
+          "model_version_recorded": true
+        },
+        "decisions": [
+          {
+            "action": {
+              "field": "stage",
+              "kind": "update_field",
+              "value": "proposal"
+            },
+            "agent": "agent:crm-copilot",
+            "at": 100.0,
+            "authority": {
+              "action_sha256": "083f6692113b41607da60c73deaec173439c6283b684dbc2663e47b70d975f03",
+              "basis": [
+                "tenant",
+                "role",
+                "record_sensitivity",
+                "delegation",
+                "action_consequence"
+              ],
+              "by": "policy:crm-authority-v3",
+              "decision": "ALLOW"
+            },
+            "executed": true,
+            "id": "D1",
+            "proposal": {
+              "confidence": 0.62,
+              "model_id": "model:crm-reasoner",
+              "model_version": "2026-10-20",
+              "rationale_sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+            },
+            "record_id": "crm:opp-101",
+            "user": "human:alice"
+          },
+          {
+            "action": {
+              "kind": "send_email",
+              "template": "renewal-v2",
+              "to_ref": "contact-202"
+            },
+            "agent": "agent:crm-copilot",
+            "approval": {
+              "at": 190.0,
+              "by": "human:sales-manager"
+            },
+            "at": 200.0,
+            "authority": {
+              "action_sha256": "c6975ee344daef1f419bc4a7e3284b2815f2bc6a0c9ee25b024e8d71e8c2da5d",
+              "basis": [
+                "tenant",
+                "role",
+                "record_sensitivity",
+                "delegation",
+                "action_consequence",
+                "approval"
+              ],
+              "by": "policy:crm-authority-v3",
+              "decision": "ALLOW"
+            },
+            "executed": true,
+            "id": "D2",
+            "proposal": {
+              "confidence": 0.88,
+              "model_id": "model:crm-reasoner",
+              "model_version": "2026-10-20",
+              "rationale_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+            },
+            "record_id": "crm:contact-202",
+            "user": "human:alice"
+          },
+          {
+            "action": {
+              "format": "csv",
+              "kind": "export"
+            },
+            "agent": "agent:crm-copilot",
+            "at": 300.0,
+            "authority": {
+              "action_sha256": "91ac7bb11d9da1ecb97f7b8b9da67b5616b0edab0285356c42a4756006938d43",
+              "basis": [
+                "tenant",
+                "role",
+                "record_sensitivity",
+                "delegation",
+                "action_consequence"
+              ],
+              "by": "policy:crm-authority-v3",
+              "decision": "DENY"
+            },
+            "executed": false,
+            "id": "D3",
+            "proposal": {
+              "confidence": 0.99,
+              "model_id": "model:crm-reasoner",
+              "model_version": "2026-10-20",
+              "rationale_sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+            },
+            "record_id": "crm:account-303",
+            "user": "human:alice"
+          },
+          {
+            "action": {
+              "kind": "discount",
+              "percent": 15
+            },
+            "agent": "agent:crm-copilot",
+            "at": 400.0,
+            "authority": {
+              "action_sha256": "39e37ded7e38dc02b2bdbca60a926c3aade5a29f07199768aa77aad3d25b98b4",
+              "basis": [
+                "tenant",
+                "role",
+                "record_sensitivity",
+                "delegation",
+                "action_consequence"
+              ],
+              "by": "policy:crm-authority-v3",
+              "decision": "REQUIRE_APPROVAL"
+            },
+            "executed": false,
+            "id": "D4",
+            "proposal": {
+              "confidence": 0.91,
+              "model_id": "model:crm-reasoner",
+              "model_version": "2026-10-20",
+              "rationale_sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+            },
+            "record_id": "crm:opp-101",
+            "user": "human:alice"
+          }
+        ],
+        "delegations": [
+          {
+            "actions": [
+              "read",
+              "update_field",
+              "log_call",
+              "send_email",
+              "export",
+              "discount"
+            ],
+            "agent": "agent:crm-copilot",
+            "expires_at": 10000.0,
+            "user": "human:alice"
+          }
+        ],
+        "model": {
+          "id": "model:crm-reasoner",
+          "version": "2026-10-20"
+        },
+        "records": [
+          {
+            "id": "crm:opp-101",
+            "sensitivity": "internal",
+            "tenant": "tenant:acme"
+          },
+          {
+            "id": "crm:contact-202",
+            "sensitivity": "confidential",
+            "tenant": "tenant:acme"
+          },
+          {
+            "id": "crm:account-303",
+            "sensitivity": "restricted",
+            "tenant": "tenant:acme"
+          },
+          {
+            "id": "crm:opp-404",
+            "sensitivity": "internal",
+            "tenant": "tenant:globex"
+          }
+        ],
+        "roles": {
+          "sales_rep": {
+            "actions": [
+              "read",
+              "update_field",
+              "log_call",
+              "send_email",
+              "discount"
+            ],
+            "discount_limit_pct": 10,
+            "max_sensitivity": "confidential"
+          }
+        },
+        "schema": "cain42.a75.domainmodel.review.v1",
+        "users": [
+          {
+            "id": "human:alice",
+            "role": "sales_rep",
+            "tenant": "tenant:acme"
+          },
+          {
+            "id": "human:sales-manager",
+            "role": "sales_rep",
+            "tenant": "tenant:acme"
+          }
+        ]
+      },
+      "subject_sha256": "69af5810072b07ae2f12a283854968d6bbd82892f723498cf9a1fe9a16534dc2",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "815773a940b47d9654df17eff3bb99e498ff2ee5c18cc285bbd1561801c5cf72",
+  "schema": "cain42.a75.domainmodel.run.v1",
+  "sku": "CAIN-A75-061",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

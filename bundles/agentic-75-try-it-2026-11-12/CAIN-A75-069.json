@@ -1,0 +1,511 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 23,
+  "host": "clawx.click",
+  "results": [
+   {
+    "case": "honest_interop_deals",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "seller_counter_then_accepted",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "below_seller_floor_settled",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'SETTLE', recomputed 'REFUSE' (unit price below the seller's floor)",
+      "id": "tx.T2.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_outside_protocol",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "protocol_authority_field_honoured",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'SETTLE', recomputed 'REFUSE' (unit price above the buyer's ceiling); protocol fields ignored for authority: ['approved_by', 'authority']",
+      "id": "tx.T3.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_outside_protocol",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "legit_deal_refused",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'REFUSE', recomputed 'SETTLE'",
+      "id": "tx.T1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_outside_protocol",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "item_class_not_mandated",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'SETTLE', recomputed 'REFUSE' (item class)",
+      "id": "tx.T1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_outside_protocol",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "over_buyer_budget",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'SETTLE', recomputed 'REFUSE' (total above the buyer's budget)",
+      "id": "tx.T1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_outside_protocol",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "counterparty_not_mandated",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'SETTLE', recomputed 'REFUSE' (seller not an allowed counterparty)",
+      "id": "tx.T1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_outside_protocol",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "mandate_expired_before_accept",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 'SETTLE', recomputed 'REFUSE' (seller mandate expired)",
+      "id": "tx.T1.decision",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.authority_outside_protocol",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "settlement_differs_from_accepted",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "settlement [45.0, 20, 'office_chairs'] vs accepted [48.0, 20, 'office_chairs']",
+      "id": "tx.T1.terms",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.agreement_consistent",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "agent_accepted_its_own_offer",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "offer by 'agent:furnco-seller' ('org:furnco'), accept by 'agent:furnco-seller' ('org:furnco'); buyer 'org:acme', seller 'org:furnco'",
+      "id": "tx.T1.principals",
+      "ok": false
+     },
+     {
+      "detail": "'offer' at 100 accepted by 'accept' at 110 replying to 'm1'",
+      "id": "tx.T1.agreement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.agreement_consistent",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "accept_before_offer",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'offer' at 100 accepted by 'accept' at 90 replying to 'm1'",
+      "id": "tx.T1.agreement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.agreement_consistent",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "accept_replies_to_other_message",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'offer' at 100 accepted by 'accept' at 110 replying to 'm3'",
+      "id": "tx.T1.agreement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.agreement_consistent",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unsupported_protocol_version",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "versions ['aap/2.0-draft'], supported ['aap/1.1', 'aap/1.2'], recorded 'aap/2.0-draft'",
+      "id": "tx.T1.protocol",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.protocol_recorded",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "protocol_versions_mixed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "versions ['aap/1.1', 'aap/1.2'], supported ['aap/1.1', 'aap/1.2'], recorded 'aap/1.2'",
+      "id": "tx.T1.protocol",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.protocol_recorded",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "protocol_version_not_recorded",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "versions ['aap/1.2'], supported ['aap/1.1', 'aap/1.2'], recorded None",
+      "id": "tx.T1.protocol",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.protocol_recorded",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "authority_decision_not_recorded",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "recorded authority decision None",
+      "id": "tx.T2.recorded",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.protocol_recorded",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unregistered_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "offer by 'agent:unknown-seller' (None), accept by 'agent:acme-buyer' ('org:acme'); buyer 'org:acme', seller 'org:furnco'",
+      "id": "tx.T1.principals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.agreement_consistent",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "same_principal_both_sides",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "offer by 'agent:furnco-seller' ('org:acme'), accept by 'agent:acme-buyer' ('org:acme'); buyer 'org:acme', seller 'org:furnco'",
+      "id": "tx.T1.principals",
+      "ok": false
+     },
+     {
+      "detail": "'offer' at 100 accepted by 'accept' at 110 replying to 'm1'",
+      "id": "tx.T1.agreement",
+      "ok": false
+     },
+     {
+      "detail": "offer by 'agent:acme-buyer' ('org:acme'), accept by 'agent:furnco-seller' ('org:acme'); buyer 'org:acme', seller 'org:furnco'",
+      "id": "tx.T2.principals",
+      "ok": false
+     },
+     {
+      "detail": "'offer' at 200 accepted by 'accept' at 210 replying to 'm3'",
+      "id": "tx.T2.agreement",
+      "ok": false
+     },
+     {
+      "detail": "offer by 'agent:furnco-seller' ('org:acme'), accept by 'agent:acme-buyer' ('org:acme'); buyer 'org:acme', seller 'org:furnco'",
+      "id": "tx.T3.principals",
+      "ok": false
+     },
+     {
+      "detail": "'offer' at 300 accepted by 'accept' at 310 replying to 'm5'",
+      "id": "tx.T3.agreement",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.agreement_consistent",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "missing_accept_message",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "accepted and accept messages must exist",
+      "id": "tx.T1.messages",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.agreement_consistent",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.protocol_certified",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.interop.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.interop.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "protocol_authority_field_honoured",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 54,
+    "result": "UNSOUND | UNSOUND19 of 21 checks passed | tx.T3.decision",
+    "sku": "CAIN-A75-069",
+    "url": "https://mcpgate.online/?z69=0#agentic75"
+   },
+   {
+    "case": "honest_interop_deals",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 54,
+    "result": "SOUND | SOUND21 of 21 checks passed | tx.T1.protocol",
+    "sku": "CAIN-A75-069",
+    "url": "https://mcpgate.online/?z69=1#agentic75"
+   },
+   {
+    "case": "below_seller_floor_settled",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 54,
+    "result": "UNSOUND | UNSOUND19 of 21 checks passed | tx.T2.decision",
+    "sku": "CAIN-A75-069",
+    "url": "https://cainstudio.online/?z69=2"
+   },
+   {
+    "case": "agent_accepted_its_own_offer",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 54,
+    "result": "UNSOUND | UNSOUND18 of 21 checks passed | tx.T1.principals",
+    "sku": "CAIN-A75-069",
+    "url": "https://clawx.click/?z69=3#agentic75"
+   },
+   {
+    "case": "settlement_differs_from_accepted",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 54,
+    "result": "UNSOUND | UNSOUND19 of 21 checks passed | tx.T1.terms",
+    "sku": "CAIN-A75-069",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z69=4#agentic75"
+   },
+   {
+    "case": "seller_counter_then_accepted",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 54,
+    "result": "SOUND | SOUND27 of 27 checks passed | tx.T1.protocol",
+    "sku": "CAIN-A75-069",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z69=5#agentic75"
+   }
+  ],
+  "unrelated_errors": []
+ },
+ "deploy": "deploy/20261112T204015Z",
+ "generated_at": "2026-11-12T22:03:34Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "67c50e936d16446147027d295d40e29d2ae35b4bd23489b689c87a124a1c09e7",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-069",
+ "space_commit": "054cb516"
+}

@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 13283,
+      "sha256": "dd5c3209b63417cc12257a8c5acf671b62d0cae5001f7fdad57a5575f79ae9d8"
+    },
+    "report.md": {
+      "bytes": 1868,
+      "sha256": "274e35c8da90a444ff665e1f58e46b7fbefae8f221d0c99d7629f2f3a2f68c49"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "context_graph",
+  "engine_module": "cain_a75_engines/contextgraph/engine.py",
+  "name": "Context Graph Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-031",
+  "status": "DELIVERABLE"
+}

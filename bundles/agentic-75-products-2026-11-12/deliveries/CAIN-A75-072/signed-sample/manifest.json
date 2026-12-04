@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "740f2cf8c77e0a28b6c73a8c60bba94ac4b0913ce5e94c564295d396e47520e1",
+    "report.md": "57cbcd5d3ad2fde0611e4c3c64766c45a6a5cfcf8d3e2172d46564e806f49fed",
+    "run.json": "ce4671ca49d9e5855ff60519070451066609676453b74a32fe2a8cfbba3e65e8",
+    "verify_offline.py": "3d20547d29e9f94e79d34bd44146a923f7320bac510e99918841babd722ce2c1"
+  },
+  "schema": "cain42.a75.savedworkflow.bundle.v1",
+  "sku": "CAIN-A75-072",
+  "verify": "python3 verify_offline.py run.json --pinned-key 0vlGqJuc1vSUzZD9eTQ129TCZEXqOGaCMfkPyLhmBcA="
+}

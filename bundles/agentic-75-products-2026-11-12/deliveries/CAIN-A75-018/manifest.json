@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 11703,
+      "sha256": "669f6913ee4f94ac70c30d3ac9b982b407a131254925c83e40070ea2c64bf9d6"
+    },
+    "report.md": {
+      "bytes": 2104,
+      "sha256": "f59eb1d836d2c30c3ae273572463dab4370db1ddc0f79350a85cefe637b1b903"
+    }
+  },
+  "created_at": "2026-11-13T03:32:38Z",
+  "engine": "enterprise_governance",
+  "engine_module": "cain_a75_engines/enterprisegov/engine.py",
+  "name": "Enterprise Agent Governance Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-018",
+  "status": "DELIVERABLE"
+}

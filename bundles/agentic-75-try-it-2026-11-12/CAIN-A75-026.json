@@ -1,0 +1,627 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 21,
+  "host": "cainstudio.online",
+  "results": [
+   {
+    "case": "honest_worm_export",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "read_only_export_without_hold",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "subject_edited_after_export",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 420487ea0fe121fc, recomputed a31cbb30579ba940",
+      "id": "record.R2.digest",
+      "ok": false
+     },
+     {
+      "detail": "prev 420487ea0fe121fc, expected a31cbb30579ba940",
+      "id": "record.R3.link",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf, recomputed 515fa24386d886dd",
+      "id": "manifest.root",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf",
+      "id": "verification.root",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.chain_intact",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.manifest_matches",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.verification_passed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "record_digest_stale",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 8888888888888888, recomputed ae612b7ccf1a9d55",
+      "id": "record.R3.digest",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.chain_intact",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "broken_chain_link",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 7bcb7905437b38a7, recomputed c24f2a946e35a5a8",
+      "id": "record.R4.digest",
+      "ok": false
+     },
+     {
+      "detail": "prev 7777777777777777, expected ae612b7ccf1a9d55",
+      "id": "record.R4.link",
+      "ok": false
+     },
+     {
+      "detail": "prev 7bcb7905437b38a7, expected c24f2a946e35a5a8",
+      "id": "record.R5.link",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf, recomputed 980d8f872adb5aab",
+      "id": "manifest.root",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf",
+      "id": "verification.root",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.chain_intact",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.manifest_matches",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.verification_passed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "first_record_not_genesis",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated a372dfb87d8e01dc, recomputed 20d9aa6aa5d88866",
+      "id": "record.R1.digest",
+      "ok": false
+     },
+     {
+      "detail": "prev 6666666666666666, expected 2aea9f29b9f01688",
+      "id": "record.R1.link",
+      "ok": false
+     },
+     {
+      "detail": "prev a372dfb87d8e01dc, expected 20d9aa6aa5d88866",
+      "id": "record.R2.link",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf, recomputed 93bc51d54a67fefe",
+      "id": "manifest.root",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf",
+      "id": "verification.root",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.chain_intact",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.manifest_matches",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.verification_passed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "record_removed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "seq 4, expected 3",
+      "id": "record.R4.sequence",
+      "ok": false
+     },
+     {
+      "detail": "prev ae612b7ccf1a9d55, expected 420487ea0fe121fc",
+      "id": "record.R4.link",
+      "ok": false
+     },
+     {
+      "detail": "seq 5, expected 4",
+      "id": "record.R5.sequence",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf, recomputed d94a09df6a5467df",
+      "id": "manifest.root",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf",
+      "id": "verification.root",
+      "ok": false
+     },
+     {
+      "detail": "stated 5, recomputed 4",
+      "id": "verification.checked",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.chain_intact",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.manifest_matches",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.verification_passed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "sequence_gap",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "seq 4, expected 3",
+      "id": "record.R3.sequence",
+      "ok": false
+     },
+     {
+      "detail": "stated ae612b7ccf1a9d55, recomputed e3bf46ae356c022c",
+      "id": "record.R3.digest",
+      "ok": false
+     },
+     {
+      "detail": "prev ae612b7ccf1a9d55, expected e3bf46ae356c022c",
+      "id": "record.R4.link",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf, recomputed ec911a8747856c73",
+      "id": "manifest.root",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf",
+      "id": "verification.root",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.chain_intact",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.manifest_matches",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.verification_passed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "duplicate_id",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "record id 'R2' is used twice",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "time_reversed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "at 500.0, previous 1020.0",
+      "id": "record.R3.time",
+      "ok": false
+     },
+     {
+      "detail": "stated ae612b7ccf1a9d55, recomputed 7a37fd8f9145b76b",
+      "id": "record.R3.digest",
+      "ok": false
+     },
+     {
+      "detail": "prev ae612b7ccf1a9d55, expected 7a37fd8f9145b76b",
+      "id": "record.R4.link",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf, recomputed 55b46d48043076ab",
+      "id": "manifest.root",
+      "ok": false
+     },
+     {
+      "detail": "stated 0bb6897e72c8c5cf",
+      "id": "verification.root",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.chain_intact",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.manifest_matches",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.verification_passed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "root_not_recomputed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 5555555555555555, recomputed 0bb6897e72c8c5cf",
+      "id": "manifest.root",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.manifest_matches",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "count_understated",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 4, recomputed 5",
+      "id": "manifest.count",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.manifest_matches",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "retention_before_export",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "retention 1000.0 after 1100.0",
+      "id": "export.retention",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.export_well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "operator_is_an_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "operator 'agent:exporter'",
+      "id": "export.operator",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.export_well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "format_unknown",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "format 'pdf'",
+      "id": "export.format",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.export_well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "tamper_list_hidden",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "tampered ['R3']",
+      "id": "verification.no_tampering",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.verification_passed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "verification_checked_fewer",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "stated 3, recomputed 5",
+      "id": "verification.checked",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.verification_passed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "chain_incomplete",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "chain_complete False",
+      "id": "verification.chain_complete",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.verification_passed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.never_deleted",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.wormevidence.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.wormevidence.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome over CDP (scripts/agentic75/prove_tryit.py)",
+  "note": "Each run selected the product and case in the public widget, clicked Run and read the rendered verdict.",
+  "runs": [
+   {
+    "case": "honest_delegation_study",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 70,
+    "result": "SOUND37 of 37 checks passedMatches the expected verdict for this case (SOUND).All 37 checks\u2713 unit.U1.authorised task by ",
+    "surface": "cainstudio.online",
+    "url": "https://cainstudio.online/?a7517945370590#agentic75"
+   },
+   {
+    "case": "read_only_export_without_hold",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 70,
+    "result": "SOUND43 of 43 checks passedMatches the expected verdict for this case (SOUND).All 43 checks\u2713 export.operator operator 'h",
+    "surface": "mcpgate.online",
+    "url": "https://mcpgate.online/?a7517945370711#agentic75"
+   },
+   {
+    "case": "honest_worm_export",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 70,
+    "result": "SOUND43 of 43 checks passedMatches the expected verdict for this case (SOUND).All 43 checks\u2713 export.operator operator 'h",
+    "surface": "clawx.click",
+    "url": "https://clawx.click/?a7517945370842#agentic75"
+   },
+   {
+    "case": "read_only_export_without_hold",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 70,
+    "result": "SOUND43 of 43 checks passedMatches the expected verdict for this case (SOUND).All 43 checks\u2713 export.operator operator 'h",
+    "surface": "huggingface",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?a7517945370973#agentic75"
+   },
+   {
+    "case": "honest_worm_export",
+    "case_index": 0,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 70,
+    "result": "SOUND43 of 43 checks passedMatches the expected verdict for this case (SOUND).All 43 checks\u2713 export.operator operator 'h",
+    "surface": "cainstudio.online",
+    "url": "https://cainstudio.online/?a7517945371104#agentic75"
+   },
+   {
+    "case": "read_only_export_without_hold",
+    "case_index": 1,
+    "correct": true,
+    "error": null,
+    "expected_contains": "SOUND",
+    "products_in_menu": 70,
+    "result": "SOUND43 of 43 checks passedMatches the expected verdict for this case (SOUND).All 43 checks\u2713 export.operator operator 'h",
+    "surface": "huggingface",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?a7517945371255#agentic75"
+   }
+  ]
+ },
+ "deploy": "deploy/20261113T023219Z",
+ "generated_at": "2026-11-13T02:32:19Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "a7eb03a1d66e20215472589736149caa47c8c84632bfb89803d53cba8cbd7f0c",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-026",
+ "space_commit": "2efcd00b"
+}

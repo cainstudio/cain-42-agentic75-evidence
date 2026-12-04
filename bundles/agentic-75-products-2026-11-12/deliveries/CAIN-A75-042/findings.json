@@ -1,0 +1,258 @@
+{
+  "created_at": "2026-11-13T03:32:40Z",
+  "result": {
+    "engine": "background_lease",
+    "limits": "Reviews the lease record. It does not control the scheduler, prove the output is good, or prove the approval was informed. The run is Ed25519-signed; pin the issuer key out of band.",
+    "module": "cain_a75_engines/backgroundlease/engine.py",
+    "profile": "daily_social_cuts",
+    "run": {
+      "label": "Recomputes a background creative lease: term, run/cost quota, allowed window and quiet hours, failure pausing, independent publish approval and claim honesty. It does not control the scheduler.",
+      "public_key_b64": "ae2n1O4XBGXfjfGbIYtRuez1UKLioyiFYR2N/B4zn6o=",
+      "records": [
+        {
+          "checks": [
+            {
+              "detail": "expires 2000.0 > now 1500.0",
+              "id": "term.not_expired",
+              "ok": true
+            },
+            {
+              "detail": "the job is not paused",
+              "id": "term.paused",
+              "ok": true
+            },
+            {
+              "detail": "12 <= 30",
+              "id": "quota.runs",
+              "ok": true
+            },
+            {
+              "detail": "8.5 <= 25.0",
+              "id": "quota.cost",
+              "ok": true
+            },
+            {
+              "detail": "hour 9.0 in [8.0, 18.0]",
+              "id": "schedule.in_window",
+              "ok": true
+            },
+            {
+              "detail": "the run is outside quiet hours",
+              "id": "schedule.not_quiet",
+              "ok": true
+            },
+            {
+              "detail": "0 < 3",
+              "id": "failures.below_threshold",
+              "ok": true
+            },
+            {
+              "detail": "output hash present",
+              "id": "O1.hash",
+              "ok": true
+            },
+            {
+              "detail": "approved by 'human:dana'",
+              "id": "O1.approval",
+              "ok": true
+            },
+            {
+              "detail": "approval timestamp",
+              "id": "O1.approval_time",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.publish_approved",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.quiet_hours_respected",
+              "ok": true
+            },
+            {
+              "detail": "claimed True, computed True",
+              "id": "claims.within_quota",
+              "ok": true
+            }
+          ],
+          "created_at": "2026-11-13T03:32:40Z",
+          "engine": "a75-042/1.0.0",
+          "extra": {
+            "computed": {
+              "publish_approved": true,
+              "quiet_hours_respected": true,
+              "within_quota": true
+            },
+            "cost_used": 8.5,
+            "in_window": true,
+            "outputs": {
+              "O1": {
+                "published": true
+              }
+            },
+            "runs_used": 12
+          },
+          "failed": [],
+          "label": "Recomputes a background creative lease: term, run/cost quota, allowed window and quiet hours, failure pausing, independent publish approval and claim honesty. It does not control the scheduler.",
+          "prev_record_hash": "7a64263644689c62d0dcd2e3a0ceef0c2e31ad4064be758e32ff1320263770ac",
+          "public_key_b64": "ae2n1O4XBGXfjfGbIYtRuez1UKLioyiFYR2N/B4zn6o=",
+          "record_hash": "81a85bb64ecf839359802c01d20e7d18df7c9ccb5f0a66f18c96f36c259de1b9",
+          "schema": "cain42.a75.background.record.v1",
+          "signature_b64": "WartA35C/zFX7j1xtbbDqsFq0t6YQBlw+uCcamc1XAx49Q/Uuysf/Vf40tUixQNgOZ1GzW2dDKwXmP8Zy8u4Cw==",
+          "sku": "CAIN-A75-042",
+          "subject": {
+            "claims": {
+              "publish_approved": true,
+              "quiet_hours_respected": true,
+              "within_quota": true
+            },
+            "failures": {
+              "consecutive": 0
+            },
+            "lease": {
+              "agent": "agent:studio",
+              "expires_at": 2000.0,
+              "id": "BG-1",
+              "issued_at": 1000.0,
+              "job": "daily-social-cuts",
+              "now": 1500.0,
+              "paused": false,
+              "principal": "human:dana",
+              "quota": {
+                "cost_used": 8.5,
+                "runs_used": 12
+              }
+            },
+            "outputs": [
+              {
+                "approval": {
+                  "at": "2026-11-12T09:05:00Z",
+                  "by": "human:dana"
+                },
+                "id": "O1",
+                "published": true,
+                "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+              }
+            ],
+            "policy": {
+              "failure_threshold": 3,
+              "max_cost_usd": 25.0,
+              "max_runs": 30,
+              "quiet_hours": [
+                {
+                  "end": 7.0,
+                  "start": 22.0
+                }
+              ],
+              "window_end_hour": 18.0,
+              "window_start_hour": 8.0
+            },
+            "schedule": {
+              "next_run_hour": 9.0,
+              "paused": false
+            },
+            "schema": "cain42.a75.background.lease.v1"
+          },
+          "subject_sha256": "b488d4b65523f42d02ae3d08f81d8f3bfd929e48da706eebb11be2fa024f409f",
+          "verdict": "ACTIVE"
+        }
+      ],
+      "run_hash": "3cc8bb6a625bc5eb747d4c09b15ee6e7837b4705c2ab4d0cc82bb2003313f9e2",
+      "schema": "cain42.a75.background.run.v1",
+      "sku": "CAIN-A75-042",
+      "verdict": "VERIFIED",
+      "verdicts": [
+        "ACTIVE"
+      ]
+    },
+    "scenarios": [
+      {
+        "cost_used": 8.5,
+        "name": "daily_social_cuts",
+        "run_hash": "3cc8bb6a625bc5eb747d4c09b15ee6e7837b4705c2ab4d0cc82bb2003313f9e2",
+        "runs_used": 12,
+        "verdict": "VERIFIED"
+      },
+      {
+        "expected": "ACTIVE",
+        "name": "honest_background_lease",
+        "verdict": "ACTIVE"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "lease_expired",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "job_paused",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "run_quota_exceeded",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "cost_quota_exceeded",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "outside_window",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "during_quiet_hours",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "publish_without_approval",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "self_approved_publish",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "failure_threshold_not_paused",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "missing_output_hash",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "claim_overstates",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "unknown_claim",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "wrong_schema",
+        "verdict": "BLOCKED"
+      },
+      {
+        "expected": "BLOCKED",
+        "name": "garbage",
+        "verdict": "BLOCKED"
+      }
+    ],
+    "summary": "VERIFIED: term, quota, window/quiet hours, failure pausing and publish approval recomputed; 15/15 lease-failure cases as expected"
+  },
+  "schema": "cain42.agentic75.findings.v1",
+  "sku": "CAIN-A75-042"
+}

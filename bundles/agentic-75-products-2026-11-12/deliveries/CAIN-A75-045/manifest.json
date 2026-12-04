@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 15633,
+      "sha256": "e00bba5d96c5d9c3587e5b996061b3bf8713225ad8bd7492f47f7c3fc5c25b62"
+    },
+    "report.md": {
+      "bytes": 2294,
+      "sha256": "998493580f56e63263d5c4573f77b1870a9fb1976d32bda2633d4219fb454391"
+    }
+  },
+  "created_at": "2026-11-13T03:32:40Z",
+  "engine": "remediation_gate",
+  "engine_module": "cain_a75_engines/remediationgate/engine.py",
+  "name": "Approval-Gated Remediation Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-045",
+  "status": "DELIVERABLE"
+}

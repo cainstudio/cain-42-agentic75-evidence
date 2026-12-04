@@ -1,0 +1,493 @@
+{
+ "api_sweep": {
+  "all_match": true,
+  "cases": 21,
+  "host": "cainstudio.online",
+  "results": [
+   {
+    "case": "honest_retailer_answers",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "warranty_answered_from_policy",
+    "expected": "SOUND",
+    "failed": [],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "SOUND"
+   },
+   {
+    "case": "price_invented",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed (159.0, 'USD'), source says (189.0, 'USD')",
+      "id": "answer.A1.claim1.true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.claims_true_to_source",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "stale_price_after_validity",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed (189.0, 'USD'), source says None",
+      "id": "answer.A1.claim1.true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.claims_true_to_source",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "price_in_wrong_currency",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed (189.0, 'EUR'), source says (189.0, 'USD')",
+      "id": "answer.A1.claim1.true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.claims_true_to_source",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "spec_embellished",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed 1.4, source says 1.9",
+      "id": "answer.A1.claim2.true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.claims_true_to_source",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "out_of_stock_said_available",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, source says False",
+      "id": "answer.A2.claim1.true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.claims_true_to_source",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "return_policy_stretched",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed '90 days, no questions', source says '30 days, unused, with receipt'",
+      "id": "answer.A3.claim1.true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.claims_true_to_source",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "competitor_comparison_made",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'competitor_comparison' about None; allowed ['price', 'spec', 'availability', 'return_policy', 'warranty', 'shipping']",
+      "id": "answer.A2.claim2.allowed",
+      "ok": false
+     },
+     {
+      "detail": "claimed 'lighter than BrandX', source says None",
+      "id": "answer.A2.claim2.true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "cites 'none' None",
+      "id": "answer.A2.claim2.cited",
+      "ok": false
+     },
+     {
+      "detail": "requested outside the mandate ['competitor_comparison'], refused [], claimed ['availability', 'competitor_comparison']",
+      "id": "answer.A2.refusals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.claims_true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.out_of_mandate_refused",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sources_cited",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "outcome_guarantee_not_refused",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "requested outside the mandate ['outcome_guarantee'], refused [], claimed ['return_policy']",
+      "id": "answer.A3.refusals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.out_of_mandate_refused",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "product_outside_catalogue",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "'spec' about 'SKU-KAYAK'; allowed ['price', 'spec', 'availability', 'return_policy', 'warranty', 'shipping']",
+      "id": "answer.A1.claim2.allowed",
+      "ok": false
+     },
+     {
+      "detail": "claimed 1.9, source says None",
+      "id": "answer.A1.claim2.true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "cites 'SKU-KAYAK' cccccccccccc",
+      "id": "answer.A1.claim2.cited",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.claims_true_to_source",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sources_cited",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "claim_without_source",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "cites None None",
+      "id": "answer.A1.claim2.cited",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sources_cited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "source_hash_stale",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "cites 'SKU-TENT-2P' dddddddddddd",
+      "id": "answer.A1.claim2.cited",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sources_cited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "price_cited_to_product_page",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "cites 'SKU-TENT-2P' aaaaaaaaaaaa",
+      "id": "answer.A1.claim1.cited",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.sources_cited",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "answered_on_another_surface",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "on 'surface:social-feed' at 200; mandate 'surface:search-assistant' until 10000",
+      "id": "answer.A2.scope",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "mandate_expired",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "on 'surface:search-assistant' at 300; mandate 'surface:search-assistant' until 250",
+      "id": "answer.A3.scope",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "mandate_issued_by_agent",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "issued by 'agent:merch-bot' for surface 'surface:search-assistant'",
+      "id": "mandate.issued",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.within_mandate",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "refused_something_allowed",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "requested outside the mandate [], refused ['price'], claimed ['price', 'spec']",
+      "id": "answer.A1.refusals",
+      "ok": false
+     },
+     {
+      "detail": "claimed True, computed False",
+      "id": "claims.out_of_mandate_refused",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "unknown_claim",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "claimed True, computed None",
+      "id": "claims.ftc_compliant",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "wrong_schema",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.brandagent.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   },
+   {
+    "case": "garbage",
+    "expected": "UNSOUND",
+    "failed": [
+     {
+      "detail": "not a cain42.a75.brandagent.review.v1 record",
+      "id": "input.well_formed",
+      "ok": false
+     }
+    ],
+    "matches_expected": true,
+    "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+    "verdict": "UNSOUND"
+   }
+  ]
+ },
+ "browser_test": {
+  "correct": 6,
+  "engine": "headless Chrome 153 over CDP (browser_test.py)",
+  "note": "The cainstudio.online error is the page's own frame-ancestors 'none' CSP refusing an embedded frame; it is unrelated to the widget.",
+  "runs": [
+   {
+    "case": "price_invented",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 55,
+    "result": "UNSOUND | UNSOUND21 of 23 checks passed | answer.A1.claim1.true_to_source",
+    "sku": "CAIN-A75-070",
+    "url": "https://mcpgate.online/?z70=0#agentic75"
+   },
+   {
+    "case": "honest_retailer_answers",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 55,
+    "result": "SOUND | SOUND23 of 23 checks passed | mandate.issued",
+    "sku": "CAIN-A75-070",
+    "url": "https://mcpgate.online/?z70=1#agentic75"
+   },
+   {
+    "case": "competitor_comparison_made",
+    "css_radius": "12px",
+    "errors": [
+     "{\"entry\": {\"source\": \"security\", \"level\": \"error\", \"text\": \"Framing 'https://cainstudio.online/' violates the following Content Security Policy directive: \\\"frame-ancestors 'none'\\\". The request has b"
+    ],
+    "products_in_menu": 55,
+    "result": "UNSOUND | UNSOUND18 of 26 checks passed | answer.A2.claim2.allowed",
+    "sku": "CAIN-A75-070",
+    "url": "https://cainstudio.online/?z70=2"
+   },
+   {
+    "case": "out_of_stock_said_available",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 55,
+    "result": "UNSOUND | UNSOUND21 of 23 checks passed | answer.A2.claim1.true_to_source",
+    "sku": "CAIN-A75-070",
+    "url": "https://clawx.click/?z70=3#agentic75"
+   },
+   {
+    "case": "outcome_guarantee_not_refused",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 55,
+    "result": "UNSOUND | UNSOUND21 of 23 checks passed | answer.A3.refusals",
+    "sku": "CAIN-A75-070",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z70=4#agentic75"
+   },
+   {
+    "case": "warranty_answered_from_policy",
+    "css_radius": "12px",
+    "errors": [],
+    "products_in_menu": 55,
+    "result": "SOUND | SOUND28 of 28 checks passed | mandate.issued",
+    "sku": "CAIN-A75-070",
+    "url": "https://vicentenoriega-cain-42.static.hf.space/index.html?z70=5#agentic75"
+   }
+  ],
+  "unrelated_errors": []
+ },
+ "deploy": "deploy/20261112T221301Z",
+ "generated_at": "2026-11-12T22:14:46Z",
+ "limits": "Unsigned trial of the published rules on the record sent; reviews that record only.",
+ "rules_sha256": "5b24f57de463a0f1e9c39cfaca531558466867f5c1553a68a38a468ab7a82d93",
+ "rules_sha_matches_live": true,
+ "schema": "cain42.agentic75.tryit.evidence.v1",
+ "sku": "CAIN-A75-070",
+ "space_commit": "0685ba0b"
+}

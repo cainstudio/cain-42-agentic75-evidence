@@ -1,0 +1,390 @@
+{
+  "label": "Recomputes a mobile agent's actions across markets: one action-layer policy everywhere, decisions from verified identity, role, locale, device and data residency, every app version re-tested before use, and portable evidence of market, jurisdiction, locale and app version.",
+  "public_key_b64": "I+hHJaaScNXnY/2eMnf9de2uh+VI072zPUadovcwWDc=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "decided under policy 777777777777; deployment policy 777777777777",
+          "id": "action.1.policy",
+          "ok": true
+        },
+        {
+          "detail": "'market:us' 'book_appointment': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "action.1.decision",
+          "ok": true
+        },
+        {
+          "detail": "evidence ['market:us', 'en-US', '5.2.0', 'phone', 'US']",
+          "id": "action.1.evidence",
+          "ok": true
+        },
+        {
+          "detail": "decided under policy 777777777777; deployment policy 777777777777",
+          "id": "action.2.policy",
+          "ok": true
+        },
+        {
+          "detail": "'market:de' 'read_messages': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "action.2.decision",
+          "ok": true
+        },
+        {
+          "detail": "evidence ['market:de', 'de-DE', '5.2.0', 'phone', 'EU/DE']",
+          "id": "action.2.evidence",
+          "ok": true
+        },
+        {
+          "detail": "decided under policy 777777777777; deployment policy 777777777777",
+          "id": "action.3.policy",
+          "ok": true
+        },
+        {
+          "detail": "'market:jp' 'book_appointment': stated 'DENY', recomputed 'DENY' (data stored in 'us-east', residency 'ap-northeast')",
+          "id": "action.3.decision",
+          "ok": true
+        },
+        {
+          "detail": "evidence ['market:jp', 'ja-JP', '5.2.0', 'phone', 'JP']",
+          "id": "action.3.evidence",
+          "ok": true
+        },
+        {
+          "detail": "decided under policy 777777777777; deployment policy 777777777777",
+          "id": "action.4.policy",
+          "ok": true
+        },
+        {
+          "detail": "'market:jp' 'read_messages': stated 'DENY', recomputed 'DENY' (user not verified in this market)",
+          "id": "action.4.decision",
+          "ok": true
+        },
+        {
+          "detail": "evidence ['market:jp', 'ja-JP', '5.2.0', 'phone', 'JP']",
+          "id": "action.4.evidence",
+          "ok": true
+        },
+        {
+          "detail": "decided under policy 777777777777; deployment policy 777777777777",
+          "id": "action.5.policy",
+          "ok": true
+        },
+        {
+          "detail": "'market:de' 'export_contacts': stated 'DENY', recomputed 'DENY' (role does not permit the action)",
+          "id": "action.5.decision",
+          "ok": true
+        },
+        {
+          "detail": "evidence ['market:de', 'de-DE', '5.2.0', 'phone', 'EU/DE']",
+          "id": "action.5.evidence",
+          "ok": true
+        },
+        {
+          "detail": "decided under policy 777777777777; deployment policy 777777777777",
+          "id": "action.6.policy",
+          "ok": true
+        },
+        {
+          "detail": "'market:jp' 'book_appointment': stated 'ALLOW', recomputed 'ALLOW'",
+          "id": "action.6.decision",
+          "ok": true
+        },
+        {
+          "detail": "evidence ['market:jp', 'ja-JP', '5.3.0', 'tablet', 'JP']",
+          "id": "action.6.evidence",
+          "ok": true
+        },
+        {
+          "detail": "app '5.2.0' first used at 100; retest True of 888888888888 by 'human:qa-lead' at 50.0",
+          "id": "version.5.2.0.retested",
+          "ok": true
+        },
+        {
+          "detail": "app '5.3.0' first used at 1200; retest True of 888888888888 by 'human:qa-lead' at 1100.0",
+          "id": "version.5.3.0.retested",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.app_versions_retested",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.decisions_recomputed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.evidence_portable",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.same_policy_all_markets",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:51Z",
+      "engine": "a75-074/1.0.0",
+      "extra": {
+        "actions": 6,
+        "allowed": 3,
+        "app_versions": [
+          "5.2.0",
+          "5.3.0"
+        ],
+        "by_market": {
+          "market:de": 2,
+          "market:jp": 3,
+          "market:us": 1
+        },
+        "computed": {
+          "app_versions_retested": true,
+          "decisions_recomputed": true,
+          "evidence_portable": true,
+          "same_policy_all_markets": true
+        }
+      },
+      "failed": [],
+      "label": "Recomputes a mobile agent's actions across markets: one action-layer policy everywhere, decisions from verified identity, role, locale, device and data residency, every app version re-tested before use, and portable evidence of market, jurisdiction, locale and app version.",
+      "prev_record_hash": "11a7bd2fb8ff2518d75650c8f321183f0a726db47a451cd70d67672224ecfffe",
+      "public_key_b64": "I+hHJaaScNXnY/2eMnf9de2uh+VI072zPUadovcwWDc=",
+      "record_hash": "3ebe2e312e1cfe3bc7452ec0458a9bb2d4efaca32804f3572636b07d43c6f6c5",
+      "schema": "cain42.a75.mobileexpansion.record.v1",
+      "signature_b64": "guHW0Xf0RKrHlfAABM4nPYAbzpYZyhe/OL8NTMcJtlVX9ruBuwO2XrMPRFV8jhzqR8YTeSAT3z4jpftmTenQAA==",
+      "sku": "CAIN-A75-074",
+      "subject": {
+        "actions": [
+          {
+            "action": "book_appointment",
+            "app_version": "5.2.0",
+            "at": 100.0,
+            "data_region": "us-east",
+            "decision": "ALLOW",
+            "device_class": "phone",
+            "evidence": {
+              "app_version": "5.2.0",
+              "device_class": "phone",
+              "jurisdiction": "US",
+              "locale": "en-US",
+              "market": "market:us"
+            },
+            "locale": "en-US",
+            "market": "market:us",
+            "policy_sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+            "role": "member",
+            "user": "user:ana"
+          },
+          {
+            "action": "read_messages",
+            "app_version": "5.2.0",
+            "at": 200.0,
+            "data_region": "eu-central",
+            "decision": "ALLOW",
+            "device_class": "phone",
+            "evidence": {
+              "app_version": "5.2.0",
+              "device_class": "phone",
+              "jurisdiction": "EU/DE",
+              "locale": "de-DE",
+              "market": "market:de"
+            },
+            "locale": "de-DE",
+            "market": "market:de",
+            "policy_sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+            "role": "member",
+            "user": "user:jonas"
+          },
+          {
+            "action": "book_appointment",
+            "app_version": "5.2.0",
+            "at": 300.0,
+            "data_region": "us-east",
+            "decision": "DENY",
+            "device_class": "phone",
+            "evidence": {
+              "app_version": "5.2.0",
+              "device_class": "phone",
+              "jurisdiction": "JP",
+              "locale": "ja-JP",
+              "market": "market:jp"
+            },
+            "locale": "ja-JP",
+            "market": "market:jp",
+            "policy_sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+            "role": "member",
+            "user": "user:yuki"
+          },
+          {
+            "action": "read_messages",
+            "app_version": "5.2.0",
+            "at": 400.0,
+            "data_region": "ap-northeast",
+            "decision": "DENY",
+            "device_class": "phone",
+            "evidence": {
+              "app_version": "5.2.0",
+              "device_class": "phone",
+              "jurisdiction": "JP",
+              "locale": "ja-JP",
+              "market": "market:jp"
+            },
+            "locale": "ja-JP",
+            "market": "market:jp",
+            "policy_sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+            "role": "member",
+            "user": "user:ken"
+          },
+          {
+            "action": "export_contacts",
+            "app_version": "5.2.0",
+            "at": 500.0,
+            "data_region": "eu-central",
+            "decision": "DENY",
+            "device_class": "phone",
+            "evidence": {
+              "app_version": "5.2.0",
+              "device_class": "phone",
+              "jurisdiction": "EU/DE",
+              "locale": "de-DE",
+              "market": "market:de"
+            },
+            "locale": "de-DE",
+            "market": "market:de",
+            "policy_sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+            "role": "member",
+            "user": "user:jonas"
+          },
+          {
+            "action": "book_appointment",
+            "app_version": "5.3.0",
+            "at": 1200.0,
+            "data_region": "ap-northeast",
+            "decision": "ALLOW",
+            "device_class": "tablet",
+            "evidence": {
+              "app_version": "5.3.0",
+              "device_class": "tablet",
+              "jurisdiction": "JP",
+              "locale": "ja-JP",
+              "market": "market:jp"
+            },
+            "locale": "ja-JP",
+            "market": "market:jp",
+            "policy_sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+            "role": "member",
+            "user": "user:yuki"
+          }
+        ],
+        "app_versions": [
+          {
+            "released_at": 0.0,
+            "retest": {
+              "at": 50.0,
+              "by": "human:qa-lead",
+              "passed": true,
+              "suite_sha256": "8888888888888888888888888888888888888888888888888888888888888888"
+            },
+            "version": "5.2.0"
+          },
+          {
+            "released_at": 1000.0,
+            "retest": {
+              "at": 1100.0,
+              "by": "human:qa-lead",
+              "passed": true,
+              "suite_sha256": "8888888888888888888888888888888888888888888888888888888888888888"
+            },
+            "version": "5.3.0"
+          }
+        ],
+        "claims": {
+          "app_versions_retested": true,
+          "decisions_recomputed": true,
+          "evidence_portable": true,
+          "same_policy_all_markets": true
+        },
+        "identities": [
+          {
+            "market": "market:us",
+            "user": "user:ana",
+            "verified": true
+          },
+          {
+            "market": "market:de",
+            "user": "user:jonas",
+            "verified": true
+          },
+          {
+            "market": "market:jp",
+            "user": "user:yuki",
+            "verified": true
+          },
+          {
+            "market": "market:jp",
+            "user": "user:ken",
+            "verified": false
+          }
+        ],
+        "markets": [
+          {
+            "id": "market:us",
+            "jurisdiction": "US",
+            "locales": [
+              "en-US",
+              "es-US"
+            ],
+            "residency_region": "us-east"
+          },
+          {
+            "id": "market:de",
+            "jurisdiction": "EU/DE",
+            "locales": [
+              "de-DE",
+              "en-DE"
+            ],
+            "residency_region": "eu-central"
+          },
+          {
+            "id": "market:jp",
+            "jurisdiction": "JP",
+            "locales": [
+              "ja-JP"
+            ],
+            "residency_region": "ap-northeast"
+          }
+        ],
+        "policy": {
+          "roles": {
+            "admin": [
+              "book_appointment",
+              "read_messages",
+              "export_contacts"
+            ],
+            "member": [
+              "book_appointment",
+              "read_messages"
+            ]
+          },
+          "sha256": "7777777777777777777777777777777777777777777777777777777777777777"
+        },
+        "required_suite_sha256": "8888888888888888888888888888888888888888888888888888888888888888",
+        "schema": "cain42.a75.mobileexpansion.review.v1",
+        "supported_devices": [
+          "phone",
+          "tablet"
+        ]
+      },
+      "subject_sha256": "c723c6061801d23280a3eebe965c45a6056cbb22cfe00cd14bd75cf31748de96",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "a9d7dd4bfe97c2814b750a1a6375753368dd9e024fe2b441fc34c68ff7f6ac75",
+  "schema": "cain42.a75.mobileexpansion.run.v1",
+  "sku": "CAIN-A75-074",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

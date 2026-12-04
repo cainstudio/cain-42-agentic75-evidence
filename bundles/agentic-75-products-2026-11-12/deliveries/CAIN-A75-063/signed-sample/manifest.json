@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "868f8bbb8bcc04d083a0b4ff8a315bbb5bb48865134a13cc11fab6a74080bf5d",
+    "report.md": "fb153f2a704b206e52791b5c23f5249c30cd8c6aca9671e880e1d3494434be88",
+    "run.json": "8f69080f21c2c300f9087419398035e243d9594fa93f015fa8fecd78e9ab06ff",
+    "verify_offline.py": "43a36749c78259ebacb1d5b003563a94534f12b3e5cebf0cc92c1b637cdba3b8"
+  },
+  "schema": "cain42.a75.chatapproval.bundle.v1",
+  "sku": "CAIN-A75-063",
+  "verify": "python3 verify_offline.py run.json --pinned-key mx/pm0Zpsbkg+WOw4WiTHxfNPb6pLqLd4cmJnmyRzUY="
+}

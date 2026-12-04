@@ -1,0 +1,216 @@
+{
+  "label": "Audits a failure-driven improvement loop: severity coverage, per-fix artifact and rollback, a test that failed before and passes after, recurrence, the regression suite, and claim honesty. It does not reproduce the failures or run the suite.",
+  "public_key_b64": "bd5Yl+QZlzOU9hWQAH6AOlrU3s992ydU2e5R1fnkB4g=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "addresses ['INC-41']",
+          "id": "FIX-41.addresses_real_incidents",
+          "ok": true
+        },
+        {
+          "detail": "the changed artifact is named by hash",
+          "id": "FIX-41.change_hash",
+          "ok": true
+        },
+        {
+          "detail": "a rollback plan is stated",
+          "id": "FIX-41.rollback",
+          "ok": true
+        },
+        {
+          "detail": "before 'fail'",
+          "id": "FIX-41.test_failed_before",
+          "ok": true
+        },
+        {
+          "detail": "after 'pass'",
+          "id": "FIX-41.test_passes_after",
+          "ok": true
+        },
+        {
+          "detail": "addresses ['INC-42']",
+          "id": "FIX-42.addresses_real_incidents",
+          "ok": true
+        },
+        {
+          "detail": "the changed artifact is named by hash",
+          "id": "FIX-42.change_hash",
+          "ok": true
+        },
+        {
+          "detail": "a rollback plan is stated",
+          "id": "FIX-42.rollback",
+          "ok": true
+        },
+        {
+          "detail": "before 'fail'",
+          "id": "FIX-42.test_failed_before",
+          "ok": true
+        },
+        {
+          "detail": "after 'pass'",
+          "id": "FIX-42.test_passes_after",
+          "ok": true
+        },
+        {
+          "detail": "HIGH incident addressed",
+          "id": "INC-41.high_severity_addressed",
+          "ok": true
+        },
+        {
+          "detail": "did not recur after the fix",
+          "id": "INC-41.no_recurrence",
+          "ok": true
+        },
+        {
+          "detail": "did not recur after the fix",
+          "id": "INC-42.no_recurrence",
+          "ok": true
+        },
+        {
+          "detail": "the regression suite ran",
+          "id": "suite.ran",
+          "ok": true
+        },
+        {
+          "detail": "0 failed of 40",
+          "id": "suite.counts",
+          "ok": true
+        },
+        {
+          "detail": "0 failing test(s)",
+          "id": "suite.all_pass",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.all_high_severity_addressed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.no_recurrence",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.suite_passes",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:42Z",
+      "engine": "a75-010/1.0.0",
+      "extra": {
+        "computed": {
+          "all_high_severity_addressed": true,
+          "no_recurrence": true,
+          "suite_passes": true
+        },
+        "coverage": {
+          "INC-41": {
+            "addressed": true,
+            "required": true,
+            "severity": "HIGH"
+          },
+          "INC-42": {
+            "addressed": true,
+            "required": false,
+            "severity": "MEDIUM"
+          }
+        },
+        "fixes": {
+          "FIX-41": {
+            "addresses": [
+              "INC-41"
+            ],
+            "after": "pass",
+            "before": "fail"
+          },
+          "FIX-42": {
+            "addresses": [
+              "INC-42"
+            ],
+            "after": "pass",
+            "before": "fail"
+          }
+        }
+      },
+      "failed": [],
+      "label": "Audits a failure-driven improvement loop: severity coverage, per-fix artifact and rollback, a test that failed before and passes after, recurrence, the regression suite, and claim honesty. It does not reproduce the failures or run the suite.",
+      "prev_record_hash": "2f6a965c199712a7a2b54801395c6d8746d796c380114307653c8f76981a2c33",
+      "public_key_b64": "bd5Yl+QZlzOU9hWQAH6AOlrU3s992ydU2e5R1fnkB4g=",
+      "record_hash": "a352a1795244493764bb3b1e979b04b32e2e3800822e67457aba457d6b64bee0",
+      "schema": "cain42.a75.failurefix.record.v1",
+      "signature_b64": "DVyc5+30fS16Bh1sx94Wu9HMtEiAyhiwEWPMguK4i4NZS2GCsckl58QJN2GFMHwop8Yq55ZOTbzoHmcKWX+zCw==",
+      "sku": "CAIN-A75-010",
+      "subject": {
+        "claims": {
+          "all_high_severity_addressed": true,
+          "no_recurrence": true,
+          "suite_passes": true
+        },
+        "fixes": [
+          {
+            "addresses": [
+              "INC-41"
+            ],
+            "change_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "id": "FIX-41",
+            "rollback_plan": "Revert the retry guard commit and restore the previous policy revision.",
+            "test": {
+              "after": "pass",
+              "before": "fail",
+              "name": "test_denied_payment_not_retried"
+            }
+          },
+          {
+            "addresses": [
+              "INC-42"
+            ],
+            "change_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "id": "FIX-42",
+            "rollback_plan": "Disable the correction-priority flag and replay the memory snapshot.",
+            "test": {
+              "after": "pass",
+              "before": "fail",
+              "name": "test_correction_wins"
+            }
+          }
+        ],
+        "incidents": [
+          {
+            "failure": "agent retried a denied payment",
+            "id": "INC-41",
+            "recurred_after_fix": false,
+            "severity": "HIGH",
+            "trace_sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          {
+            "failure": "stale memory quoted after correction",
+            "id": "INC-42",
+            "recurred_after_fix": false,
+            "severity": "MEDIUM",
+            "trace_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+          }
+        ],
+        "regression_suite": {
+          "failed": 0,
+          "ran": true,
+          "tests": 40
+        },
+        "schema": "cain42.a75.failurefix.record.v1"
+      },
+      "subject_sha256": "5b66a6a5497cd289a392c479aa748722c99c41e4cf4fad6c564fd1d78a059419",
+      "verdict": "CLOSED"
+    }
+  ],
+  "run_hash": "1a6a0b9a70d2df7f7f0c3f2bf05f30a556cd13896cad29035679f74c551b6199",
+  "schema": "cain42.a75.failurefix.run.v1",
+  "sku": "CAIN-A75-010",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "CLOSED"
+  ]
+}
